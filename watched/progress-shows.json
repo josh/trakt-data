@@ -18,44 +18,10 @@
     },
     "progress": {
       "aired": 8,
-      "completed": 1,
-      "last_watched_at": "2026-12-06T04:30:00.000Z",
+      "completed": 2,
+      "last_watched_at": "2026-12-06T06:47:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt22077538",
-          "plex": {
-            "guid": "6224c3a8a782817fe2a9bce4"
-          },
-          "tmdb": 3553312,
-          "tvdb": 9351905,
-          "trakt": 5949868
-        },
-        "title": "Hades",
-        "votes": 842,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/5949868/medium/screenshot.webp"
-          ]
-        },
-        "number": 1,
-        "rating": 7.52256441116333,
-        "season": 1,
-        "runtime": 63,
-        "overview": "A brutal raid presses Cora to infiltrate the Los Angeles Police Department to retrieve a confiscated item that exposes a buried truth.",
-        "released": "2026-11-24",
-        "number_abs": 1,
-        "updated_at": "2026-12-03T07:10:33.000Z",
-        "first_aired": "2026-11-25T08:00:00.000Z",
-        "episode_type": "series_premiere",
-        "after_credits": false,
-        "comment_count": 22,
-        "during_credits": false,
-        "original_title": null,
-        "available_translations": [],
-        "effective_release_date": "2026-11-24T14:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt33183754",
           "plex": {
@@ -66,14 +32,14 @@
           "trakt": 11527067
         },
         "title": "Birther of Worlds",
-        "votes": 590,
+        "votes": 592,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11527067/medium/screenshot.webp"
           ]
         },
         "number": 2,
-        "rating": 7.472879409790039,
+        "rating": 7.469593048095703,
         "season": 1,
         "runtime": 62,
         "overview": "Battling to cover up their own secrets, Cora and Olwen partner to hunt a rogue colleague.",
@@ -89,21 +55,55 @@
         "available_translations": [],
         "effective_release_date": "2026-11-24T14:00:00.000Z"
       },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt33183755",
+          "plex": {
+            "guid": "673fb94fd5b70cc2376b47c2"
+          },
+          "tmdb": 7587517,
+          "tvdb": 11899502,
+          "trakt": 14338805
+        },
+        "title": "Ho, Ho, Folks",
+        "votes": 455,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14338805/medium/screenshot.webp"
+          ]
+        },
+        "number": 3,
+        "rating": 7.5164794921875,
+        "season": 1,
+        "runtime": 56,
+        "overview": "Cora risks exposure when her past deceit lands her brother in danger. Olwen's missteps force her to retrace her past with a missing Replicant.",
+        "released": "2026-11-24",
+        "number_abs": 3,
+        "updated_at": "2026-12-05T07:35:54.000Z",
+        "first_aired": "2026-11-25T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 1,
+        "during_credits": false,
+        "original_title": null,
+        "available_translations": [],
+        "effective_release_date": "2026-11-24T14:00:00.000Z"
+      },
       "stats": {
-        "play_count": 1,
-        "minutes_watched": 63,
-        "minutes_left": 396
+        "play_count": 2,
+        "minutes_watched": 125,
+        "minutes_left": 334
       },
       "seasons": [
         {
           "number": 1,
           "title": "Miniseries",
           "aired": 8,
-          "completed": 1,
+          "completed": 2,
           "stats": {
-            "play_count": 1,
-            "minutes_watched": 63,
-            "minutes_left": 396
+            "play_count": 2,
+            "minutes_watched": 125,
+            "minutes_left": 334
           },
           "episodes": [
             {
@@ -117,11 +117,11 @@
             },
             {
               "number": 2,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-06T06:47:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 62
               }
             },
             {
@@ -8982,14 +8982,14 @@
           "trakt": 14364990
         },
         "title": "The Guys Have a Sleepover",
-        "votes": 311,
+        "votes": 312,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14364990/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.192926406860352,
+        "rating": 8.198718070983887,
         "season": 18,
         "runtime": 22,
         "overview": "Blinded from LASIK surgery, Dee pleads for the guys to spend the night to keep her safe from neighborhood crime, but they listen to the wolves inside themselves and opt for a dudes-only sleepover of their own.",
@@ -12203,14 +12203,14 @@
           "trakt": 14143106
         },
         "title": "Riches of Embarrassment",
-        "votes": 2082,
+        "votes": 2083,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14143106/medium/screenshot.webp"
           ]
         },
         "number": 5,
-        "rating": 7.954861164093018,
+        "rating": 7.954402923583984,
         "season": 4,
         "runtime": 48,
         "overview": "The ladies face off against Chelsea. Alice feels the pressure. Rebecca navigates a complicated dynamic.",
@@ -15425,14 +15425,14 @@
           "trakt": 14073225
         },
         "title": "Hacks",
-        "votes": 550,
+        "votes": 551,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14073225/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 9.058207511901855,
+        "rating": 9.056286811828613,
         "season": 5,
         "runtime": 47,
         "overview": "As Ava embarks on her next project, Deborah, Marcus, and Marty officially open The Diva, and Jimmy's new role proves fortuitous. Then, on the heels of accomplishing everything she's ever wanted, Deborah reveals her final chapter.",
@@ -18516,14 +18516,14 @@
           "trakt": 13670421
         },
         "title": "DEER AND LOATHING IN DRUM KINGDOM",
-        "votes": 975,
+        "votes": 976,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13670421/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.420557022094727,
+        "rating": 8.420125961303711,
         "season": 2,
         "runtime": 64,
         "overview": "The Straw Hats lend themselves to Drum Island's cause when King Wapol and his army of monsters return to reclaim the throne.",
@@ -21762,14 +21762,14 @@
           "trakt": 13512053
         },
         "title": "Baptism of Fire",
-        "votes": 1213,
+        "votes": 1214,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13512053/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.01978063583374,
+        "rating": 7.0172929763793945,
         "season": 4,
         "runtime": 52,
         "overview": "As the Continent sinks deeper into war, Geralt, Yennefer and Ciri each meet their fate on the roads they took to avoid it.",
@@ -24518,14 +24518,14 @@
           "trakt": 13347339
         },
         "title": "The House Always...",
-        "votes": 1004,
+        "votes": 1005,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13347339/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.639415740966797,
+        "rating": 7.639774322509766,
         "season": 5,
         "runtime": 41,
         "overview": "With the clock ticking, the trio doubles down to bring \"new\" and \"old\" forces together to bring down a killer \u2014 ending in one explosive showdown and the reveals they've been chasing all season.",
@@ -35314,14 +35314,14 @@
           "trakt": 11632335
         },
         "title": "USS Callister: Into Infinity",
-        "votes": 2994,
+        "votes": 2995,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11632335/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.7604899406433105,
+        "rating": 7.760570049285889,
         "season": 7,
         "runtime": 91,
         "overview": "Nanette Cole and the crew of the USS Callister are stranded in an infinite virtual universe, fighting for survival against 30 million players.",
@@ -35984,14 +35984,14 @@
           "trakt": 12391606
         },
         "title": "Straight to Hell",
-        "votes": 2422,
+        "votes": 2423,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12391606/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.051987648010254,
+        "rating": 8.051966667175293,
         "season": 1,
         "runtime": 60,
         "overview": "Mayor Fisk becomes Mayor Kingpin, and Daredevil is unleashed as chaos takes over the city.",
@@ -36018,14 +36018,14 @@
           "trakt": 13705270
         },
         "title": "The Northern Star",
-        "votes": 1619,
+        "votes": 1620,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13705270/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.7905964851379395,
+        "rating": 7.7907257080078125,
         "season": 2,
         "runtime": 53,
         "overview": "Daredevil is in hiding, but he isn't laying low. A shadowy player from Washington, D.C. emerges.",
@@ -38814,14 +38814,14 @@
           "trakt": 12103036
         },
         "title": "Cold Harbor",
-        "votes": 3868,
+        "votes": 3869,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12103036/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.459421157836914,
+        "rating": 8.459819793701172,
         "season": 2,
         "runtime": 80,
         "overview": "Mark forms a shaky alliance in an all-or-nothing play, while the team makes a dangerous last stand.",
@@ -45928,14 +45928,14 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 1854,
+        "votes": 1855,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.850060939788818,
+        "rating": 7.850142002105713,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
@@ -98775,14 +98775,14 @@
           "trakt": 11303352
         },
         "title": "Wallfacer",
-        "votes": 2592,
+        "votes": 2593,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11303352/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.473758697509766,
+        "rating": 7.47396183013916,
         "season": 1,
         "runtime": 57,
         "overview": "A high-level operation upends Saul's life. With emotions and expectations high, the probe launches into space as humanity enters a daunting new era.",
@@ -98970,14 +98970,14 @@
           "trakt": 7832608
         },
         "title": "In Seldon's Shadow",
-        "votes": 2491,
+        "votes": 2492,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832608/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.405057907104492,
+        "rating": 7.405296802520752,
         "season": 2,
         "runtime": 50,
         "overview": "Hari finds himself trapped in a mysterious prison. An assassination attempt leaves Day shaken. Gaal and Salvor devise an escape plan.",
@@ -99036,14 +99036,14 @@
           "trakt": 7832742
         },
         "title": "A Glimpse of Darkness",
-        "votes": 2336,
+        "votes": 2337,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832742/medium/screenshot.webp"
           ]
         },
         "number": 2,
-        "rating": 7.317638874053955,
+        "rating": 7.317930698394775,
         "season": 2,
         "runtime": 53,
         "overview": "Gaal has a disturbing vision. Day's bond with Queen Sareth grows stronger. The Vault opens and reveals a cryptic message.",
@@ -105311,14 +105311,14 @@
           "trakt": 9548552
         },
         "title": "Glorious Purpose",
-        "votes": 3836,
+        "votes": 3837,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/9548552/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.53726577758789,
+        "rating": 8.537647247314453,
         "season": 2,
         "runtime": 59,
         "overview": "Loki learns the true nature of 'glorious purpose' as he rectifies the past.",
@@ -105684,14 +105684,14 @@
           "trakt": 10812749
         },
         "title": "The Raven",
-        "votes": 1198,
+        "votes": 1199,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/10812749/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.242904663085938,
+        "rating": 8.24270248413086,
         "season": 1,
         "runtime": 77,
         "overview": "In 1980, Roderick and Madeline seize a chance to cement their fortune \u2014 for a price. Decades later, the remaining Ushers reckon with the consequences.",
@@ -130216,14 +130216,14 @@
           "trakt": 6017605
         },
         "title": "Saul Gone",
-        "votes": 3236,
+        "votes": 3237,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6017605/medium/screenshot.webp"
           ]
         },
         "number": 13,
-        "rating": 8.743489265441895,
+        "rating": 8.743877410888672,
         "season": 6,
         "runtime": 70,
         "overview": "Revelations. Regrets. RICO violations. Jimmy's worlds \u2014 and identities \u2014 converge in one final showdown.",
@@ -132463,14 +132463,14 @@
           "trakt": 14047204
         },
         "title": "ROMULUS S.V.",
-        "votes": 958,
+        "votes": 959,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14047204/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.69624137878418,
+        "rating": 7.693429946899414,
         "season": 2,
         "runtime": 52,
         "overview": "Six months after finishing his list, James Reece - the world's most wanted man - is still at sea reckoning with his remaining life after exacting revenge without constraint. Halfway across the world, Kate Buranek's notoriety from publishing Reece's story hinders her more than it helps as she navigates a bleak media landscape and shocking geopolitical events in the wake of Al-Qaeda's resurgence.",
@@ -133070,14 +133070,14 @@
           "trakt": 6010070
         },
         "title": "Part VI",
-        "votes": 3915,
+        "votes": 3916,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6010070/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.816563129425049,
+        "rating": 7.816099166870117,
         "season": 1,
         "runtime": 52,
         "overview": "Obi-Wan is drawn into a confrontation with Vader, as Luke's fate hangs in the balance.",
@@ -133087,7 +133087,7 @@
         "first_aired": "2022-06-22T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
-        "comment_count": 75,
+        "comment_count": 76,
         "during_credits": false,
         "original_title": "Part VI",
         "available_translations": [
@@ -146426,14 +146426,14 @@
           "trakt": 5364446
         },
         "title": "Book VII: Revelation",
-        "votes": 1224,
+        "votes": 1225,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5364446/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.807990550994873,
+        "rating": 7.808147430419922,
         "season": 1,
         "runtime": 65,
         "overview": "Night falls on Crockett Island as a tight-knit group of rebels take refuge where they can and forge a plan to control the chaos.",
@@ -148432,14 +148432,14 @@
           "trakt": 73629
         },
         "title": "Made in America",
-        "votes": 1322,
+        "votes": 1323,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/73629/medium/screenshot.webp"
           ]
         },
         "number": 21,
-        "rating": 8.319993019104004,
+        "rating": 8.321263313293457,
         "season": 6,
         "runtime": 61,
         "overview": "Tony seeks to find a peace with the Leotardo crew while dealing with rumors a member of his own crew may have flipped. A.J. makes a decision regarding his future and Junior's slide into dementia continues.",
@@ -200731,14 +200731,14 @@
           "trakt": 3465698
         },
         "title": "The Iron Throne",
-        "votes": 8705,
+        "votes": 8706,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3465698/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 6.509937763214111,
+        "rating": 6.509649276733398,
         "season": 8,
         "runtime": 80,
         "overview": "In the aftermath of the devastating attack on King's Landing, Daenerys must face the survivors.",
@@ -202152,14 +202152,14 @@
           "trakt": 3520766
         },
         "title": "She's Back",
-        "votes": 101,
+        "votes": 102,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3520766/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 6.811880111694336,
+        "rating": 6.813724517822266,
         "season": 3,
         "runtime": 32,
         "overview": "When Sophie learns that her TV show was canceled, she has second thoughts about the ex she left behind to pursue her acting dreams.",
@@ -205079,14 +205079,14 @@
           "trakt": 2859960
         },
         "title": "Chapter 73",
-        "votes": 980,
+        "votes": 981,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2859960/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 5.755101680755615,
+        "rating": 5.7512736320495605,
         "season": 6,
         "runtime": 55,
         "overview": "Claire tries to tarnish Frank's legacy. Doug provokes Claire by releasing excerpts from Frank's diary. A rift develops between the Shepherds.",
@@ -227119,14 +227119,14 @@
           "trakt": 1747195
         },
         "title": "Chapter 6: What the Hell Did I Do?",
-        "votes": 590,
+        "votes": 591,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/1747195/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.562708854675293,
+        "rating": 8.565140724182129,
         "season": 1,
         "runtime": 38,
         "overview": "Present day: Nearly a decade has passed since the filmmakers began investigating Robert Durst and his alleged crimes. They have spoken to more than 100 participants in Robert's story, including family, friends, police, lawyers, jurors and journalists in an attempt to get at the truth.",
@@ -227153,14 +227153,14 @@
           "trakt": 11700295
         },
         "title": "Why Are You Still Here?",
-        "votes": 230,
+        "votes": 231,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11700295/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.504347801208496,
+        "rating": 7.515151500701904,
         "season": 2,
         "runtime": 48,
         "overview": "As new evidence is revealed, Robert Durst is arrested and charged with Susan Berman's murder. But who will support Bob in his time of need?",

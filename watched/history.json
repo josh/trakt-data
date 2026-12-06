@@ -1,5 +1,41 @@
 [
   {
+    "id": 14689263418,
+    "watched_at": "2026-12-06T06:47:00.000Z",
+    "action": "checkin",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt33183754",
+        "plex": {
+          "guid": "65d63e3b687e2aaef7352730"
+        },
+        "tmdb": 5159097,
+        "tvdb": 11899501,
+        "trakt": 11527067
+      },
+      "title": "Birther of Worlds",
+      "number": 2,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 14689191188,
     "watched_at": "2026-12-06T04:30:00.000Z",
     "action": "watch",

@@ -18,16 +18,50 @@
     },
     "progress": {
       "aired": 8,
-      "completed": 1,
+      "completed": 2,
       "hidden": 0,
-      "last_watched_at": "2026-12-06T04:30:00.000Z",
+      "last_watched_at": "2026-12-06T06:47:00.000Z",
       "reset_at": null,
       "stats": {
-        "play_count": 1,
+        "play_count": 2,
         "minutes_left": 0,
         "minutes_watched": 0
       },
       "next_episode": {
+        "ids": {
+          "imdb": "tt33183755",
+          "plex": {
+            "guid": "673fb94fd5b70cc2376b47c2"
+          },
+          "tmdb": 7587517,
+          "tvdb": 11899502,
+          "trakt": 14338805
+        },
+        "title": "Ho, Ho, Folks",
+        "votes": 455,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14338805/medium/screenshot.webp"
+          ]
+        },
+        "number": 3,
+        "rating": 7.5164794921875,
+        "season": 1,
+        "runtime": 56,
+        "overview": "Cora risks exposure when her past deceit lands her brother in danger. Olwen's missteps force her to retrace her past with a missing Replicant.",
+        "released": "2026-11-24",
+        "number_abs": 3,
+        "updated_at": "2026-12-05T07:35:54.000Z",
+        "first_aired": "2026-11-25T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 1,
+        "during_credits": false,
+        "original_title": null,
+        "available_translations": [],
+        "effective_release_date": "2026-11-24T14:00:00.000Z"
+      },
+      "last_episode": {
         "ids": {
           "imdb": "tt33183754",
           "plex": {
@@ -38,14 +72,14 @@
           "trakt": 11527067
         },
         "title": "Birther of Worlds",
-        "votes": 590,
+        "votes": 592,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11527067/medium/screenshot.webp"
           ]
         },
         "number": 2,
-        "rating": 7.472879409790039,
+        "rating": 7.469593048095703,
         "season": 1,
         "runtime": 62,
         "overview": "Battling to cover up their own secrets, Cora and Olwen partner to hunt a rogue colleague.",
@@ -56,40 +90,6 @@
         "episode_type": "standard",
         "after_credits": false,
         "comment_count": 9,
-        "during_credits": false,
-        "original_title": null,
-        "available_translations": [],
-        "effective_release_date": "2026-11-24T14:00:00.000Z"
-      },
-      "last_episode": {
-        "ids": {
-          "imdb": "tt22077538",
-          "plex": {
-            "guid": "6224c3a8a782817fe2a9bce4"
-          },
-          "tmdb": 3553312,
-          "tvdb": 9351905,
-          "trakt": 5949868
-        },
-        "title": "Hades",
-        "votes": 842,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/5949868/medium/screenshot.webp"
-          ]
-        },
-        "number": 1,
-        "rating": 7.52256441116333,
-        "season": 1,
-        "runtime": 63,
-        "overview": "A brutal raid presses Cora to infiltrate the Los Angeles Police Department to retrieve a confiscated item that exposes a buried truth.",
-        "released": "2026-11-24",
-        "number_abs": 1,
-        "updated_at": "2026-12-03T07:10:33.000Z",
-        "first_aired": "2026-11-25T08:00:00.000Z",
-        "episode_type": "series_premiere",
-        "after_credits": false,
-        "comment_count": 22,
         "during_credits": false,
         "original_title": null,
         "available_translations": [],
@@ -1312,14 +1312,14 @@
           "trakt": 13705270
         },
         "title": "The Northern Star",
-        "votes": 1619,
+        "votes": 1620,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13705270/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.7905964851379395,
+        "rating": 7.7907257080078125,
         "season": 2,
         "runtime": 53,
         "overview": "Daredevil is in hiding, but he isn't laying low. A shadowy player from Washington, D.C. emerges.",
@@ -1346,14 +1346,14 @@
           "trakt": 12391606
         },
         "title": "Straight to Hell",
-        "votes": 2422,
+        "votes": 2423,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12391606/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.051987648010254,
+        "rating": 8.051966667175293,
         "season": 1,
         "runtime": 60,
         "overview": "Mayor Fisk becomes Mayor Kingpin, and Daredevil is unleashed as chaos takes over the city.",
@@ -2533,14 +2533,14 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 1854,
+        "votes": 1855,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.850060939788818,
+        "rating": 7.850142002105713,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
