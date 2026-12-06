@@ -1,5 +1,41 @@
 [
   {
+    "id": 14689395132,
+    "watched_at": "2026-12-06T08:50:00.000Z",
+    "action": "checkin",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt33183757",
+        "plex": {
+          "guid": "673fb94fd5b70cc2376b47d2"
+        },
+        "tmdb": 7587518,
+        "tvdb": 11899503,
+        "trakt": 14338806
+      },
+      "title": "Memory, Hither Come",
+      "number": 4,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 14689317029,
     "watched_at": "2026-12-06T07:43:00.000Z",
     "action": "checkin",
