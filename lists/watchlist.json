@@ -3172,30 +3172,6 @@
     "my_rating": null
   },
   {
-    "type": "show",
-    "show": {
-      "ids": {
-        "imdb": "tt18224594",
-        "plex": {
-          "guid": "6224c3a8a782817fe2a9bcd1",
-          "slug": null
-        },
-        "slug": "blade-runner-2099",
-        "tmdb": 171802,
-        "tvdb": 424855,
-        "trakt": 193839
-      },
-      "year": 2026,
-      "title": "Blade Runner 2099",
-      "aired_episodes": 8
-    },
-    "rank": 208,
-    "id": 1135642669,
-    "listed_at": "2024-12-08T06:02:01.000Z",
-    "notes": null,
-    "my_rating": null
-  },
-  {
     "type": "movie",
     "movie": {
       "ids": {
@@ -3629,7 +3605,7 @@
       "ids": {
         "imdb": "tt30292738",
         "plex": {
-          "guid": null,
+          "guid": "6903363524cca353eb8ee033",
           "slug": null
         },
         "slug": "kennedy-314706",
@@ -3688,6 +3664,30 @@
     "rank": 261,
     "id": 1565071387,
     "listed_at": "2026-12-06T00:04:47.000Z",
+    "notes": null,
+    "my_rating": null
+  },
+  {
+    "type": "show",
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    },
+    "rank": 262,
+    "id": 1565106191,
+    "listed_at": "2026-12-06T05:01:21.000Z",
     "notes": null,
     "my_rating": null
   }

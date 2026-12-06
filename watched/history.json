@@ -1,5 +1,41 @@
 [
   {
+    "id": 14689191188,
+    "watched_at": "2026-12-06T04:30:00.000Z",
+    "action": "watch",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt22077538",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bce4"
+        },
+        "tmdb": 3553312,
+        "tvdb": 9351905,
+        "trakt": 5949868
+      },
+      "title": "Hades",
+      "number": 1,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 1000004062408,
     "watched_at": "2026-12-05T06:01:00.000Z",
     "action": "scrobble",
@@ -1050,7 +1086,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt51042650",
         "plex": {
           "guid": "6ac39981e35a7e01007cd6e7"
         },
