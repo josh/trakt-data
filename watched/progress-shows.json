@@ -18,44 +18,10 @@
     },
     "progress": {
       "aired": 8,
-      "completed": 2,
-      "last_watched_at": "2026-12-06T06:47:00.000Z",
+      "completed": 3,
+      "last_watched_at": "2026-12-06T07:43:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt33183754",
-          "plex": {
-            "guid": "65d63e3b687e2aaef7352730"
-          },
-          "tmdb": 5159097,
-          "tvdb": 11899501,
-          "trakt": 11527067
-        },
-        "title": "Birther of Worlds",
-        "votes": 592,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/11527067/medium/screenshot.webp"
-          ]
-        },
-        "number": 2,
-        "rating": 7.469593048095703,
-        "season": 1,
-        "runtime": 62,
-        "overview": "Battling to cover up their own secrets, Cora and Olwen partner to hunt a rogue colleague.",
-        "released": "2026-11-24",
-        "number_abs": 2,
-        "updated_at": "2026-12-03T07:10:33.000Z",
-        "first_aired": "2026-11-25T08:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 9,
-        "during_credits": false,
-        "original_title": null,
-        "available_translations": [],
-        "effective_release_date": "2026-11-24T14:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt33183755",
           "plex": {
@@ -89,21 +55,55 @@
         "available_translations": [],
         "effective_release_date": "2026-11-24T14:00:00.000Z"
       },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt33183757",
+          "plex": {
+            "guid": "673fb94fd5b70cc2376b47d2"
+          },
+          "tmdb": 7587518,
+          "tvdb": 11899503,
+          "trakt": 14338806
+        },
+        "title": "Memory, Hither Come",
+        "votes": 394,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14338806/medium/screenshot.webp"
+          ]
+        },
+        "number": 4,
+        "rating": 7.593910217285156,
+        "season": 1,
+        "runtime": 53,
+        "overview": "Cora and Olwen track runaways to a Mexico City hideout. As dark ambitions clash with hidden secrets, both women confront painful pasts.",
+        "released": "2026-11-24",
+        "number_abs": 4,
+        "updated_at": "2026-12-03T07:10:33.000Z",
+        "first_aired": "2026-11-25T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 4,
+        "during_credits": false,
+        "original_title": null,
+        "available_translations": [],
+        "effective_release_date": "2026-11-24T14:00:00.000Z"
+      },
       "stats": {
-        "play_count": 2,
-        "minutes_watched": 125,
-        "minutes_left": 334
+        "play_count": 3,
+        "minutes_watched": 181,
+        "minutes_left": 278
       },
       "seasons": [
         {
           "number": 1,
           "title": "Miniseries",
           "aired": 8,
-          "completed": 2,
+          "completed": 3,
           "stats": {
-            "play_count": 2,
-            "minutes_watched": 125,
-            "minutes_left": 334
+            "play_count": 3,
+            "minutes_watched": 181,
+            "minutes_left": 278
           },
           "episodes": [
             {
@@ -126,11 +126,11 @@
             },
             {
               "number": 3,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-06T07:43:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 56
               }
             },
             {
@@ -16683,14 +16683,14 @@
           "trakt": 13820616
         },
         "title": "Songs for Raisa",
-        "votes": 512,
+        "votes": 513,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13820616/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.216829299926758,
+        "rating": 8.21640682220459,
         "season": 1,
         "runtime": 31,
         "overview": "After Katie sets the record straight, Greg grapples with their changing relationship and prepares to say goodbye to Ludlow.",
@@ -33659,14 +33659,14 @@
           "trakt": 12565649
         },
         "title": "My Controls",
-        "votes": 455,
+        "votes": 456,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12565649/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 9.142865180969238,
+        "rating": 9.138165473937988,
         "season": 2,
         "runtime": 59,
         "overview": "Nathan makes a big bet.",
@@ -40647,7 +40647,7 @@
           ]
         },
         "number": 10,
-        "rating": 8.237258911132812,
+        "rating": 8.237508773803711,
         "season": 2,
         "runtime": 59,
         "overview": "The rebels make their move\u2014and so does Juliette.",
@@ -40708,14 +40708,14 @@
           "trakt": 12958334
         },
         "title": "Who Are You?",
-        "votes": 3894,
+        "votes": 3895,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12958334/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.738831996917725,
+        "rating": 7.73864221572876,
         "season": 3,
         "runtime": 52,
         "overview": "New mayor Juliette can't remember anything from her time outside\u2014or her past.",
@@ -101340,14 +101340,14 @@
           "trakt": 11298723
         },
         "title": "Part Three: The Others",
-        "votes": 370,
+        "votes": 371,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11298723/medium/screenshot.webp"
           ]
         },
         "number": 3,
-        "rating": 7.951348304748535,
+        "rating": 7.951479434967041,
         "season": 1,
         "runtime": 43,
         "overview": "More attempted kidnappings lead detectives to a new \u2014 and unexpected \u2014 suspect. Aaron and Denise go head-to-head with the Vallejo Police Department.",
@@ -109988,14 +109988,14 @@
           "trakt": 7440302
         },
         "title": "Home",
-        "votes": 2399,
+        "votes": 2400,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7440302/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 6.71900749206543,
+        "rating": 6.719541072845459,
         "season": 1,
         "runtime": 36,
         "overview": "All hope for humanity rests on Fury's shoulders.",
@@ -115745,14 +115745,14 @@
           "trakt": 13018336
         },
         "title": "Baked Alaskas",
-        "votes": 456,
+        "votes": 457,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13018336/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.366199493408203,
+        "rating": 7.363210201263428,
         "season": 2,
         "runtime": 49,
         "overview": "Mason, Nadia, and Bernard hide across Europe after Season 1's events. While Mason battles identity issues and Nadia flees with her daughter from operative Aparna, Bernard allies with ex-CIA Agent Hutch to stop Paulo Braga. A secret emerges when Nadia faces Frank Sharpe.",
@@ -247959,14 +247959,14 @@
           "trakt": 73543
         },
         "title": "Felina",
-        "votes": 4985,
+        "votes": 4984,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/73543/medium/screenshot.webp"
           ]
         },
         "number": 16,
-        "rating": 9.331230163574219,
+        "rating": 9.331095695495605,
         "season": 5,
         "runtime": 56,
         "overview": "All bad things must come to an end.",
