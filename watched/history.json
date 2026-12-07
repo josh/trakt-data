@@ -1,5 +1,41 @@
 [
   {
+    "id": 14691979369,
+    "watched_at": "2026-12-07T07:20:00.000Z",
+    "action": "checkin",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt40670569",
+        "plex": {
+          "guid": "69c265900f0d783bf8f54da4"
+        },
+        "tmdb": 7587521,
+        "tvdb": 11899506,
+        "trakt": 14338809
+      },
+      "title": "One More Kiss, Dear",
+      "number": 7,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 14689495231,
     "watched_at": "2026-12-06T10:28:00.000Z",
     "action": "checkin",
@@ -582510,7 +582546,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt1213449",
         "plex": {
           "guid": "5d9c0b01ffd9ef001e9aed45"
         },
@@ -614084,7 +614120,7 @@
       "ids": {
         "imdb": "tt0878541",
         "plex": {
-          "guid": null
+          "guid": "5d9c0f5b7b5c2e001e6a1ab3"
         },
         "tmdb": 307656,
         "tvdb": 311860,
@@ -615056,7 +615092,7 @@
       "ids": {
         "imdb": "tt0868518",
         "plex": {
-          "guid": null
+          "guid": "5d9c0f5b7b5c2e001e6a1ab7"
         },
         "tmdb": 307655,
         "tvdb": 311859,
@@ -651632,7 +651668,7 @@
       "ids": {
         "imdb": "tt0683768",
         "plex": {
-          "guid": null
+          "guid": "5d9c0f5bffd9ef001e9dac0a"
         },
         "tmdb": 307597,
         "tvdb": 302049,
