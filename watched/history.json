@@ -1,5 +1,77 @@
 [
   {
+    "id": 1958096068630438,
+    "watched_at": "2026-12-14T04:22:00.000Z",
+    "action": "checkin",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt39312919",
+        "plex": {
+          "guid": "69ff8811052d3514c2697cdc"
+        },
+        "tmdb": 7970308,
+        "tvdb": 11774141,
+        "trakt": 14572568
+      },
+      "title": "Faking It",
+      "number": 5,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt8014982",
+        "plex": {
+          "guid": "6825bfc135392c101e088036",
+          "slug": null
+        },
+        "slug": "the-body-2026",
+        "tmdb": 291507,
+        "tvdb": 463695,
+        "trakt": 285725
+      },
+      "year": 2026,
+      "title": "The Body",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "id": 1958095934412652,
+    "watched_at": "2026-12-14T03:24:00.000Z",
+    "action": "watch",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt39312917",
+        "plex": {
+          "guid": "69ff8811052d3514c2697cdb"
+        },
+        "tmdb": 7970307,
+        "tvdb": 11774140,
+        "trakt": 14572567
+      },
+      "title": "I Saw Grace Franklin with the Devil",
+      "number": 4,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt8014982",
+        "plex": {
+          "guid": "6825bfc135392c101e088036",
+          "slug": null
+        },
+        "slug": "the-body-2026",
+        "tmdb": 291507,
+        "tvdb": 463695,
+        "trakt": 285725
+      },
+      "year": 2026,
+      "title": "The Body",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 1918211123264606,
     "watched_at": "2026-12-09T07:58:00.000Z",
     "action": "scrobble",
@@ -990,7 +1062,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt51884265",
         "plex": {
           "guid": "6ac39980e35a7e01007cd6e5"
         },
@@ -1882,7 +1954,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt50688772",
         "plex": {
           "guid": "6ad1f9e521db8534443963a3"
         },
@@ -1958,7 +2030,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt50371586",
         "plex": {
           "guid": "6ad1f9e521db8534443963a2"
         },
@@ -49764,7 +49836,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -49800,7 +49872,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -49836,7 +49908,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -49872,7 +49944,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -49908,7 +49980,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -49944,7 +50016,7 @@
       },
       "year": 2024,
       "title": "It's Florida, Man.",
-      "aired_episodes": 13
+      "aired_episodes": 14
     }
   },
   {
@@ -69164,42 +69236,6 @@
       },
       "title": "V LUCIO",
       "number": 5,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt11016042",
-        "plex": {
-          "guid": "5e160e7c2b8866001e609ba8",
-          "slug": "ripley"
-        },
-        "slug": "ripley",
-        "tmdb": 94028,
-        "tvdb": 372727,
-        "trakt": 155523
-      },
-      "year": 2024,
-      "title": "RIPLEY",
-      "aired_episodes": 8
-    }
-  },
-  {
-    "id": 984923318392858,
-    "watched_at": "2024-04-21T03:38:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt11126560",
-        "plex": {
-          "guid": "63e798801932f3a40afa19d1"
-        },
-        "tmdb": 4225829,
-        "tvdb": 10189545,
-        "trakt": 7321866
-      },
-      "title": "IV LA DOLCE VITA",
-      "number": 4,
       "season": 1
     },
     "show": {
@@ -148484,42 +148520,6 @@
     }
   },
   {
-    "id": 230937111004469,
-    "watched_at": "2022-06-27T21:09:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt4071618",
-        "plex": {
-          "guid": "5d9c0fe2e98e47001eb62b0e"
-        },
-        "tmdb": 1041637,
-        "tvdb": 5099184,
-        "trakt": 1704231
-      },
-      "title": "Chapter Three: Blue Religion",
-      "number": 3,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3502248",
-        "plex": {
-          "guid": "5d9c08364eefaa001f5d85c5",
-          "slug": "bosch"
-        },
-        "slug": "bosch",
-        "tmdb": 60585,
-        "tvdb": 277928,
-        "trakt": 60169
-      },
-      "year": 2015,
-      "title": "Bosch",
-      "aired_episodes": 68
-    }
-  },
-  {
     "id": 230937111004468,
     "watched_at": "2022-06-27T21:08:00.000Z",
     "action": "watch",
@@ -151497,42 +151497,6 @@
       "year": 2022,
       "title": "Obi-Wan Kenobi",
       "aired_episodes": 6
-    }
-  },
-  {
-    "id": 803889506343038,
-    "watched_at": "2022-05-28T04:14:00.000Z",
-    "action": "checkin",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt16288726",
-        "plex": {
-          "guid": "6234c43b85fe33854df79dc7"
-        },
-        "tmdb": 3602747,
-        "tvdb": 8897172,
-        "trakt": 5973059
-      },
-      "title": "Backwards and Forwards",
-      "number": 8,
-      "season": 2
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt7569576",
-        "plex": {
-          "guid": "5e160e744e7a9b001ec04930",
-          "slug": "the-flight-attendant"
-        },
-        "slug": "the-flight-attendant",
-        "tmdb": 93287,
-        "tvdb": 366625,
-        "trakt": 153823
-      },
-      "year": 2020,
-      "title": "The Flight Attendant",
-      "aired_episodes": 16
     }
   },
   {
@@ -209636,42 +209600,6 @@
     }
   },
   {
-    "id": 15382767933242,
-    "watched_at": "2020-12-09T04:42:00.000Z",
-    "action": "checkin",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt0583433",
-        "plex": {
-          "guid": "5d9c12a3e9d5a1001f4ffd50"
-        },
-        "tmdb": 87632,
-        "tvdb": 852891,
-        "trakt": 98226
-      },
-      "title": "The Last One",
-      "number": 17,
-      "season": 10
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0108778",
-        "plex": {
-          "guid": "5d9c086d2192ba001f3101c6",
-          "slug": "friends-1"
-        },
-        "slug": "friends",
-        "tmdb": 1668,
-        "tvdb": 79168,
-        "trakt": 1657
-      },
-      "year": 1994,
-      "title": "Friends",
-      "aired_episodes": 228
-    }
-  },
-  {
     "id": 15382767933217,
     "watched_at": "2020-12-09T04:17:00.000Z",
     "action": "checkin",
@@ -213673,42 +213601,6 @@
       "title": "The One Where No One Proposes",
       "number": 1,
       "season": 9
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0108778",
-        "plex": {
-          "guid": "5d9c086d2192ba001f3101c6",
-          "slug": "friends-1"
-        },
-        "slug": "friends",
-        "tmdb": 1668,
-        "tvdb": 79168,
-        "trakt": 1657
-      },
-      "year": 1994,
-      "title": "Friends",
-      "aired_episodes": 228
-    }
-  },
-  {
-    "id": 15377130757127,
-    "watched_at": "2020-11-17T07:03:00.000Z",
-    "action": "checkin",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt0583471",
-        "plex": {
-          "guid": "5d9c12a22192ba001f386087"
-        },
-        "tmdb": 87405,
-        "tvdb": 304014,
-        "trakt": 98184
-      },
-      "title": "The One Where Rachel Has a Baby",
-      "number": 23,
-      "season": 8
     },
     "show": {
       "ids": {
@@ -222904,42 +222796,6 @@
     }
   },
   {
-    "id": 15367332778725,
-    "watched_at": "2020-09-19T18:45:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt0583500",
-        "plex": {
-          "guid": "5d9c12a22192ba001f38605d"
-        },
-        "tmdb": 86620,
-        "tvdb": 303940,
-        "trakt": 98111
-      },
-      "title": "The One in Vegas",
-      "number": 23,
-      "season": 5
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0108778",
-        "plex": {
-          "guid": "5d9c086d2192ba001f3101c6",
-          "slug": "friends-1"
-        },
-        "slug": "friends",
-        "tmdb": 1668,
-        "tvdb": 79168,
-        "trakt": 1657
-      },
-      "year": 1994,
-      "title": "Friends",
-      "aired_episodes": 228
-    }
-  },
-  {
     "id": 15367332778723,
     "watched_at": "2020-09-19T18:43:00.000Z",
     "action": "watch",
@@ -231785,42 +231641,6 @@
       "year": 2017,
       "title": "Dark",
       "aired_episodes": 26
-    }
-  },
-  {
-    "id": 15364111484220,
-    "watched_at": "2020-08-02T20:12:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt0583566",
-        "plex": {
-          "guid": "5d9c12a2ffd9ef001ea02973"
-        },
-        "tmdb": 86432,
-        "tvdb": 303916,
-        "trakt": 98087
-      },
-      "title": "The One with Ross's Wedding",
-      "number": 23,
-      "season": 4
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0108778",
-        "plex": {
-          "guid": "5d9c086d2192ba001f3101c6",
-          "slug": "friends-1"
-        },
-        "slug": "friends",
-        "tmdb": 1668,
-        "tvdb": 79168,
-        "trakt": 1657
-      },
-      "year": 1994,
-      "title": "Friends",
-      "aired_episodes": 228
     }
   },
   {
@@ -241713,42 +241533,6 @@
       "year": 2020,
       "title": "Mrs. America",
       "aired_episodes": 9
-    }
-  },
-  {
-    "id": 561849441933467,
-    "watched_at": "2020-06-21T18:35:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt12092546",
-        "plex": {
-          "guid": "5ec3c95a4b4566003b52a099"
-        },
-        "tmdb": 2314853,
-        "tvdb": 7736907,
-        "trakt": 4169720
-      },
-      "title": "Episode 534",
-      "number": 19,
-      "season": 18
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0350448",
-        "plex": {
-          "guid": "5d9c082dffd9ef001e98ecc9",
-          "slug": "real-time-with-bill-maher"
-        },
-        "slug": "real-time-with-bill-maher",
-        "tmdb": 4419,
-        "tvdb": 72231,
-        "trakt": 4395
-      },
-      "year": 2003,
-      "title": "Real Time with Bill Maher",
-      "aired_episodes": 750
     }
   },
   {
@@ -255150,7 +254934,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt13787792",
         "plex": {
           "guid": "5e9e9b88675813004148fa9e"
         },
@@ -258746,7 +258530,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12111240",
         "plex": {
           "guid": "5e8f16e7df61cf003e7683a8"
         },
@@ -259126,7 +258910,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12111236",
         "plex": {
           "guid": "5e8f16e7df61cf003e7683a6"
         },
@@ -299656,42 +299440,6 @@
     }
   },
   {
-    "id": 300777572345941,
-    "watched_at": "2018-12-15T01:25:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": null,
-        "plex": {
-          "guid": null
-        },
-        "tmdb": 1609375,
-        "tvdb": 5602713,
-        "trakt": 2224583
-      },
-      "title": "Very British Problems with Friends",
-      "number": 2,
-      "season": 2
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt4960806",
-        "plex": {
-          "guid": "5d9c08b87d06d9001ffd4d3c",
-          "slug": "very-british-problems"
-        },
-        "slug": "very-british-problems",
-        "tmdb": 83629,
-        "tvdb": 299451,
-        "trakt": 101189
-      },
-      "year": 2015,
-      "title": "Very British Problems",
-      "aired_episodes": 7
-    }
-  },
-  {
     "id": 300777572345937,
     "watched_at": "2018-12-15T01:21:00.000Z",
     "action": "watch",
@@ -325724,42 +325472,6 @@
     }
   },
   {
-    "id": 155398163511821,
-    "watched_at": "2018-04-11T21:33:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt3249590",
-        "plex": {
-          "guid": "5d9c0d0008fddd001f2d1cef"
-        },
-        "tmdb": 1091809,
-        "tvdb": 4663044,
-        "trakt": 1141422
-      },
-      "title": "Louisiana",
-      "number": 4,
-      "season": 2
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt2510616",
-        "plex": {
-          "guid": "5d9c0804e98e47001eb057e4",
-          "slug": "the-mind-of-a-chef"
-        },
-        "slug": "the-mind-of-a-chef",
-        "tmdb": 63397,
-        "tvdb": 263160,
-        "trakt": 68331
-      },
-      "year": 2012,
-      "title": "The Mind of a Chef",
-      "aired_episodes": 86
-    }
-  },
-  {
     "id": 155398163511812,
     "watched_at": "2018-04-11T21:24:00.000Z",
     "action": "watch",
@@ -330581,42 +330293,6 @@
       "title": "Kevin Hart: You Look Amazing in the Wind",
       "number": 1,
       "season": 5
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt2314952",
-        "plex": {
-          "guid": "5d9c07ece98e47001eb0324a",
-          "slug": "comedians-in-cars-getting-coffee"
-        },
-        "slug": "comedians-in-cars-getting-coffee",
-        "tmdb": 59717,
-        "tvdb": 260845,
-        "trakt": 59320
-      },
-      "year": 2012,
-      "title": "Comedians in Cars Getting Coffee",
-      "aired_episodes": 84
-    }
-  },
-  {
-    "id": 264015604629845,
-    "watched_at": "2018-02-03T22:13:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt5271152",
-        "plex": {
-          "guid": "67e63eefe284cd43878b2d69"
-        },
-        "tmdb": 1149915,
-        "tvdb": 5299277,
-        "trakt": 1950685
-      },
-      "title": "President Barack Obama: Just Tell Him You're the President",
-      "number": 1,
-      "season": 7
     },
     "show": {
       "ids": {
@@ -343100,42 +342776,6 @@
     }
   },
   {
-    "id": 308902710186651,
-    "watched_at": "2017-07-05T19:39:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt6022332",
-        "plex": {
-          "guid": "5d9c10e71cae62001f76ce67"
-        },
-        "tmdb": 1319897,
-        "tvdb": 6049573,
-        "trakt": 2285120
-      },
-      "title": "Part 27",
-      "number": 4,
-      "season": 3
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3520702",
-        "plex": {
-          "guid": "5d9c0850e264b7001fc41047",
-          "slug": "bloodline"
-        },
-        "slug": "bloodline",
-        "tmdb": 61986,
-        "tvdb": 287314,
-        "trakt": 81282
-      },
-      "year": 2015,
-      "title": "Bloodline",
-      "aired_episodes": 33
-    }
-  },
-  {
     "id": 308902710186650,
     "watched_at": "2017-07-05T19:38:00.000Z",
     "action": "watch",
@@ -343152,78 +342792,6 @@
       },
       "title": "Part 27",
       "number": 4,
-      "season": 3
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3520702",
-        "plex": {
-          "guid": "5d9c0850e264b7001fc41047",
-          "slug": "bloodline"
-        },
-        "slug": "bloodline",
-        "tmdb": 61986,
-        "tvdb": 287314,
-        "trakt": 81282
-      },
-      "year": 2015,
-      "title": "Bloodline",
-      "aired_episodes": 33
-    }
-  },
-  {
-    "id": 308902575968885,
-    "watched_at": "2017-07-05T19:01:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt6022324",
-        "plex": {
-          "guid": "5d9c10e77b5c2e001e6b593c"
-        },
-        "tmdb": 1319896,
-        "tvdb": 6049572,
-        "trakt": 2285119
-      },
-      "title": "Part 26",
-      "number": 3,
-      "season": 3
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3520702",
-        "plex": {
-          "guid": "5d9c0850e264b7001fc41047",
-          "slug": "bloodline"
-        },
-        "slug": "bloodline",
-        "tmdb": 61986,
-        "tvdb": 287314,
-        "trakt": 81282
-      },
-      "year": 2015,
-      "title": "Bloodline",
-      "aired_episodes": 33
-    }
-  },
-  {
-    "id": 308902575968870,
-    "watched_at": "2017-07-05T18:46:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt6022324",
-        "plex": {
-          "guid": "5d9c10e77b5c2e001e6b593c"
-        },
-        "tmdb": 1319896,
-        "tvdb": 6049572,
-        "trakt": 2285119
-      },
-      "title": "Part 26",
-      "number": 3,
       "season": 3
     },
     "show": {
@@ -348812,42 +348380,6 @@
     }
   },
   {
-    "id": 339059151811610,
-    "watched_at": "2017-03-19T23:54:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt6617876",
-        "plex": {
-          "guid": "5d9c0c162df347001e3d3339"
-        },
-        "tmdb": 1284025,
-        "tvdb": 5988128,
-        "trakt": 2509803
-      },
-      "title": "Episode 2",
-      "number": 2,
-      "season": 24
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt1628033",
-        "plex": {
-          "guid": "5d9c07fd02391c001f57e02f",
-          "slug": "top-gear"
-        },
-        "slug": "top-gear",
-        "tmdb": 45,
-        "tvdb": 74608,
-        "trakt": 45
-      },
-      "year": 2002,
-      "title": "Top Gear",
-      "aired_episodes": 230
-    }
-  },
-  {
     "id": 339059151811593,
     "watched_at": "2017-03-19T23:37:00.000Z",
     "action": "watch",
@@ -348917,42 +348449,6 @@
       "year": 2016,
       "title": "Top Gear: Extra Gear",
       "aired_episodes": 24
-    }
-  },
-  {
-    "id": 339059151811560,
-    "watched_at": "2017-03-19T23:04:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt6617876",
-        "plex": {
-          "guid": "5d9c0c162df347001e3d3339"
-        },
-        "tmdb": 1284025,
-        "tvdb": 5988128,
-        "trakt": 2509803
-      },
-      "title": "Episode 2",
-      "number": 2,
-      "season": 24
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt1628033",
-        "plex": {
-          "guid": "5d9c07fd02391c001f57e02f",
-          "slug": "top-gear"
-        },
-        "slug": "top-gear",
-        "tmdb": 45,
-        "tvdb": 74608,
-        "trakt": 45
-      },
-      "year": 2002,
-      "title": "Top Gear",
-      "aired_episodes": 230
     }
   },
   {
@@ -349641,42 +349137,6 @@
       "year": 2011,
       "title": "Homeland",
       "aired_episodes": 96
-    }
-  },
-  {
-    "id": 300889240561206,
-    "watched_at": "2017-03-06T03:34:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt4959736",
-        "plex": {
-          "guid": "5d9c0e1e705e7a001e7246a1"
-        },
-        "tmdb": 1261513,
-        "tvdb": 5603947,
-        "trakt": 2225415
-      },
-      "title": "Living the Dream",
-      "number": 3,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3920596",
-        "plex": {
-          "guid": "5d9c08182df347001e3aac0b",
-          "slug": "big-little-lies"
-        },
-        "slug": "big-little-lies",
-        "tmdb": 66292,
-        "tvdb": 305719,
-        "trakt": 104648
-      },
-      "year": 2017,
-      "title": "Big Little Lies",
-      "aired_episodes": 14
     }
   },
   {
@@ -352108,42 +351568,6 @@
     }
   },
   {
-    "id": 321060286004318,
-    "watched_at": "2017-02-15T07:58:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt5980392",
-        "plex": {
-          "guid": "5d9c121808fddd001f3130ee"
-        },
-        "tmdb": 1231710,
-        "tvdb": 5795173,
-        "trakt": 2375701
-      },
-      "title": "Ninth Episode",
-      "number": 10,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt3655448",
-        "plex": {
-          "guid": "5d9c086846115600200a9d66",
-          "slug": "the-young-pope"
-        },
-        "slug": "the-young-pope",
-        "tmdb": 62699,
-        "tvdb": 313969,
-        "trakt": 108927
-      },
-      "year": 2016,
-      "title": "The Young Pope",
-      "aired_episodes": 10
-    }
-  },
-  {
     "id": 321060286004292,
     "watched_at": "2017-02-15T07:32:00.000Z",
     "action": "watch",
@@ -352693,42 +352117,6 @@
       "year": 2005,
       "title": "It's Always Sunny in Philadelphia",
       "aired_episodes": 187
-    }
-  },
-  {
-    "id": 334544604256649,
-    "watched_at": "2017-02-09T03:21:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt5937622",
-        "plex": {
-          "guid": "5d9c0de1e98e47001eb45f54"
-        },
-        "tmdb": 1263655,
-        "tvdb": 5936458,
-        "trakt": 2476167
-      },
-      "title": "We Can Kill People",
-      "number": 3,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt5580540",
-        "plex": {
-          "guid": "5d9c08143c3f87001f346c61",
-          "slug": "santa-clarita-diet"
-        },
-        "slug": "santa-clarita-diet",
-        "tmdb": 69470,
-        "tvdb": 320450,
-        "trakt": 113506
-      },
-      "year": 2017,
-      "title": "Santa Clarita Diet",
-      "aired_episodes": 30
     }
   },
   {
@@ -355444,78 +354832,6 @@
     }
   },
   {
-    "id": 318078907512451,
-    "watched_at": "2016-12-08T00:35:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt5220026",
-        "plex": {
-          "guid": "5d9c0ceb46115600200bbca8"
-        },
-        "tmdb": 1228543,
-        "tvdb": 5765513,
-        "trakt": 2353488
-      },
-      "title": "The Well-Tempered Clavier",
-      "number": 9,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0475784",
-        "plex": {
-          "guid": "5d9c0803705e7a001e6cfb54",
-          "slug": "westworld"
-        },
-        "slug": "westworld",
-        "tmdb": 63247,
-        "tvdb": 296762,
-        "trakt": 99718
-      },
-      "year": 2016,
-      "title": "Westworld",
-      "aired_episodes": 36
-    }
-  },
-  {
-    "id": 318078907512418,
-    "watched_at": "2016-12-08T00:02:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt5220026",
-        "plex": {
-          "guid": "5d9c0ceb46115600200bbca8"
-        },
-        "tmdb": 1228543,
-        "tvdb": 5765513,
-        "trakt": 2353488
-      },
-      "title": "The Well-Tempered Clavier",
-      "number": 9,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0475784",
-        "plex": {
-          "guid": "5d9c0803705e7a001e6cfb54",
-          "slug": "westworld"
-        },
-        "slug": "westworld",
-        "tmdb": 63247,
-        "tvdb": 296762,
-        "trakt": 99718
-      },
-      "year": 2016,
-      "title": "Westworld",
-      "aired_episodes": 36
-    }
-  },
-  {
     "id": 318078907512416,
     "watched_at": "2016-12-08T00:00:00.000Z",
     "action": "watch",
@@ -356297,42 +355613,6 @@
       "year": 2011,
       "title": "Black Mirror",
       "aired_episodes": 33
-    }
-  },
-  {
-    "id": 264764807313893,
-    "watched_at": "2016-10-24T02:45:00.000Z",
-    "action": "watch",
-    "type": "episode",
-    "episode": {
-      "ids": {
-        "imdb": "tt4625862",
-        "plex": {
-          "guid": "5d9c0ceb705e7a001e714bfb"
-        },
-        "tmdb": 1224969,
-        "tvdb": 5748837,
-        "trakt": 1956267
-      },
-      "title": "Dissonance Theory",
-      "number": 4,
-      "season": 1
-    },
-    "show": {
-      "ids": {
-        "imdb": "tt0475784",
-        "plex": {
-          "guid": "5d9c0803705e7a001e6cfb54",
-          "slug": "westworld"
-        },
-        "slug": "westworld",
-        "tmdb": 63247,
-        "tvdb": 296762,
-        "trakt": 99718
-      },
-      "year": 2016,
-      "title": "Westworld",
-      "aired_episodes": 36
     }
   },
   {
@@ -579890,7 +579170,7 @@
         "tvdb": 378099,
         "trakt": 395473
       },
-      "title": "Episode #5.9",
+      "title": "The Mole 3.0, Episode 9",
       "number": 9,
       "season": 5
     },
@@ -580286,7 +579566,7 @@
         "tvdb": 376525,
         "trakt": 395472
       },
-      "title": "Episode #5.8",
+      "title": "The Mole 3.0, Episode 8",
       "number": 8,
       "season": 5
     },
@@ -580682,7 +579962,7 @@
         "tvdb": 375531,
         "trakt": 395471
       },
-      "title": "Episode #5.7",
+      "title": "The Mole 3.0, Episode 7",
       "number": 7,
       "season": 5
     },
@@ -581078,7 +580358,7 @@
         "tvdb": 375364,
         "trakt": 395470
       },
-      "title": "Take a Closer Look",
+      "title": "The Mole 3.0, Episode 6",
       "number": 6,
       "season": 5
     },
@@ -581186,7 +580466,7 @@
         "tvdb": 373927,
         "trakt": 395469
       },
-      "title": "Episode #5.5",
+      "title": "The Mole 3.0, Episode 5",
       "number": 5,
       "season": 5
     },
@@ -581546,7 +580826,7 @@
         "tvdb": 372016,
         "trakt": 395468
       },
-      "title": "Episode #5.4",
+      "title": "The Mole 3.0, Episode 4",
       "number": 4,
       "season": 5
     },
@@ -581906,7 +581186,7 @@
         "tvdb": 372015,
         "trakt": 395467
       },
-      "title": "Episode #5.3",
+      "title": "The Mole 3.0, Episode 3",
       "number": 3,
       "season": 5
     },
@@ -582230,7 +581510,7 @@
         "tvdb": 369636,
         "trakt": 395466
       },
-      "title": "Episode #5.2",
+      "title": "The Mole 3.0, Episode 2",
       "number": 2,
       "season": 5
     },
@@ -667470,7 +666750,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0935751",
         "plex": {
           "guid": "5e16164e141119002055d498"
         },
@@ -667686,7 +666966,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0935750",
         "plex": {
           "guid": "5e16164e141119002055d49b"
         },
@@ -667938,7 +667218,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0650341",
         "plex": {
           "guid": "5e16164e141119002055d49e"
         },
