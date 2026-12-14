@@ -18,51 +18,10 @@
     },
     "progress": {
       "aired": 24,
-      "completed": 23,
-      "last_watched_at": "2026-12-14T04:59:00.000Z",
+      "completed": 24,
+      "last_watched_at": "2026-12-14T05:45:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt40238645",
-          "plex": {
-            "guid": "6a4e4561652628de389ac537"
-          },
-          "tmdb": 7442181,
-          "tvdb": 11868161,
-          "trakt": 14275407
-        },
-        "title": "Is That All There Is?",
-        "votes": 121,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14275407/medium/screenshot.webp"
-          ]
-        },
-        "number": 7,
-        "rating": 7.570235252380371,
-        "season": 3,
-        "runtime": 30,
-        "overview": "Ash attends her Nan's funeral, where she reunites with her long-absent father. Gordon and Heavy help their mum move into an aged care home.",
-        "released": "2026-08-31",
-        "number_abs": 23,
-        "updated_at": "2026-11-10T19:51:00.000Z",
-        "first_aired": "2026-08-31T02:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 0,
-        "during_credits": false,
-        "original_title": "Is That All There Is?",
-        "available_translations": [
-          "en",
-          "es",
-          "he",
-          "nl",
-          "sv",
-          "zh"
-        ],
-        "effective_release_date": "2026-08-31T02:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt40238646",
           "plex": {
@@ -103,10 +62,11 @@
         ],
         "effective_release_date": "2026-09-07T02:00:00.000Z"
       },
+      "next_episode": null,
       "stats": {
-        "play_count": 23,
-        "minutes_watched": 652,
-        "minutes_left": 36
+        "play_count": 24,
+        "minutes_watched": 688,
+        "minutes_left": 0
       },
       "seasons": [
         {
@@ -283,11 +243,11 @@
           "number": 3,
           "title": "Season 3",
           "aired": 8,
-          "completed": 7,
+          "completed": 8,
           "stats": {
-            "play_count": 7,
-            "minutes_watched": 210,
-            "minutes_left": 36
+            "play_count": 8,
+            "minutes_watched": 246,
+            "minutes_left": 0
           },
           "episodes": [
             {
@@ -355,11 +315,11 @@
             },
             {
               "number": 8,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-14T05:45:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 36
               }
             }
           ]
@@ -586,14 +546,14 @@
           "trakt": 14338810
         },
         "title": "Share the Fantasy",
-        "votes": 493,
+        "votes": 494,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14338810/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.855987548828125,
+        "rating": 7.858303546905518,
         "season": 1,
         "runtime": 62,
         "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged.",
@@ -31732,14 +31692,14 @@
           "trakt": 12855315
         },
         "title": "The Beast in Me",
-        "votes": 2792,
+        "votes": 2793,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12855315/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.244956970214844,
+        "rating": 8.244869232177734,
         "season": 1,
         "runtime": 55,
         "overview": "Kevin takes care of a problem. Maeve spills the tea.",
@@ -33708,14 +33668,14 @@
           "trakt": 12565649
         },
         "title": "My Controls",
-        "votes": 469,
+        "votes": 470,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12565649/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 9.140729904174805,
+        "rating": 9.142558097839355,
         "season": 2,
         "runtime": 59,
         "overview": "Nathan makes a big bet.",
@@ -49776,14 +49736,14 @@
           "trakt": 11455847
         },
         "title": "Entanglement",
-        "votes": 1968,
+        "votes": 1969,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11455847/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.881097316741943,
+        "rating": 7.882173538208008,
         "season": 1,
         "runtime": 62,
         "overview": "The Dessens' world comes crashing down.",
@@ -132614,14 +132574,14 @@
           "trakt": 14047204
         },
         "title": "ROMULUS S.V.",
-        "votes": 990,
+        "votes": 991,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14047204/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.689898490905762,
+        "rating": 7.688193321228027,
         "season": 2,
         "runtime": 52,
         "overview": "Six months after finishing his list, James Reece - the world's most wanted man - is still at sea reckoning with his remaining life after exacting revenge without constraint. Halfway across the world, Kate Buranek's notoriety from publishing Reece's story hinders her more than it helps as she navigates a bleak media landscape and shocking geopolitical events in the wake of Al-Qaeda's resurgence.",
