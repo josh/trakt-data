@@ -2,6 +2,375 @@
   {
     "show": {
       "ids": {
+        "imdb": "tt18228732",
+        "plex": {
+          "guid": "62a0cbbe56c3f99d10107c85",
+          "slug": "colin-from-accounts"
+        },
+        "slug": "colin-from-accounts",
+        "tmdb": 203614,
+        "tvdb": 421974,
+        "trakt": 200172
+      },
+      "year": 2022,
+      "title": "Colin from Accounts",
+      "aired_episodes": 24
+    },
+    "progress": {
+      "aired": 24,
+      "completed": 23,
+      "last_watched_at": "2026-12-14T04:59:00.000Z",
+      "reset_at": null,
+      "last_episode": {
+        "ids": {
+          "imdb": "tt40238645",
+          "plex": {
+            "guid": "6a4e4561652628de389ac537"
+          },
+          "tmdb": 7442181,
+          "tvdb": 11868161,
+          "trakt": 14275407
+        },
+        "title": "Is That All There Is?",
+        "votes": 121,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14275407/medium/screenshot.webp"
+          ]
+        },
+        "number": 7,
+        "rating": 7.570235252380371,
+        "season": 3,
+        "runtime": 30,
+        "overview": "Ash attends her Nan's funeral, where she reunites with her long-absent father. Gordon and Heavy help their mum move into an aged care home.",
+        "released": "2026-08-31",
+        "number_abs": 23,
+        "updated_at": "2026-11-10T19:51:00.000Z",
+        "first_aired": "2026-08-31T02:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 0,
+        "during_credits": false,
+        "original_title": "Is That All There Is?",
+        "available_translations": [
+          "en",
+          "es",
+          "he",
+          "nl",
+          "sv",
+          "zh"
+        ],
+        "effective_release_date": "2026-08-31T02:00:00.000Z"
+      },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt40238646",
+          "plex": {
+            "guid": "6a467c563cf6afb26b01c323"
+          },
+          "tmdb": 7442184,
+          "tvdb": 11868162,
+          "trakt": 14275410
+        },
+        "title": "Rum 'n' Raisin",
+        "votes": 149,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14275410/medium/screenshot.webp"
+          ]
+        },
+        "number": 8,
+        "rating": 8.664402961730957,
+        "season": 3,
+        "runtime": 36,
+        "overview": "Ash grapples with Gordon's behaviour at Brett's party. Lynette and Lee face trouble with the law. Colin's misadventure with a bag of raisins brings Ash and Gordon back together where their relationship first began. Series finale.",
+        "released": "2026-09-07",
+        "number_abs": 24,
+        "updated_at": "2026-12-02T11:05:29.000Z",
+        "first_aired": "2026-09-07T02:00:00.000Z",
+        "episode_type": "season_finale",
+        "after_credits": false,
+        "comment_count": 3,
+        "during_credits": false,
+        "original_title": "Rum 'n' Raisin",
+        "available_translations": [
+          "en",
+          "es",
+          "he",
+          "nl",
+          "sv",
+          "zh"
+        ],
+        "effective_release_date": "2026-09-07T02:00:00.000Z"
+      },
+      "stats": {
+        "play_count": 23,
+        "minutes_watched": 652,
+        "minutes_left": 36
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "title": "Season 1",
+          "aired": 8,
+          "completed": 8,
+          "stats": {
+            "play_count": 8,
+            "minutes_watched": 225,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2023-12-22T07:30:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 33
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2023-12-23T06:17:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2023-12-23T06:42:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2023-12-29T07:31:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2023-12-30T07:28:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 31
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2024-01-01T06:10:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 27
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2024-01-01T06:53:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2024-01-01T07:18:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Season 2",
+          "aired": 8,
+          "completed": 8,
+          "stats": {
+            "play_count": 8,
+            "minutes_watched": 217,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2024-06-08T06:00:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 25
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2024-06-08T06:27:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2024-06-08T07:00:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2024-06-18T03:14:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 27
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2024-06-18T03:45:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 31
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2024-06-27T05:22:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2024-06-27T05:51:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2024-06-27T18:10:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Season 3",
+          "aired": 8,
+          "completed": 7,
+          "stats": {
+            "play_count": 7,
+            "minutes_watched": 210,
+            "minutes_left": 36
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2026-11-10T06:08:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2026-11-18T08:14:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 29
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2026-11-18T08:43:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2026-11-22T10:32:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 33
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2026-11-27T10:46:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2026-12-09T07:58:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2026-12-14T04:59:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 8,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            }
+          ]
+        }
+      ],
+      "hidden_seasons": []
+    }
+  },
+  {
+    "show": {
+      "ids": {
         "imdb": "tt8014982",
         "plex": {
           "guid": "6825bfc135392c101e088036",
@@ -187,375 +556,6 @@
   {
     "show": {
       "ids": {
-        "imdb": "tt18228732",
-        "plex": {
-          "guid": "62a0cbbe56c3f99d10107c85",
-          "slug": "colin-from-accounts"
-        },
-        "slug": "colin-from-accounts",
-        "tmdb": 203614,
-        "tvdb": 421974,
-        "trakt": 200172
-      },
-      "year": 2022,
-      "title": "Colin from Accounts",
-      "aired_episodes": 24
-    },
-    "progress": {
-      "aired": 24,
-      "completed": 22,
-      "last_watched_at": "2026-12-09T07:58:00.000Z",
-      "reset_at": null,
-      "last_episode": {
-        "ids": {
-          "imdb": "tt40238643",
-          "plex": {
-            "guid": "6a467c573cf6afb26b01c329"
-          },
-          "tmdb": 7442179,
-          "tvdb": 11868160,
-          "trakt": 14275402
-        },
-        "title": "Matching Set",
-        "votes": 139,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14275402/medium/screenshot.webp"
-          ]
-        },
-        "number": 6,
-        "rating": 8.086362838745117,
-        "season": 3,
-        "runtime": 30,
-        "overview": "Ash is hopeful when Gordon invites her on a weekend away - until she discovers that Brett and Chiara are joining them on the road trip.",
-        "released": "2026-08-24",
-        "number_abs": 22,
-        "updated_at": "2026-11-10T19:51:00.000Z",
-        "first_aired": "2026-08-24T02:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 2,
-        "during_credits": false,
-        "original_title": "Matching Set",
-        "available_translations": [
-          "en",
-          "es",
-          "he",
-          "nl",
-          "sv",
-          "zh"
-        ],
-        "effective_release_date": "2026-08-24T02:00:00.000Z"
-      },
-      "next_episode": {
-        "ids": {
-          "imdb": "tt40238645",
-          "plex": {
-            "guid": "6a4e4561652628de389ac537"
-          },
-          "tmdb": 7442181,
-          "tvdb": 11868161,
-          "trakt": 14275407
-        },
-        "title": "Is That All There Is?",
-        "votes": 121,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14275407/medium/screenshot.webp"
-          ]
-        },
-        "number": 7,
-        "rating": 7.570235252380371,
-        "season": 3,
-        "runtime": 30,
-        "overview": "Ash attends her Nan's funeral, where she reunites with her long-absent father. Gordon and Heavy help their mum move into an aged care home.",
-        "released": "2026-08-31",
-        "number_abs": 23,
-        "updated_at": "2026-11-10T19:51:00.000Z",
-        "first_aired": "2026-08-31T02:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 0,
-        "during_credits": false,
-        "original_title": "Is That All There Is?",
-        "available_translations": [
-          "en",
-          "es",
-          "he",
-          "nl",
-          "sv",
-          "zh"
-        ],
-        "effective_release_date": "2026-08-31T02:00:00.000Z"
-      },
-      "stats": {
-        "play_count": 22,
-        "minutes_watched": 622,
-        "minutes_left": 66
-      },
-      "seasons": [
-        {
-          "number": 1,
-          "title": "Season 1",
-          "aired": 8,
-          "completed": 8,
-          "stats": {
-            "play_count": 8,
-            "minutes_watched": 225,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2023-12-22T07:30:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 33
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2023-12-23T06:17:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2023-12-23T06:42:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2023-12-29T07:31:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2023-12-30T07:28:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 31
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2024-01-01T06:10:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 27
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2024-01-01T06:53:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2024-01-01T07:18:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "title": "Season 2",
-          "aired": 8,
-          "completed": 8,
-          "stats": {
-            "play_count": 8,
-            "minutes_watched": 217,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2024-06-08T06:00:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 25
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2024-06-08T06:27:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2024-06-08T07:00:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 28
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2024-06-18T03:14:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 27
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2024-06-18T03:45:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 31
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2024-06-27T05:22:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2024-06-27T05:51:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 28
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2024-06-27T18:10:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "title": "Season 3",
-          "aired": 8,
-          "completed": 6,
-          "stats": {
-            "play_count": 6,
-            "minutes_watched": 180,
-            "minutes_left": 66
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2026-11-10T06:08:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2026-11-18T08:14:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 29
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2026-11-18T08:43:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 28
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2026-11-22T10:32:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 33
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2026-11-27T10:46:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2026-12-09T07:58:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 7,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 8,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            }
-          ]
-        }
-      ],
-      "hidden_seasons": []
-    }
-  },
-  {
-    "show": {
-      "ids": {
         "imdb": "tt18224594",
         "plex": {
           "guid": "6224c3a8a782817fe2a9bcd1",
@@ -586,14 +586,14 @@
           "trakt": 14338810
         },
         "title": "Share the Fantasy",
-        "votes": 492,
+        "votes": 493,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14338810/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.857727527618408,
+        "rating": 7.855987548828125,
         "season": 1,
         "runtime": 62,
         "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged.",
@@ -8599,14 +8599,14 @@
           "trakt": 14256733
         },
         "title": "On the Road...Again",
-        "votes": 260,
+        "votes": 261,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14256733/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.5307698249816895,
+        "rating": 7.524904727935791,
         "season": 1,
         "runtime": 28,
         "overview": "The gloves come off, the truth comes out\u2014and nothing will ever be the same.",
@@ -11547,14 +11547,14 @@
           "trakt": 14235604
         },
         "title": "Hart Island",
-        "votes": 1128,
+        "votes": 1129,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14235604/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.511521339416504,
+        "rating": 8.509296417236328,
         "season": 1,
         "runtime": 46,
         "overview": "Alice and Catherine converge.",
@@ -24528,14 +24528,14 @@
           "trakt": 13347339
         },
         "title": "The House Always...",
-        "votes": 1022,
+        "votes": 1023,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13347339/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.636960029602051,
+        "rating": 7.637314796447754,
         "season": 5,
         "runtime": 41,
         "overview": "With the clock ticking, the trio doubles down to bring \"new\" and \"old\" forces together to bring down a killer \u2014 ending in one explosive showdown and the reveals they've been chasing all season.",
@@ -30678,14 +30678,14 @@
           "trakt": 12899742
         },
         "title": "The End of the Road",
-        "votes": 649,
+        "votes": 650,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12899742/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 7.537747859954834,
+        "rating": 7.539997577667236,
         "season": 2,
         "runtime": 43,
         "overview": "Charlie questions everything she believes in as she races to warn the target of a notorious killer before it's too late.",
@@ -30695,7 +30695,7 @@
         "first_aired": "2025-07-10T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
-        "comment_count": 26,
+        "comment_count": 27,
         "during_credits": false,
         "original_title": "The End of the Road",
         "available_translations": [
@@ -40366,14 +40366,14 @@
           "trakt": 14228481
         },
         "title": "The Spider and the Fly",
-        "votes": 1784,
+        "votes": 1785,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14228481/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.474231719970703,
+        "rating": 8.473965644836426,
         "season": 3,
         "runtime": 49,
         "overview": "A covert strike draws Joe into a chain of events.",
@@ -41197,14 +41197,14 @@
           "trakt": 12432642
         },
         "title": "The Real Good Guys",
-        "votes": 1486,
+        "votes": 1485,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12432642/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.425304889678955,
+        "rating": 7.426264762878418,
         "season": 1,
         "runtime": 39,
         "overview": "A journey filled with adventure comes to a surprising end.",
@@ -41523,14 +41523,14 @@
           "trakt": 12009908
         },
         "title": "The High-Handed Enemy",
-        "votes": 1886,
+        "votes": 1885,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12009908/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.746583938598633,
+        "rating": 7.748041152954102,
         "season": 1,
         "runtime": 81,
         "overview": "As Tula contends with his true identity, Valya's maneuvering leads her into an epic confrontation with an increasingly powerful Desmond.",
@@ -44425,14 +44425,14 @@
           "trakt": 12155659
         },
         "title": "A Great or Little Thing",
-        "votes": 3040,
+        "votes": 3039,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12155659/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.479313850402832,
+        "rating": 8.4798002243042,
         "season": 1,
         "runtime": 70,
         "overview": "Truths are laid bare as Oz Cobb nears the end of his journey and his power struggle with Sofia comes to a head.",
@@ -44767,14 +44767,14 @@
           "trakt": 11870722
         },
         "title": "Maiden Mother Crone",
-        "votes": 2031,
+        "votes": 2030,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11870722/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.621359348297119,
+        "rating": 7.622158050537109,
         "season": 1,
         "runtime": 42,
         "overview": "The truth of Agatha Harkness and The Witches' Road.",
@@ -105453,14 +105453,14 @@
           "trakt": 9548552
         },
         "title": "Glorious Purpose",
-        "votes": 3919,
+        "votes": 3918,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/9548552/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.549107551574707,
+        "rating": 8.549503326416016,
         "season": 2,
         "runtime": 59,
         "overview": "Loki learns the true nature of 'glorious purpose' as he rectifies the past.",
@@ -120143,14 +120143,14 @@
           "trakt": 3264001
         },
         "title": "Episode 4",
-        "votes": 1030,
+        "votes": 1029,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3264001/medium/screenshot.webp"
           ]
         },
         "number": 4,
-        "rating": 7.853393077850342,
+        "rating": 7.851306915283203,
         "season": 5,
         "runtime": 53,
         "overview": "Reeling from the death of his friend, Luther races to save the others from Cornelius's terrible retribution. With Luther's increasing absence from the case, Halliday heads the hunt for a killer on the loose - a killer determined to complete his final macabre masterpiece.",
@@ -121965,14 +121965,14 @@
           "trakt": 6973553
         },
         "title": "Happy Trails",
-        "votes": 2721,
+        "votes": 2722,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6973553/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.0121431350708,
+        "rating": 8.011404037475586,
         "season": 1,
         "runtime": 43,
         "overview": "It's all hands on deck as tensions between Dwight's crew and Waltrip escalate past the point of no return. Elsewhere, a flashback reveals what sent Dwight to prison 25 years ago.",
@@ -124462,14 +124462,14 @@
           "trakt": 13033535
         },
         "title": "Here We Woe Again",
-        "votes": 2681,
+        "votes": 2682,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13033535/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.539350986480713,
+        "rating": 7.538776874542236,
         "season": 2,
         "runtime": 61,
         "overview": "After a productive summer break, Wednesday returns to Nevermore as a grudging campus celebrity \u2014 and the target of a dangerous stalker.",
@@ -126590,14 +126590,14 @@
           "trakt": 6373999
         },
         "title": "Whose Show Is This?",
-        "votes": 2563,
+        "votes": 2562,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6373999/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 6.755320072174072,
+        "rating": 6.754834175109863,
         "season": 1,
         "runtime": 35,
         "overview": "Jen finds herself in trouble with the law and struggles to pick up the pieces of her life.",
@@ -133221,14 +133221,14 @@
           "trakt": 6010070
         },
         "title": "Part VI",
-        "votes": 3918,
+        "votes": 3917,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6010070/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.814406394958496,
+        "rating": 7.814359188079834,
         "season": 1,
         "runtime": 52,
         "overview": "Obi-Wan is drawn into a confrontation with Vader, as Luke's fate hangs in the balance.",
@@ -134048,14 +134048,14 @@
           "trakt": 5956786
         },
         "title": "Blood Atonement",
-        "votes": 518,
+        "votes": 517,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5956786/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.83779239654541,
+        "rating": 7.8374786376953125,
         "season": 1,
         "runtime": 85,
         "overview": "As the details of the murders become clear, Pyre and Taba embark on an interstate manhunt, hoping to catch the killers before they complete their list of those to be \"blood atoned.\"",
@@ -136507,14 +136507,14 @@
           "trakt": 5838766
         },
         "title": "Gods and Monsters",
-        "votes": 3554,
+        "votes": 3553,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5838766/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.593705177307129,
+        "rating": 7.59359073638916,
         "season": 1,
         "runtime": 44,
         "overview": "With Layla tracking down Harrow, Marc, Steven, and Khonshu must return to Cairo to stop Ammit as she looks to threaten humanity once more.",
@@ -172107,14 +172107,14 @@
           "trakt": 4644289
         },
         "title": "One World, One People",
-        "votes": 3458,
+        "votes": 3457,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4644289/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.7166056632995605,
+        "rating": 7.71652364730835,
         "season": 1,
         "runtime": 54,
         "overview": "As The Flag Smashers escalate their efforts, Sam and Bucky take action.",
@@ -172262,14 +172262,14 @@
           "trakt": 4697985
         },
         "title": "The Series Finale",
-        "votes": 4414,
+        "votes": 4413,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4697985/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.199139595031738,
+        "rating": 8.19918441772461,
         "season": 1,
         "runtime": 51,
         "overview": "The events of WandaVision come to a head, and the destinies of all who took part are determined.",
@@ -173582,14 +173582,14 @@
           "trakt": 3708027
         },
         "title": "One Last Con",
-        "votes": 1371,
+        "votes": 1370,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3708027/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.420111656188965,
+        "rating": 8.421148300170898,
         "season": 9,
         "runtime": 47,
         "overview": "Facing its potential destruction, the partners must go all in to save the firm.",
@@ -184199,14 +184199,14 @@
           "trakt": 3418848
         },
         "title": "See How They Fly",
-        "votes": 2377,
+        "votes": 2376,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3418848/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.276827812194824,
+        "rating": 8.277364730834961,
         "season": 1,
         "runtime": 67,
         "overview": "Everything ends. For real this time.",
@@ -198048,14 +198048,14 @@
           "trakt": 3572049
         },
         "title": "Chapter 27",
-        "votes": 911,
+        "votes": 910,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3572049/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.975860118865967,
+        "rating": 7.975833415985107,
         "season": 3,
         "runtime": 52,
         "overview": "The end of the end. Series Finale",
@@ -200001,14 +200001,14 @@
           "trakt": 2877262
         },
         "title": "Moon Shadow",
-        "votes": 1322,
+        "votes": 1321,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2877262/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.27687931060791,
+        "rating": 7.277845859527588,
         "season": 2,
         "runtime": 48,
         "overview": "Shadow is tormented by recent events and Wednesday has disappeared. Those that remain witness the power of New Media as she is unleashed, and the nation is enveloped in a state of panic brought on by Mr. World.",
@@ -200590,14 +200590,14 @@
           "trakt": 3461321
         },
         "title": "Vichnaya Pamyat",
-        "votes": 6672,
+        "votes": 6673,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3461321/medium/screenshot.webp"
           ]
         },
         "number": 5,
-        "rating": 9.046747207641602,
+        "rating": 9.046590805053711,
         "season": 1,
         "runtime": 72,
         "overview": "Valery Legasov, Boris Shcherbina and Ulana Khomyuk risk their lives and reputations to expose the truth about Chernobyl.",
@@ -200882,14 +200882,14 @@
           "trakt": 3465698
         },
         "title": "The Iron Throne",
-        "votes": 8715,
+        "votes": 8714,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3465698/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 6.506711483001709,
+        "rating": 6.506540298461914,
         "season": 8,
         "runtime": 80,
         "overview": "In the aftermath of the devastating attack on King's Landing, Daenerys must face the survivors.",
@@ -205230,14 +205230,14 @@
           "trakt": 2859960
         },
         "title": "Chapter 73",
-        "votes": 983,
+        "votes": 982,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2859960/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 5.754831314086914,
+        "rating": 5.753563404083252,
         "season": 6,
         "runtime": 55,
         "overview": "Claire tries to tarnish Frank's legacy. Doug provokes Claire by releasing excerpts from Frank's diary. A rift develops between the Shepherds.",
@@ -206269,14 +206269,14 @@
           "trakt": 3185723
         },
         "title": "A New Napkin",
-        "votes": 2123,
+        "votes": 2121,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3185723/medium/screenshot.webp"
           ]
         },
         "number": 13,
-        "rating": 8.525245666503906,
+        "rating": 8.525269508361816,
         "season": 3,
         "runtime": 54,
         "overview": "In the season finale, Matt prepares to cross the line, as Dex becomes more dangerous than ever and Fisk enacts his endgame.",
@@ -211668,14 +211668,14 @@
           "trakt": 3364272
         },
         "title": "Episode 1",
-        "votes": 238,
+        "votes": 237,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3364272/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 6.995798110961914,
+        "rating": 7,
         "season": 26,
         "runtime": 60,
         "overview": "Matt LeBlanc and Chris Harris head to Norway in the latest estate cars from Porsche and Ferrari, while Rory Reid and Sabine Schmitz aim to create Britain\u2019s newest mountain with the help of a tiny Suzuki. James Marsden is the studio guest.",
@@ -217795,14 +217795,14 @@
           "trakt": 2358146
         },
         "title": "alt.truth",
-        "votes": 2837,
+        "votes": 2836,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2358146/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.908038139343262,
+        "rating": 7.908005714416504,
         "season": 6,
         "runtime": 53,
         "overview": "A smear campaign against Keane's late son is launched. Quinn grows distrustful of Astrid. In a meeting with Keane, Javadi makes a shocking statement.",
@@ -217829,14 +217829,14 @@
           "trakt": 2358147
         },
         "title": "Sock Puppets",
-        "votes": 2793,
+        "votes": 2792,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2358147/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.928792476654053,
+        "rating": 7.928767204284668,
         "season": 6,
         "runtime": 46,
         "overview": "Javadi leaves an unexpected gift behind. Max infiltrates the shady company where Conlin was last heard from. Quinn sets off on a revenge mission.",
@@ -219326,14 +219326,14 @@
           "trakt": 2423136
         },
         "title": "The Final Problem",
-        "votes": 3941,
+        "votes": 3940,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2423136/medium/screenshot.webp"
           ]
         },
         "number": 3,
-        "rating": 8.102487564086914,
+        "rating": 8.102259635925293,
         "season": 4,
         "runtime": 89,
         "overview": "Holmes and Watson travel to Europe to escape Moriarty's vengeance.",
@@ -222081,14 +222081,14 @@
           "trakt": 2042789
         },
         "title": "The Day in Question",
-        "votes": 2546,
+        "votes": 2547,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2042789/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.229338645935059,
+        "rating": 8.230033874511719,
         "season": 1,
         "runtime": 60,
         "overview": "The past pulls out every weapon it has to keep Jake from reaching Dealey Plaza in time to save Kennedy. If he fails, it could mean death for Jake or others close to him - and if he succeeds, it could create a world in which he loses everything he's ever known. What is the cost of doing the right thing?",
@@ -222233,14 +222233,14 @@
           "trakt": 1956214
         },
         "title": "A Way Out",
-        "votes": 2028,
+        "votes": 2029,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/1956214/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.961492538452148,
+        "rating": 7.962497234344482,
         "season": 1,
         "runtime": 60,
         "overview": "As revelations abound, Juliana is forced to make the hardest decision of her life. Wegener returns to Germany to carry out his mission. Smith risks becoming the prey as he goes hunting with his assassin, and Kido desperately tries to close his investigation before his time runs out.",
@@ -248110,14 +248110,14 @@
           "trakt": 73543
         },
         "title": "Felina",
-        "votes": 4990,
+        "votes": 4989,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/73543/medium/screenshot.webp"
           ]
         },
         "number": 16,
-        "rating": 9.331304550170898,
+        "rating": 9.331371307373047,
         "season": 5,
         "runtime": 56,
         "overview": "All bad things must come to an end.",

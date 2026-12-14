@@ -1,5 +1,41 @@
 [
   {
+    "id": 1918211794360267,
+    "watched_at": "2026-12-14T04:59:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt40238645",
+        "plex": {
+          "guid": "6a4e4561652628de389ac537"
+        },
+        "tmdb": 7442181,
+        "tvdb": 11868161,
+        "trakt": 14275407
+      },
+      "title": "Is That All There Is?",
+      "number": 7,
+      "season": 3
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt18228732",
+        "plex": {
+          "guid": "62a0cbbe56c3f99d10107c85",
+          "slug": "colin-from-accounts"
+        },
+        "slug": "colin-from-accounts",
+        "tmdb": 203614,
+        "tvdb": 421974,
+        "trakt": 200172
+      },
+      "year": 2022,
+      "title": "Colin from Accounts",
+      "aired_episodes": 24
+    }
+  },
+  {
     "id": 1958096068630438,
     "watched_at": "2026-12-14T04:22:00.000Z",
     "action": "checkin",
