@@ -1573,7 +1573,7 @@
       "ids": {
         "imdb": "tt32321050",
         "plex": {
-          "guid": null,
+          "guid": "663f0d8f29bf31fbff188799",
           "slug": null
         },
         "slug": "the-bookie-the-bruiser",
@@ -4000,30 +4000,6 @@
     "my_rating": null
   },
   {
-    "type": "show",
-    "show": {
-      "ids": {
-        "imdb": "tt8014982",
-        "plex": {
-          "guid": "6825bfc135392c101e088036",
-          "slug": null
-        },
-        "slug": "the-body-2026",
-        "tmdb": 291507,
-        "tvdb": 463695,
-        "trakt": 285725
-      },
-      "year": 2026,
-      "title": "The Body",
-      "aired_episodes": 8
-    },
-    "rank": 280,
-    "id": 1566645712,
-    "listed_at": "2026-12-14T04:02:44.000Z",
-    "notes": null,
-    "my_rating": null
-  },
-  {
     "type": "movie",
     "movie": {
       "ids": {
@@ -4036,7 +4012,7 @@
         "tmdb": 536097,
         "trakt": 469562
       },
-      "year": 2026,
+      "year": 2027,
       "title": "Rogue Trooper"
     },
     "rank": 281,
@@ -4064,6 +4040,30 @@
     "rank": 282,
     "id": 1566960587,
     "listed_at": "2026-12-15T20:01:52.000Z",
+    "notes": null,
+    "my_rating": null
+  },
+  {
+    "type": "show",
+    "show": {
+      "ids": {
+        "imdb": "tt8014982",
+        "plex": {
+          "guid": "6825bfc135392c101e088036",
+          "slug": null
+        },
+        "slug": "the-body-2026",
+        "tmdb": 291507,
+        "tvdb": 463695,
+        "trakt": 285725
+      },
+      "year": 2026,
+      "title": "The Body",
+      "aired_episodes": 8
+    },
+    "rank": 283,
+    "id": 1567188609,
+    "listed_at": "2026-12-17T04:02:15.000Z",
     "notes": null,
     "my_rating": null
   }
