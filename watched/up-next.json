@@ -18,16 +18,50 @@
     },
     "progress": {
       "aired": 8,
-      "completed": 3,
+      "completed": 4,
       "hidden": 0,
-      "last_watched_at": "2026-12-19T07:46:00.000Z",
+      "last_watched_at": "2026-12-19T08:13:00.000Z",
       "reset_at": null,
       "stats": {
-        "play_count": 3,
+        "play_count": 4,
         "minutes_left": 0,
         "minutes_watched": 0
       },
       "next_episode": {
+        "ids": {
+          "imdb": "tt37538728",
+          "plex": {
+            "guid": "686d09da1723c74f41ea5084"
+          },
+          "tmdb": 6891026,
+          "tvdb": 11219229,
+          "trakt": 13952120
+        },
+        "title": "Play It as It Lays",
+        "votes": 66,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952120/medium/screenshot.webp"
+          ]
+        },
+        "number": 5,
+        "rating": 6.863636016845703,
+        "season": 1,
+        "runtime": 27,
+        "overview": "M ponders an ambiguous emoji and plots a meeting with an ulterior motive. Sid's attempt to defuse Lila's testimony quickly goes south.",
+        "released": "2026-03-05",
+        "number_abs": 5,
+        "updated_at": "2026-11-10T16:26:03.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 0,
+        "during_credits": false,
+        "original_title": "Play It as It Lays",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      },
+      "last_episode": {
         "ids": {
           "imdb": "tt37538727",
           "plex": {
@@ -58,40 +92,6 @@
         "comment_count": 0,
         "during_credits": false,
         "original_title": "Bad Behavior",
-        "available_translations": [],
-        "effective_release_date": "2026-03-05T08:00:00.000Z"
-      },
-      "last_episode": {
-        "ids": {
-          "imdb": "tt37538725",
-          "plex": {
-            "guid": "686d09da1723c74f41ea5082"
-          },
-          "tmdb": 6891024,
-          "tvdb": 11219227,
-          "trakt": 13952118
-        },
-        "title": "Enormous Changes at the Last Minute",
-        "votes": 80,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/13952118/medium/screenshot.webp"
-          ]
-        },
-        "number": 3,
-        "rating": 7.000000953674316,
-        "season": 1,
-        "runtime": 30,
-        "overview": "M tries to ingratiate herself with Cynthia by hosting a pool party. Sid comes clean with her parents about what's really going on.",
-        "released": "2026-03-05",
-        "number_abs": 3,
-        "updated_at": "2026-11-11T02:38:59.000Z",
-        "first_aired": "2026-03-05T08:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 1,
-        "during_credits": false,
-        "original_title": "Enormous Changes at the Last Minute",
         "available_translations": [],
         "effective_release_date": "2026-03-05T08:00:00.000Z"
       }
@@ -1209,14 +1209,14 @@
           "trakt": 12855315
         },
         "title": "The Beast in Me",
-        "votes": 2815,
+        "votes": 2816,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12855315/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.248640060424805,
+        "rating": 8.248907089233398,
         "season": 1,
         "runtime": 55,
         "overview": "Kevin takes care of a problem. Maeve spills the tea.",
@@ -2536,7 +2536,7 @@
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
         "released": "2026-11-11",
         "number_abs": 17,
-        "updated_at": "2026-12-17T07:10:19.000Z",
+        "updated_at": "2026-12-19T08:15:05.000Z",
         "first_aired": "2026-11-11T08:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -2606,7 +2606,7 @@
         "overview": "The free peoples of Middle-earth struggle against the forces of darkness.",
         "released": "2024-10-03",
         "number_abs": 16,
-        "updated_at": "2026-12-03T08:15:32.000Z",
+        "updated_at": "2026-12-19T08:15:05.000Z",
         "first_aired": "2024-10-03T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,

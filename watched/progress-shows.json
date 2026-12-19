@@ -18,44 +18,10 @@
     },
     "progress": {
       "aired": 8,
-      "completed": 3,
-      "last_watched_at": "2026-12-19T07:46:00.000Z",
+      "completed": 4,
+      "last_watched_at": "2026-12-19T08:13:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt37538725",
-          "plex": {
-            "guid": "686d09da1723c74f41ea5082"
-          },
-          "tmdb": 6891024,
-          "tvdb": 11219227,
-          "trakt": 13952118
-        },
-        "title": "Enormous Changes at the Last Minute",
-        "votes": 80,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/13952118/medium/screenshot.webp"
-          ]
-        },
-        "number": 3,
-        "rating": 7.000000953674316,
-        "season": 1,
-        "runtime": 30,
-        "overview": "M tries to ingratiate herself with Cynthia by hosting a pool party. Sid comes clean with her parents about what's really going on.",
-        "released": "2026-03-05",
-        "number_abs": 3,
-        "updated_at": "2026-11-11T02:38:59.000Z",
-        "first_aired": "2026-03-05T08:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 1,
-        "during_credits": false,
-        "original_title": "Enormous Changes at the Last Minute",
-        "available_translations": [],
-        "effective_release_date": "2026-03-05T08:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt37538727",
           "plex": {
@@ -89,21 +55,55 @@
         "available_translations": [],
         "effective_release_date": "2026-03-05T08:00:00.000Z"
       },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt37538728",
+          "plex": {
+            "guid": "686d09da1723c74f41ea5084"
+          },
+          "tmdb": 6891026,
+          "tvdb": 11219229,
+          "trakt": 13952120
+        },
+        "title": "Play It as It Lays",
+        "votes": 66,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952120/medium/screenshot.webp"
+          ]
+        },
+        "number": 5,
+        "rating": 6.863636016845703,
+        "season": 1,
+        "runtime": 27,
+        "overview": "M ponders an ambiguous emoji and plots a meeting with an ulterior motive. Sid's attempt to defuse Lila's testimony quickly goes south.",
+        "released": "2026-03-05",
+        "number_abs": 5,
+        "updated_at": "2026-11-10T16:26:03.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 0,
+        "during_credits": false,
+        "original_title": "Play It as It Lays",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      },
       "stats": {
-        "play_count": 3,
-        "minutes_watched": 87,
-        "minutes_left": 147
+        "play_count": 4,
+        "minutes_watched": 116,
+        "minutes_left": 118
       },
       "seasons": [
         {
           "number": 1,
           "title": "Limited Series",
           "aired": 8,
-          "completed": 3,
+          "completed": 4,
           "stats": {
-            "play_count": 3,
-            "minutes_watched": 87,
-            "minutes_left": 147
+            "play_count": 4,
+            "minutes_watched": 116,
+            "minutes_left": 118
           },
           "episodes": [
             {
@@ -135,11 +135,11 @@
             },
             {
               "number": 4,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-19T08:13:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 29
               }
             },
             {
@@ -504,7 +504,7 @@
         "overview": "Sinful secrets threaten to tear Anya's world apart as Father Franklin chases answers, Elise demands the truth and Lisbeth makes a cunning Hail Mary move.",
         "released": "2026-11-11",
         "number_abs": 8,
-        "updated_at": "2026-12-18T07:09:56.000Z",
+        "updated_at": "2026-12-19T08:15:55.000Z",
         "first_aired": "2026-11-11T05:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -972,14 +972,14 @@
           "trakt": 14338810
         },
         "title": "Share the Fantasy",
-        "votes": 588,
+        "votes": 589,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14338810/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.882656097412109,
+        "rating": 7.870970726013184,
         "season": 1,
         "runtime": 62,
         "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged.",
@@ -13455,7 +13455,7 @@
         "overview": "Everything is on the line as Lucky navigates an explosive confrontation.",
         "released": "2026-08-19",
         "number_abs": 7,
-        "updated_at": "2026-11-30T07:52:19.000Z",
+        "updated_at": "2026-12-19T08:39:24.000Z",
         "first_aired": "2026-08-19T01:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -16354,7 +16354,7 @@
         "overview": "We understand that hard choices had to be made and we may never be the same, but we hope you'll visit again!",
         "released": "2026-06-17",
         "number_abs": 10,
-        "updated_at": "2026-12-11T07:29:56.000Z",
+        "updated_at": "2026-12-19T08:30:43.000Z",
         "first_aired": "2026-06-17T01:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -29240,14 +29240,14 @@
           "trakt": 12993653
         },
         "title": "Hot Rick",
-        "votes": 1444,
+        "votes": 1445,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12993653/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.1786470413208,
+        "rating": 8.17990779876709,
         "season": 8,
         "runtime": 24,
         "overview": "Brohhhhh. Broh. Sometimes we try weird stuff to let go of the past, broh.",
@@ -32179,14 +32179,14 @@
           "trakt": 12855315
         },
         "title": "The Beast in Me",
-        "votes": 2815,
+        "votes": 2816,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12855315/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.248640060424805,
+        "rating": 8.248907089233398,
         "season": 1,
         "runtime": 55,
         "overview": "Kevin takes care of a problem. Maeve spills the tea.",
@@ -34155,14 +34155,14 @@
           "trakt": 12565649
         },
         "title": "My Controls",
-        "votes": 471,
+        "votes": 472,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12565649/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 9.142255783081055,
+        "rating": 9.144073486328125,
         "season": 2,
         "runtime": 59,
         "overview": "Nathan makes a big bet.",
@@ -46449,7 +46449,7 @@
         "overview": "The free peoples of Middle-earth struggle against the forces of darkness.",
         "released": "2024-10-03",
         "number_abs": 16,
-        "updated_at": "2026-12-03T08:15:32.000Z",
+        "updated_at": "2026-12-19T08:15:05.000Z",
         "first_aired": "2024-10-03T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -46521,7 +46521,7 @@
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
         "released": "2026-11-11",
         "number_abs": 17,
-        "updated_at": "2026-12-17T07:10:19.000Z",
+        "updated_at": "2026-12-19T08:15:05.000Z",
         "first_aired": "2026-11-11T08:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -107019,7 +107019,7 @@
         "overview": "The heroes race to prevent Grand Admiral Thrawn's escape.",
         "released": "2023-10-04",
         "number_abs": 8,
-        "updated_at": "2026-12-11T07:09:27.000Z",
+        "updated_at": "2026-12-19T08:10:24.000Z",
         "first_aired": "2023-10-04T01:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -115083,14 +115083,14 @@
           "trakt": 7375897
         },
         "title": "wow",
-        "votes": 1074,
+        "votes": 1075,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7375897/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.899410724639893,
+        "rating": 7.895783424377441,
         "season": 4,
         "runtime": 35,
         "overview": "That's it.",
@@ -122452,7 +122452,7 @@
         "overview": "It's all hands on deck as tensions between Dwight's crew and Waltrip escalate past the point of no return. Elsewhere, a flashback reveals what sent Dwight to prison 25 years ago.",
         "released": "2023-01-08",
         "number_abs": 9,
-        "updated_at": "2026-12-18T07:05:48.000Z",
+        "updated_at": "2026-12-19T08:10:35.000Z",
         "first_aired": "2023-01-08T08:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -122511,7 +122511,7 @@
         "overview": "As Dwight and his crew prepare for the opening of their casino and new weed shop, the law comes knocking.",
         "released": "2024-09-15",
         "number_abs": 10,
-        "updated_at": "2026-12-18T07:05:48.000Z",
+        "updated_at": "2026-12-19T08:10:35.000Z",
         "first_aired": "2024-09-15T07:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -122549,7 +122549,7 @@
       "stats": {
         "play_count": 9,
         "minutes_watched": 360,
-        "minutes_left": 1243
+        "minutes_left": 1245
       },
       "seasons": [
         {
@@ -122860,7 +122860,7 @@
           "stats": {
             "play_count": 0,
             "minutes_watched": 0,
-            "minutes_left": 409
+            "minutes_left": 411
           },
           "episodes": [
             {
@@ -133036,7 +133036,7 @@
         "overview": "A showdown brews at Secretary of Defense Hartley's Orcas Island estate as Reece, Katie, Ben and Tony's paths and objectives collide.",
         "released": "2022-07-01",
         "number_abs": 8,
-        "updated_at": "2026-12-08T07:09:29.000Z",
+        "updated_at": "2026-12-19T08:15:27.000Z",
         "first_aired": "2022-07-01T00:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -133110,7 +133110,7 @@
         "overview": "Six months after finishing his list, James Reece - the world's most wanted man - is still at sea reckoning with his remaining life after exacting revenge without constraint. Halfway across the world, Kate Buranek's notoriety from publishing Reece's story hinders her more than it helps as she navigates a bleak media landscape and shocking geopolitical events in the wake of Al-Qaeda's resurgence.",
         "released": "2026-10-22",
         "number_abs": 9,
-        "updated_at": "2026-12-08T07:09:29.000Z",
+        "updated_at": "2026-12-19T08:15:27.000Z",
         "first_aired": "2026-10-22T00:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -133717,7 +133717,7 @@
         "overview": "Obi-Wan is drawn into a confrontation with Vader, as Luke's fate hangs in the balance.",
         "released": "2022-06-22",
         "number_abs": 6,
-        "updated_at": "2026-12-18T07:05:42.000Z",
+        "updated_at": "2026-12-19T08:10:13.000Z",
         "first_aired": "2022-06-22T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -191675,14 +191675,14 @@
           "trakt": 3732957
         },
         "title": "Nice While It Lasted",
-        "votes": 750,
+        "votes": 751,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3732957/medium/screenshot.webp"
           ]
         },
         "number": 16,
-        "rating": 8.62130069732666,
+        "rating": 8.623136520385742,
         "season": 6,
         "runtime": 27,
         "overview": "A celebration brings people together.",
@@ -197313,14 +197313,14 @@
           "trakt": 3668872
         },
         "title": "Episode 9",
-        "votes": 1871,
+        "votes": 1872,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3668872/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.12990951538086,
+        "rating": 8.129839897155762,
         "season": 2,
         "runtime": 74,
         "overview": "The investigation zeroes in on a prime suspect who proves surprisingly adept at manipulating a volatile situation to his advantage.",
@@ -220106,14 +220106,14 @@
           "trakt": 6542024
         },
         "title": "Part 8: The Call of the Wild",
-        "votes": 2517,
+        "votes": 2518,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6542024/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.295194625854492,
+        "rating": 8.295870780944824,
         "season": 1,
         "runtime": 96,
         "overview": "A controversy surrounding the defense puts Stone in the spotlight as Naz\u2019s trial reaches its climax.",
@@ -220123,7 +220123,7 @@
         "first_aired": "2016-08-29T01:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
-        "comment_count": 21,
+        "comment_count": 22,
         "during_credits": false,
         "original_title": "Part 8: The Call of the Wild",
         "available_translations": [],
