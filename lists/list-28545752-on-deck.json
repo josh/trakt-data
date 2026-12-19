@@ -1,5 +1,53 @@
 [
   {
+    "type": "show",
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    },
+    "rank": 1,
+    "id": 1567549776,
+    "listed_at": "2026-12-19T06:37:31.000Z",
+    "notes": null,
+    "my_rating": null
+  },
+  {
+    "type": "show",
+    "show": {
+      "ids": {
+        "imdb": "tt31038430",
+        "plex": {
+          "guid": "651ea53e1b11ca96332faa7c",
+          "slug": "the-hunting-wives"
+        },
+        "slug": "the-hunting-wives",
+        "tmdb": 244447,
+        "tvdb": 440472,
+        "trakt": 220908
+      },
+      "year": 2025,
+      "title": "The Hunting Wives",
+      "aired_episodes": 16
+    },
+    "rank": 2,
+    "id": 1567533834,
+    "listed_at": "2026-12-19T04:55:55.000Z",
+    "notes": null,
+    "my_rating": null
+  },
+  {
     "type": "movie",
     "movie": {
       "ids": {
@@ -147,7 +195,7 @@
       "year": 2026,
       "title": "The Mosquito Bowl"
     },
-    "rank": 10,
+    "rank": 9,
     "id": 1563312393,
     "listed_at": "2026-11-26T03:45:33.000Z",
     "notes": null,
@@ -169,7 +217,7 @@
       "year": 2026,
       "title": "Klara and the Sun"
     },
-    "rank": 11,
+    "rank": 10,
     "id": 1565622887,
     "listed_at": "2026-12-08T18:44:30.000Z",
     "notes": null,
@@ -191,7 +239,7 @@
       "year": 2026,
       "title": "Victorian Psycho"
     },
-    "rank": 12,
+    "rank": 11,
     "id": 1566954193,
     "listed_at": "2026-12-15T19:07:14.000Z",
     "notes": null,
@@ -213,7 +261,7 @@
       "year": 2026,
       "title": "I Play Rocky"
     },
-    "rank": 13,
+    "rank": 12,
     "id": 1566954194,
     "listed_at": "2026-12-15T19:07:14.000Z",
     "notes": null,
@@ -235,7 +283,7 @@
       "year": 2026,
       "title": "Possible Love"
     },
-    "rank": 14,
+    "rank": 13,
     "id": 1566954195,
     "listed_at": "2026-12-15T19:07:14.000Z",
     "notes": null,
@@ -257,7 +305,7 @@
       "year": 2026,
       "title": "All of a Sudden"
     },
-    "rank": 15,
+    "rank": 14,
     "id": 1567332745,
     "listed_at": "2026-12-18T00:02:05.000Z",
     "notes": null,
@@ -279,7 +327,7 @@
       "year": 2026,
       "title": "The Only Living Pickpocket in New York"
     },
-    "rank": 16,
+    "rank": 15,
     "id": 1567332746,
     "listed_at": "2026-12-18T00:02:05.000Z",
     "notes": null,
@@ -301,57 +349,9 @@
       "year": 2026,
       "title": "Ray Gunn"
     },
-    "rank": 17,
+    "rank": 16,
     "id": 1567445896,
     "listed_at": "2026-12-18T17:56:54.000Z",
-    "notes": null,
-    "my_rating": null
-  },
-  {
-    "type": "show",
-    "show": {
-      "ids": {
-        "imdb": "tt31038430",
-        "plex": {
-          "guid": "651ea53e1b11ca96332faa7c",
-          "slug": "the-hunting-wives"
-        },
-        "slug": "the-hunting-wives",
-        "tmdb": 244447,
-        "tvdb": 440472,
-        "trakt": 220908
-      },
-      "year": 2025,
-      "title": "The Hunting Wives",
-      "aired_episodes": 16
-    },
-    "rank": 18,
-    "id": 1567533834,
-    "listed_at": "2026-12-19T04:55:55.000Z",
-    "notes": null,
-    "my_rating": null
-  },
-  {
-    "type": "show",
-    "show": {
-      "ids": {
-        "imdb": "tt35997699",
-        "plex": {
-          "guid": "67c8c69c5ee49cc05e5aed73",
-          "slug": "vladimir"
-        },
-        "slug": "vladimir",
-        "tmdb": 285739,
-        "tvdb": 460989,
-        "trakt": 278400
-      },
-      "year": 2026,
-      "title": "Vladimir",
-      "aired_episodes": 8
-    },
-    "rank": 19,
-    "id": 1567549776,
-    "listed_at": "2026-12-19T06:37:31.000Z",
     "notes": null,
     "my_rating": null
   }
