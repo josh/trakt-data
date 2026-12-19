@@ -2,6 +2,191 @@
   {
     "show": {
       "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    },
+    "progress": {
+      "aired": 8,
+      "completed": 1,
+      "last_watched_at": "2026-12-19T06:52:00.000Z",
+      "reset_at": null,
+      "last_episode": {
+        "ids": {
+          "imdb": "tt37196291",
+          "plex": {
+            "guid": "697e0429f95c2d0ff15a6193"
+          },
+          "tmdb": 6890516,
+          "tvdb": 11002626,
+          "trakt": 13952081
+        },
+        "title": "We Have Always Lived in the Castle",
+        "votes": 115,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952081/medium/screenshot.webp"
+          ]
+        },
+        "number": 1,
+        "rating": 6.91304874420166,
+        "season": 1,
+        "runtime": 28,
+        "overview": "As her husband faces scrutiny for his past affairs with students, M finds herself drawn to Vladimir, her captivating \u2014 and much younger \u2014 new colleague.",
+        "released": "2026-03-05",
+        "number_abs": 1,
+        "updated_at": "2026-11-11T02:38:59.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "series_premiere",
+        "after_credits": false,
+        "comment_count": 1,
+        "during_credits": false,
+        "original_title": "We Have Always Lived in the Castle",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt37538724",
+          "plex": {
+            "guid": "697e0428f95c2d0ff15a618b"
+          },
+          "tmdb": 6891023,
+          "tvdb": 11219226,
+          "trakt": 13952117
+        },
+        "title": "The Awakening",
+        "votes": 84,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952117/medium/screenshot.webp"
+          ]
+        },
+        "number": 2,
+        "rating": 6.999996662139893,
+        "season": 1,
+        "runtime": 29,
+        "overview": "M resorts to drastic measures to get John's hearing delayed, as cocktails and campus chats deepen her bond with Vlad.",
+        "released": "2026-03-05",
+        "number_abs": 2,
+        "updated_at": "2026-11-10T17:33:28.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 0,
+        "during_credits": false,
+        "original_title": "The Awakening",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      },
+      "stats": {
+        "play_count": 1,
+        "minutes_watched": 28,
+        "minutes_left": 206
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "title": "Limited Series",
+          "aired": 8,
+          "completed": 1,
+          "stats": {
+            "play_count": 1,
+            "minutes_watched": 28,
+            "minutes_left": 206
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2026-12-19T06:52:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 2,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 3,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 4,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 5,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 6,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 7,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 8,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            }
+          ]
+        }
+      ],
+      "hidden_seasons": []
+    }
+  },
+  {
+    "show": {
+      "ids": {
         "imdb": "tt31038430",
         "plex": {
           "guid": "651ea53e1b11ca96332faa7c",
@@ -306,14 +491,14 @@
           "trakt": 14572571
         },
         "title": "Coming Out",
-        "votes": 668,
+        "votes": 669,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14572571/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.428136825561523,
+        "rating": 8.427496910095215,
         "season": 1,
         "runtime": 58,
         "overview": "Sinful secrets threaten to tear Anya's world apart as Father Franklin chases answers, Elise demands the truth and Lisbeth makes a cunning Hail Mary move.",
@@ -45548,14 +45733,14 @@
           "trakt": 14411085
         },
         "title": "Why Did You Have to Ruin Everything?",
-        "votes": 271,
+        "votes": 272,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14411085/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.885606288909912,
+        "rating": 7.886026859283447,
         "season": 2,
         "runtime": 52,
         "overview": "Rhiannon's plan to get over AJ and assert herself as a vigilante killer is thwarted in an unexpected way.",
@@ -46323,14 +46508,14 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 2059,
+        "votes": 2060,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.847020626068115,
+        "rating": 7.847095012664795,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
@@ -99401,14 +99586,14 @@
           "trakt": 7832608
         },
         "title": "In Seldon's Shadow",
-        "votes": 2490,
+        "votes": 2489,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832608/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.406425476074219,
+        "rating": 7.405785083770752,
         "season": 2,
         "runtime": 50,
         "overview": "Hari finds himself trapped in a mysterious prison. An assassination attempt leaves Day shaken. Gaal and Salvor devise an escape plan.",
@@ -99467,14 +99652,14 @@
           "trakt": 7832742
         },
         "title": "A Glimpse of Darkness",
-        "votes": 2337,
+        "votes": 2336,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832742/medium/screenshot.webp"
           ]
         },
         "number": 2,
-        "rating": 7.320069789886475,
+        "rating": 7.319350719451904,
         "season": 2,
         "runtime": 53,
         "overview": "Gaal has a disturbing vision. Day's bond with Queen Sareth grows stronger. The Vault opens and reveals a cryptic message.",
@@ -139715,14 +139900,14 @@
           "trakt": 5947046
         },
         "title": "Lizzy",
-        "votes": 708,
+        "votes": 709,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5947046/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.7372894287109375,
+        "rating": 7.734838962554932,
         "season": 1,
         "runtime": 53,
         "overview": "In the wake of the Wall Street Journal article, Elizabeth and Sunny face a reckoning.",
@@ -143256,14 +143441,14 @@
           "trakt": 5646312
         },
         "title": "So This Is Christmas?",
-        "votes": 3131,
+        "votes": 3130,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5646312/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.968027591705322,
+        "rating": 7.968337059020996,
         "season": 1,
         "runtime": 62,
         "overview": "Clint and Kate\u2019s partnership is tested as they face the consequences of exposing the conspiracy.",
@@ -261406,14 +261591,14 @@
           "trakt": 71014
         },
         "title": "Everyone's Waiting",
-        "votes": 514,
+        "votes": 515,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/71014/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 9.410507202148438,
+        "rating": 9.411651611328125,
         "season": 5,
         "runtime": 73,
         "overview": "David finally embraces a demon; Keith gives tough love; Nathaniel talks to his younger son; Brenda delivers and fights Nate's negativity; Claire gets an exciting call; Ted inspires sexy photos; Margaret is impressed to see Olivier's nurturing side; George's limitations eclipse his intentions; and Claire drives into her future. This is also the greatest episode ever made and the final montage is humanity\u2019s greatest achievement.",

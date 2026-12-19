@@ -2,6 +2,104 @@
   {
     "show": {
       "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    },
+    "progress": {
+      "aired": 8,
+      "completed": 1,
+      "hidden": 0,
+      "last_watched_at": "2026-12-19T06:52:00.000Z",
+      "reset_at": null,
+      "stats": {
+        "play_count": 1,
+        "minutes_left": 0,
+        "minutes_watched": 0
+      },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt37538724",
+          "plex": {
+            "guid": "697e0428f95c2d0ff15a618b"
+          },
+          "tmdb": 6891023,
+          "tvdb": 11219226,
+          "trakt": 13952117
+        },
+        "title": "The Awakening",
+        "votes": 84,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952117/medium/screenshot.webp"
+          ]
+        },
+        "number": 2,
+        "rating": 6.999996662139893,
+        "season": 1,
+        "runtime": 29,
+        "overview": "M resorts to drastic measures to get John's hearing delayed, as cocktails and campus chats deepen her bond with Vlad.",
+        "released": "2026-03-05",
+        "number_abs": 2,
+        "updated_at": "2026-11-10T17:33:28.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 0,
+        "during_credits": false,
+        "original_title": "The Awakening",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      },
+      "last_episode": {
+        "ids": {
+          "imdb": "tt37196291",
+          "plex": {
+            "guid": "697e0429f95c2d0ff15a6193"
+          },
+          "tmdb": 6890516,
+          "tvdb": 11002626,
+          "trakt": 13952081
+        },
+        "title": "We Have Always Lived in the Castle",
+        "votes": 115,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/13952081/medium/screenshot.webp"
+          ]
+        },
+        "number": 1,
+        "rating": 6.91304874420166,
+        "season": 1,
+        "runtime": 28,
+        "overview": "As her husband faces scrutiny for his past affairs with students, M finds herself drawn to Vladimir, her captivating \u2014 and much younger \u2014 new colleague.",
+        "released": "2026-03-05",
+        "number_abs": 1,
+        "updated_at": "2026-11-11T02:38:59.000Z",
+        "first_aired": "2026-03-05T08:00:00.000Z",
+        "episode_type": "series_premiere",
+        "after_credits": false,
+        "comment_count": 1,
+        "during_credits": false,
+        "original_title": "We Have Always Lived in the Castle",
+        "available_translations": [],
+        "effective_release_date": "2026-03-05T08:00:00.000Z"
+      }
+    }
+  },
+  {
+    "show": {
+      "ids": {
         "imdb": "tt31038430",
         "plex": {
           "guid": "651ea53e1b11ca96332faa7c",
@@ -2177,14 +2275,14 @@
           "trakt": 14411085
         },
         "title": "Why Did You Have to Ruin Everything?",
-        "votes": 271,
+        "votes": 272,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14411085/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.885606288909912,
+        "rating": 7.886026859283447,
         "season": 2,
         "runtime": 52,
         "overview": "Rhiannon's plan to get over AJ and assert herself as a vigilante killer is thwarted in an unexpected way.",
@@ -2425,14 +2523,14 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 2059,
+        "votes": 2060,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.847020626068115,
+        "rating": 7.847095012664795,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",

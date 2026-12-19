@@ -1,5 +1,41 @@
 [
   {
+    "id": 1874815713244252,
+    "watched_at": "2026-12-19T06:52:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt37196291",
+        "plex": {
+          "guid": "697e0429f95c2d0ff15a6193"
+        },
+        "tmdb": 6890516,
+        "tvdb": 11002626,
+        "trakt": 13952081
+      },
+      "title": "We Have Always Lived in the Castle",
+      "number": 1,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 1919179638404135,
     "watched_at": "2026-12-19T05:59:00.000Z",
     "action": "checkin",
