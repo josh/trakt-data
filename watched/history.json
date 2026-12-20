@@ -1,5 +1,41 @@
 [
   {
+    "id": 1874820947737891,
+    "watched_at": "2026-12-20T20:19:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt37538728",
+        "plex": {
+          "guid": "686d09da1723c74f41ea5084"
+        },
+        "tmdb": 6891026,
+        "tvdb": 11219229,
+        "trakt": 13952120
+      },
+      "title": "Play It as It Lays",
+      "number": 5,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 1874820813517997,
     "watched_at": "2026-12-19T08:13:00.000Z",
     "action": "scrobble",
