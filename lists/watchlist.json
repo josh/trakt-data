@@ -4084,5 +4084,51 @@
     "listed_at": "2026-12-19T00:30:02.000Z",
     "notes": null,
     "my_rating": null
+  },
+  {
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt37118301",
+        "plex": {
+          "guid": "6840a46eaf96eda77d07542d",
+          "slug": "minotaur-2026"
+        },
+        "slug": "minotaur-2026",
+        "tmdb": 848700,
+        "trakt": 678259
+      },
+      "year": 2026,
+      "title": "Minotaur"
+    },
+    "rank": 287,
+    "id": 1567896229,
+    "listed_at": "2026-12-20T23:30:03.000Z",
+    "notes": null,
+    "my_rating": null
+  },
+  {
+    "type": "show",
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    },
+    "rank": 288,
+    "id": 1567896230,
+    "listed_at": "2026-12-20T23:30:03.000Z",
+    "notes": null,
+    "my_rating": null
   }
 ]
