@@ -1,5 +1,77 @@
 [
   {
+    "id": 1874821350393145,
+    "watched_at": "2026-12-22T06:49:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt37538731",
+        "plex": {
+          "guid": "686d09da1723c74f41ea5087"
+        },
+        "tmdb": 6891029,
+        "tvdb": 11219232,
+        "trakt": 13952123
+      },
+      "title": "Against Interpretation",
+      "number": 8,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "id": 1874821216175387,
+    "watched_at": "2026-12-22T06:19:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt37538730",
+        "plex": {
+          "guid": "686d09da1723c74f41ea5086"
+        },
+        "tmdb": 6891028,
+        "tvdb": 11219231,
+        "trakt": 13952122
+      },
+      "title": "Everything That Rises Must Converge",
+      "number": 7,
+      "season": 1
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt35997699",
+        "plex": {
+          "guid": "67c8c69c5ee49cc05e5aed73",
+          "slug": "vladimir"
+        },
+        "slug": "vladimir",
+        "tmdb": 285739,
+        "tvdb": 460989,
+        "trakt": 278400
+      },
+      "year": 2026,
+      "title": "Vladimir",
+      "aired_episodes": 8
+    }
+  },
+  {
     "id": 1874821081957634,
     "watched_at": "2026-12-22T05:54:00.000Z",
     "action": "scrobble",
