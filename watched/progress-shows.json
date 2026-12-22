@@ -2,6 +2,623 @@
   {
     "show": {
       "ids": {
+        "imdb": "tt14452776",
+        "plex": {
+          "guid": "611f8407767ddf002cb05be2",
+          "slug": "the-bear"
+        },
+        "slug": "the-bear",
+        "tmdb": 136315,
+        "tvdb": 403294,
+        "trakt": 189717
+      },
+      "year": 2022,
+      "title": "The Bear",
+      "aired_episodes": 46
+    },
+    "progress": {
+      "aired": 46,
+      "completed": 39,
+      "last_watched_at": "2026-12-22T07:17:00.000Z",
+      "reset_at": null,
+      "last_episode": {
+        "ids": {
+          "imdb": "tt37507028",
+          "plex": {
+            "guid": "68665cd19f6d8a3b73d78106"
+          },
+          "tmdb": 7239761,
+          "tvdb": 11786381,
+          "trakt": 14165594
+        },
+        "title": "Soda",
+        "votes": 1654,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165594/medium/screenshot.webp"
+          ]
+        },
+        "number": 1,
+        "rating": 7.6572442054748535,
+        "season": 5,
+        "runtime": 22,
+        "overview": "A storm hits.",
+        "released": "2026-06-25",
+        "number_abs": 39,
+        "updated_at": "2026-12-13T08:49:57.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "season_premiere",
+        "after_credits": false,
+        "comment_count": 23,
+        "during_credits": false,
+        "original_title": "Soda",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt42098752",
+          "plex": {
+            "guid": "69ee7b657c3bc81178b41b7c"
+          },
+          "tmdb": 7239763,
+          "tvdb": 11787098,
+          "trakt": 14165595
+        },
+        "title": "Lamb",
+        "votes": 1539,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165595/medium/screenshot.webp"
+          ]
+        },
+        "number": 2,
+        "rating": 7.655598163604736,
+        "season": 5,
+        "runtime": 26,
+        "overview": "The staff prepares for the day.",
+        "released": "2026-06-25",
+        "number_abs": 40,
+        "updated_at": "2026-12-13T08:49:57.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 18,
+        "during_credits": false,
+        "original_title": "Lamb",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      },
+      "stats": {
+        "play_count": 39,
+        "minutes_watched": 1365,
+        "minutes_left": 262
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "title": "Season 1",
+          "aired": 8,
+          "completed": 8,
+          "stats": {
+            "play_count": 8,
+            "minutes_watched": 247,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2022-07-04T20:17:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2022-07-05T17:56:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 32
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2022-07-06T17:08:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2022-07-06T17:38:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 31
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2022-07-06T18:08:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 26
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2022-07-06T18:38:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 31
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2022-07-06T19:08:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 21
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2022-07-06T19:47:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 48
+              }
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Season 2",
+          "aired": 10,
+          "completed": 10,
+          "stats": {
+            "play_count": 10,
+            "minutes_watched": 363,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2023-06-29T04:39:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 29
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2023-06-29T05:23:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2023-07-02T05:27:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 27
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2023-07-02T18:28:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 29
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2023-07-02T19:02:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 33
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2023-07-03T00:14:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 66
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2023-07-03T01:53:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 36
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2023-07-03T02:25:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 33
+              }
+            },
+            {
+              "number": 9,
+              "completed": true,
+              "last_watched_at": "2023-07-03T03:47:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 40
+              }
+            },
+            {
+              "number": 10,
+              "completed": true,
+              "last_watched_at": "2023-07-03T04:26:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 40
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Season 3",
+          "aired": 10,
+          "completed": 10,
+          "stats": {
+            "play_count": 10,
+            "minutes_watched": 355,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2024-07-28T19:17:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 37
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2024-07-28T19:46:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 28
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2024-07-28T20:19:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2024-07-28T20:54:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 34
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2024-07-28T21:37:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 35
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2024-07-28T22:13:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 34
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2024-07-30T05:06:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 29
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2024-07-30T05:35:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 40
+              }
+            },
+            {
+              "number": 9,
+              "completed": true,
+              "last_watched_at": "2024-08-01T06:13:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 44
+              }
+            },
+            {
+              "number": 10,
+              "completed": true,
+              "last_watched_at": "2024-08-01T06:59:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 44
+              }
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Season 4",
+          "aired": 10,
+          "completed": 10,
+          "stats": {
+            "play_count": 10,
+            "minutes_watched": 378,
+            "minutes_left": 0
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2025-07-09T04:53:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 32
+              }
+            },
+            {
+              "number": 2,
+              "completed": true,
+              "last_watched_at": "2025-07-09T05:26:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 32
+              }
+            },
+            {
+              "number": 3,
+              "completed": true,
+              "last_watched_at": "2025-07-10T02:58:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 38
+              }
+            },
+            {
+              "number": 4,
+              "completed": true,
+              "last_watched_at": "2025-07-17T20:50:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 32
+              }
+            },
+            {
+              "number": 5,
+              "completed": true,
+              "last_watched_at": "2025-07-17T21:25:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 34
+              }
+            },
+            {
+              "number": 6,
+              "completed": true,
+              "last_watched_at": "2025-07-17T21:42:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 30
+              }
+            },
+            {
+              "number": 7,
+              "completed": true,
+              "last_watched_at": "2025-07-17T22:52:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 70
+              }
+            },
+            {
+              "number": 8,
+              "completed": true,
+              "last_watched_at": "2025-07-21T02:40:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 37
+              }
+            },
+            {
+              "number": 9,
+              "completed": true,
+              "last_watched_at": "2025-07-21T03:20:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 39
+              }
+            },
+            {
+              "number": 10,
+              "completed": true,
+              "last_watched_at": "2025-07-22T21:56:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 34
+              }
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Season 5",
+          "aired": 8,
+          "completed": 1,
+          "stats": {
+            "play_count": 1,
+            "minutes_watched": 22,
+            "minutes_left": 262
+          },
+          "episodes": [
+            {
+              "number": 1,
+              "completed": true,
+              "last_watched_at": "2026-12-22T07:17:00.000Z",
+              "stats": {
+                "play_count": 1,
+                "minutes_watched": 22
+              }
+            },
+            {
+              "number": 2,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 3,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 4,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 5,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 6,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 7,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            },
+            {
+              "number": 8,
+              "completed": false,
+              "last_watched_at": null,
+              "stats": {
+                "play_count": 0,
+                "minutes_watched": 0
+              }
+            }
+          ]
+        }
+      ],
+      "hidden_seasons": []
+    }
+  },
+  {
+    "show": {
+      "ids": {
         "imdb": "tt35997699",
         "plex": {
           "guid": "67c8c69c5ee49cc05e5aed73",
@@ -24958,14 +25575,14 @@
           "trakt": 14406492
         },
         "title": "The Changing of the Guard",
-        "votes": 736,
+        "votes": 737,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14406492/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.091025352478027,
+        "rating": 8.09225845336914,
         "season": 6,
         "runtime": 39,
         "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed \u2013 London \u2013 the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building\u2026",
@@ -26063,14 +26680,14 @@
           "trakt": 14384093
         },
         "title": "Windsor",
-        "votes": 827,
+        "votes": 828,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14384093/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.249098777770996,
+        "rating": 8.248798370361328,
         "season": 4,
         "runtime": 49,
         "overview": "On an unplanned stopover at Windsor Castle, Kate grows wary of Hal and Grace's dynamic as she tries to contain the fallout from their covert actions.",
@@ -29285,14 +29902,14 @@
           "trakt": 14050061
         },
         "title": "There's Something About Morty",
-        "votes": 1394,
+        "votes": 1395,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14050061/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.18218994140625,
+        "rating": 8.180625915527344,
         "season": 9,
         "runtime": 23,
         "overview": "Rick's been lonely, broh. Morty's worried bout side pieces.",
@@ -30471,604 +31088,6 @@
               "stats": {
                 "play_count": 1,
                 "minutes_watched": 35
-              }
-            }
-          ]
-        }
-      ],
-      "hidden_seasons": []
-    }
-  },
-  {
-    "show": {
-      "ids": {
-        "imdb": "tt14452776",
-        "plex": {
-          "guid": "611f8407767ddf002cb05be2",
-          "slug": "the-bear"
-        },
-        "slug": "the-bear",
-        "tmdb": 136315,
-        "tvdb": 403294,
-        "trakt": 189717
-      },
-      "year": 2022,
-      "title": "The Bear",
-      "aired_episodes": 46
-    },
-    "progress": {
-      "aired": 46,
-      "completed": 38,
-      "last_watched_at": "2025-07-22T21:56:00.000Z",
-      "reset_at": null,
-      "last_episode": {
-        "ids": {
-          "imdb": "tt36944202",
-          "plex": {
-            "guid": "682488d100ede533ceef7906"
-          },
-          "tmdb": 6231158,
-          "tvdb": 11160510,
-          "trakt": 12565635
-        },
-        "title": "Goodbye",
-        "votes": 1480,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/12565635/medium/screenshot.webp"
-          ]
-        },
-        "number": 10,
-        "rating": 7.868196487426758,
-        "season": 4,
-        "runtime": 34,
-        "overview": "Time waits for no one.",
-        "released": "2025-06-25",
-        "number_abs": 38,
-        "updated_at": "2026-12-13T08:49:57.000Z",
-        "first_aired": "2025-06-26T00:00:00.000Z",
-        "episode_type": "season_finale",
-        "after_credits": false,
-        "comment_count": 41,
-        "during_credits": false,
-        "original_title": "Goodbye",
-        "available_translations": [],
-        "effective_release_date": "2025-06-25T16:00:00.000Z"
-      },
-      "next_episode": {
-        "ids": {
-          "imdb": "tt37507028",
-          "plex": {
-            "guid": "68665cd19f6d8a3b73d78106"
-          },
-          "tmdb": 7239761,
-          "tvdb": 11786381,
-          "trakt": 14165594
-        },
-        "title": "Soda",
-        "votes": 1654,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14165594/medium/screenshot.webp"
-          ]
-        },
-        "number": 1,
-        "rating": 7.6572442054748535,
-        "season": 5,
-        "runtime": 22,
-        "overview": "A storm hits.",
-        "released": "2026-06-25",
-        "number_abs": 39,
-        "updated_at": "2026-12-13T08:49:57.000Z",
-        "first_aired": "2026-06-26T00:00:00.000Z",
-        "episode_type": "season_premiere",
-        "after_credits": false,
-        "comment_count": 23,
-        "during_credits": false,
-        "original_title": "Soda",
-        "available_translations": [
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fi",
-          "fr",
-          "he",
-          "it",
-          "ko",
-          "nl",
-          "pl",
-          "pt",
-          "ru",
-          "sv",
-          "tr",
-          "zh"
-        ],
-        "effective_release_date": "2026-06-25T16:00:00.000Z"
-      },
-      "stats": {
-        "play_count": 38,
-        "minutes_watched": 1343,
-        "minutes_left": 284
-      },
-      "seasons": [
-        {
-          "number": 1,
-          "title": "Season 1",
-          "aired": 8,
-          "completed": 8,
-          "stats": {
-            "play_count": 8,
-            "minutes_watched": 247,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2022-07-04T20:17:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 28
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2022-07-05T17:56:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 32
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2022-07-06T17:08:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2022-07-06T17:38:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 31
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2022-07-06T18:08:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 26
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2022-07-06T18:38:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 31
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2022-07-06T19:08:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 21
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2022-07-06T19:47:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 48
-              }
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "title": "Season 2",
-          "aired": 10,
-          "completed": 10,
-          "stats": {
-            "play_count": 10,
-            "minutes_watched": 363,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2023-06-29T04:39:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 29
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2023-06-29T05:23:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2023-07-02T05:27:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 27
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2023-07-02T18:28:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 29
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2023-07-02T19:02:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 33
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2023-07-03T00:14:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 66
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2023-07-03T01:53:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 36
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2023-07-03T02:25:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 33
-              }
-            },
-            {
-              "number": 9,
-              "completed": true,
-              "last_watched_at": "2023-07-03T03:47:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 40
-              }
-            },
-            {
-              "number": 10,
-              "completed": true,
-              "last_watched_at": "2023-07-03T04:26:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 40
-              }
-            }
-          ]
-        },
-        {
-          "number": 3,
-          "title": "Season 3",
-          "aired": 10,
-          "completed": 10,
-          "stats": {
-            "play_count": 10,
-            "minutes_watched": 355,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2024-07-28T19:17:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 37
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2024-07-28T19:46:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 28
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2024-07-28T20:19:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2024-07-28T20:54:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 34
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2024-07-28T21:37:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 35
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2024-07-28T22:13:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 34
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2024-07-30T05:06:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 29
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2024-07-30T05:35:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 40
-              }
-            },
-            {
-              "number": 9,
-              "completed": true,
-              "last_watched_at": "2024-08-01T06:13:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 44
-              }
-            },
-            {
-              "number": 10,
-              "completed": true,
-              "last_watched_at": "2024-08-01T06:59:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 44
-              }
-            }
-          ]
-        },
-        {
-          "number": 4,
-          "title": "Season 4",
-          "aired": 10,
-          "completed": 10,
-          "stats": {
-            "play_count": 10,
-            "minutes_watched": 378,
-            "minutes_left": 0
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": true,
-              "last_watched_at": "2025-07-09T04:53:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 32
-              }
-            },
-            {
-              "number": 2,
-              "completed": true,
-              "last_watched_at": "2025-07-09T05:26:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 32
-              }
-            },
-            {
-              "number": 3,
-              "completed": true,
-              "last_watched_at": "2025-07-10T02:58:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 38
-              }
-            },
-            {
-              "number": 4,
-              "completed": true,
-              "last_watched_at": "2025-07-17T20:50:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 32
-              }
-            },
-            {
-              "number": 5,
-              "completed": true,
-              "last_watched_at": "2025-07-17T21:25:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 34
-              }
-            },
-            {
-              "number": 6,
-              "completed": true,
-              "last_watched_at": "2025-07-17T21:42:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 30
-              }
-            },
-            {
-              "number": 7,
-              "completed": true,
-              "last_watched_at": "2025-07-17T22:52:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 70
-              }
-            },
-            {
-              "number": 8,
-              "completed": true,
-              "last_watched_at": "2025-07-21T02:40:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 37
-              }
-            },
-            {
-              "number": 9,
-              "completed": true,
-              "last_watched_at": "2025-07-21T03:20:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 39
-              }
-            },
-            {
-              "number": 10,
-              "completed": true,
-              "last_watched_at": "2025-07-22T21:56:00.000Z",
-              "stats": {
-                "play_count": 1,
-                "minutes_watched": 34
-              }
-            }
-          ]
-        },
-        {
-          "number": 5,
-          "title": "Season 5",
-          "aired": 8,
-          "completed": 0,
-          "stats": {
-            "play_count": 0,
-            "minutes_watched": 0,
-            "minutes_left": 284
-          },
-          "episodes": [
-            {
-              "number": 1,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 2,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 3,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 4,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 5,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 6,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 7,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
-              }
-            },
-            {
-              "number": 8,
-              "completed": false,
-              "last_watched_at": null,
-              "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
               }
             }
           ]
@@ -36465,14 +36484,14 @@
           "trakt": 12391606
         },
         "title": "Straight to Hell",
-        "votes": 2438,
+        "votes": 2439,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12391606/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.052468299865723,
+        "rating": 8.053266525268555,
         "season": 1,
         "runtime": 60,
         "overview": "Mayor Fisk becomes Mayor Kingpin, and Daredevil is unleashed as chaos takes over the city.",
@@ -36744,14 +36763,14 @@
           "trakt": 12511864
         },
         "title": "Full Circle",
-        "votes": 712,
+        "votes": 713,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12511864/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.595555782318115,
+        "rating": 7.591915607452393,
         "season": 3,
         "runtime": 60,
         "overview": "Things turn frigid as bloody new alliances get built and spilled. It's our time, right now, down here in the new Queen's court. Eat up, drink deep, and descend.",
@@ -103099,7 +103118,7 @@
           ]
         },
         "number": 1,
-        "rating": 7.860143661499023,
+        "rating": 7.860143184661865,
         "season": 3,
         "runtime": 40,
         "overview": "After four years in prison, Assane is days away from early release and a new life with Raoul \u2013 until a mysterious cyberattack threatens it all.",
@@ -105921,14 +105940,14 @@
           "trakt": 9548552
         },
         "title": "Glorious Purpose",
-        "votes": 4012,
+        "votes": 4013,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/9548552/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.566289901733398,
+        "rating": 8.56614875793457,
         "season": 2,
         "runtime": 59,
         "overview": "Loki learns the true nature of 'glorious purpose' as he rectifies the past.",
@@ -127368,14 +127387,14 @@
           "trakt": 6618727
         },
         "title": "My Moon My Man",
-        "votes": 1299,
+        "votes": 1300,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6618727/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.614262580871582,
+        "rating": 8.615328788757324,
         "season": 1,
         "runtime": 29,
         "overview": "On the edge of cyberpsychosis but determined to save Lucy, David storms into Night City as Arasaka plots to deploy their ultimate lethal weapon.",
@@ -145585,14 +145604,14 @@
           "trakt": 12178826
         },
         "title": "Heavy Is the Crown",
-        "votes": 2206,
+        "votes": 2207,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12178826/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.449684143066406,
+        "rating": 8.44857406616211,
         "season": 2,
         "runtime": 41,
         "overview": "Vi and Caitlyn wrestle with how best to respond in the wake of a terrible tragedy that claims lives \u2014 and escalates tensions between the twin cities.",
@@ -147104,7 +147123,7 @@
         "overview": "Night falls on Crockett Island as a tight-knit group of rebels take refuge where they can and forge a plan to control the chaos.",
         "released": "2021-09-24",
         "number_abs": 7,
-        "updated_at": "2026-11-11T06:06:32.000Z",
+        "updated_at": "2026-12-22T07:05:32.000Z",
         "first_aired": "2021-09-24T07:00:00.000Z",
         "episode_type": "series_finale",
         "after_credits": false,
@@ -154036,7 +154055,7 @@
       "seasons": [
         {
           "number": 1,
-          "title": "Season 1",
+          "title": "Miniseries",
           "aired": 7,
           "completed": 7,
           "stats": {
@@ -201396,14 +201415,14 @@
           "trakt": 3465698
         },
         "title": "The Iron Throne",
-        "votes": 8709,
+        "votes": 8708,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3465698/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 6.502237319946289,
+        "rating": 6.501835823059082,
         "season": 8,
         "runtime": 80,
         "overview": "In the aftermath of the devastating attack on King's Landing, Daenerys must face the survivors.",

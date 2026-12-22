@@ -2,6 +2,142 @@
   {
     "show": {
       "ids": {
+        "imdb": "tt14452776",
+        "plex": {
+          "guid": "611f8407767ddf002cb05be2",
+          "slug": "the-bear"
+        },
+        "slug": "the-bear",
+        "tmdb": 136315,
+        "tvdb": 403294,
+        "trakt": 189717
+      },
+      "year": 2022,
+      "title": "The Bear",
+      "aired_episodes": 46
+    },
+    "progress": {
+      "aired": 46,
+      "completed": 39,
+      "hidden": 0,
+      "last_watched_at": "2026-12-22T07:17:00.000Z",
+      "reset_at": null,
+      "stats": {
+        "play_count": 39,
+        "minutes_left": 0,
+        "minutes_watched": 0
+      },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt42098752",
+          "plex": {
+            "guid": "69ee7b657c3bc81178b41b7c"
+          },
+          "tmdb": 7239763,
+          "tvdb": 11787098,
+          "trakt": 14165595
+        },
+        "title": "Lamb",
+        "votes": 1539,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165595/medium/screenshot.webp"
+          ]
+        },
+        "number": 2,
+        "rating": 7.655598163604736,
+        "season": 5,
+        "runtime": 26,
+        "overview": "The staff prepares for the day.",
+        "released": "2026-06-25",
+        "number_abs": 40,
+        "updated_at": "2026-12-13T08:49:57.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 18,
+        "during_credits": false,
+        "original_title": "Lamb",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      },
+      "last_episode": {
+        "ids": {
+          "imdb": "tt37507028",
+          "plex": {
+            "guid": "68665cd19f6d8a3b73d78106"
+          },
+          "tmdb": 7239761,
+          "tvdb": 11786381,
+          "trakt": 14165594
+        },
+        "title": "Soda",
+        "votes": 1654,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165594/medium/screenshot.webp"
+          ]
+        },
+        "number": 1,
+        "rating": 7.6572442054748535,
+        "season": 5,
+        "runtime": 22,
+        "overview": "A storm hits.",
+        "released": "2026-06-25",
+        "number_abs": 39,
+        "updated_at": "2026-12-13T08:49:57.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "season_premiere",
+        "after_credits": false,
+        "comment_count": 23,
+        "during_credits": false,
+        "original_title": "Soda",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      }
+    }
+  },
+  {
+    "show": {
+      "ids": {
         "imdb": "tt31038430",
         "plex": {
           "guid": "651ea53e1b11ca96332faa7c",
@@ -532,14 +668,14 @@
           "trakt": 14406492
         },
         "title": "The Changing of the Guard",
-        "votes": 736,
+        "votes": 737,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14406492/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.091025352478027,
+        "rating": 8.09225845336914,
         "season": 6,
         "runtime": 39,
         "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed \u2013 London \u2013 the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building\u2026",
@@ -630,14 +766,14 @@
           "trakt": 14384093
         },
         "title": "Windsor",
-        "votes": 827,
+        "votes": 828,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14384093/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.249098777770996,
+        "rating": 8.248798370361328,
         "season": 4,
         "runtime": 49,
         "overview": "On an unplanned stopover at Windsor Castle, Kate grows wary of Hal and Grace's dynamic as she tries to contain the fallout from their covert actions.",
@@ -898,123 +1034,6 @@
   {
     "show": {
       "ids": {
-        "imdb": "tt14452776",
-        "plex": {
-          "guid": "611f8407767ddf002cb05be2",
-          "slug": "the-bear"
-        },
-        "slug": "the-bear",
-        "tmdb": 136315,
-        "tvdb": 403294,
-        "trakt": 189717
-      },
-      "year": 2022,
-      "title": "The Bear",
-      "aired_episodes": 46
-    },
-    "progress": {
-      "aired": 46,
-      "completed": 38,
-      "hidden": 0,
-      "last_watched_at": "2025-07-22T21:56:00.000Z",
-      "reset_at": null,
-      "stats": {
-        "play_count": 38,
-        "minutes_left": 0,
-        "minutes_watched": 0
-      },
-      "next_episode": {
-        "ids": {
-          "imdb": "tt37507028",
-          "plex": {
-            "guid": "68665cd19f6d8a3b73d78106"
-          },
-          "tmdb": 7239761,
-          "tvdb": 11786381,
-          "trakt": 14165594
-        },
-        "title": "Soda",
-        "votes": 1654,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14165594/medium/screenshot.webp"
-          ]
-        },
-        "number": 1,
-        "rating": 7.6572442054748535,
-        "season": 5,
-        "runtime": 22,
-        "overview": "A storm hits.",
-        "released": "2026-06-25",
-        "number_abs": 39,
-        "updated_at": "2026-12-13T08:49:57.000Z",
-        "first_aired": "2026-06-26T00:00:00.000Z",
-        "episode_type": "season_premiere",
-        "after_credits": false,
-        "comment_count": 23,
-        "during_credits": false,
-        "original_title": "Soda",
-        "available_translations": [
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fi",
-          "fr",
-          "he",
-          "it",
-          "ko",
-          "nl",
-          "pl",
-          "pt",
-          "ru",
-          "sv",
-          "tr",
-          "zh"
-        ],
-        "effective_release_date": "2026-06-25T16:00:00.000Z"
-      },
-      "last_episode": {
-        "ids": {
-          "imdb": "tt36944202",
-          "plex": {
-            "guid": "682488d100ede533ceef7906"
-          },
-          "tmdb": 6231158,
-          "tvdb": 11160510,
-          "trakt": 12565635
-        },
-        "title": "Goodbye",
-        "votes": 1480,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/12565635/medium/screenshot.webp"
-          ]
-        },
-        "number": 10,
-        "rating": 7.868196487426758,
-        "season": 4,
-        "runtime": 34,
-        "overview": "Time waits for no one.",
-        "released": "2025-06-25",
-        "number_abs": 38,
-        "updated_at": "2026-12-13T08:49:57.000Z",
-        "first_aired": "2025-06-26T00:00:00.000Z",
-        "episode_type": "season_finale",
-        "after_credits": false,
-        "comment_count": 41,
-        "during_credits": false,
-        "original_title": "Goodbye",
-        "available_translations": [],
-        "effective_release_date": "2025-06-25T16:00:00.000Z"
-      }
-    }
-  },
-  {
-    "show": {
-      "ids": {
         "imdb": "tt31510819",
         "plex": {
           "guid": "65e04d051f43644ac5a79a99",
@@ -1238,14 +1257,14 @@
           "trakt": 12391606
         },
         "title": "Straight to Hell",
-        "votes": 2438,
+        "votes": 2439,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12391606/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.052468299865723,
+        "rating": 8.053266525268555,
         "season": 1,
         "runtime": 60,
         "overview": "Mayor Fisk becomes Mayor Kingpin, and Daredevil is unleashed as chaos takes over the city.",
@@ -1338,14 +1357,14 @@
           "trakt": 12511864
         },
         "title": "Full Circle",
-        "votes": 712,
+        "votes": 713,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12511864/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.595555782318115,
+        "rating": 7.591915607452393,
         "season": 3,
         "runtime": 60,
         "overview": "Things turn frigid as bloody new alliances get built and spilled. It's our time, right now, down here in the new Queen's court. Eat up, drink deep, and descend.",
