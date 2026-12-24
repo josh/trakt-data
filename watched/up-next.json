@@ -18,16 +18,69 @@
     },
     "progress": {
       "aired": 46,
-      "completed": 44,
+      "completed": 45,
       "hidden": 0,
-      "last_watched_at": "2026-12-24T06:52:00.000Z",
+      "last_watched_at": "2026-12-24T07:42:00.000Z",
       "reset_at": null,
       "stats": {
-        "play_count": 44,
+        "play_count": 45,
         "minutes_left": 0,
         "minutes_watched": 0
       },
       "next_episode": {
+        "ids": {
+          "imdb": "tt42098768",
+          "plex": {
+            "guid": "69ee7b657c3bc81178b41b86"
+          },
+          "tmdb": 7239776,
+          "tvdb": 11787106,
+          "trakt": 14165601
+        },
+        "title": "The Original Beef of Chicagoland",
+        "votes": 2211,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165601/medium/screenshot.webp"
+          ]
+        },
+        "number": 8,
+        "rating": 8.978309631347656,
+        "season": 5,
+        "runtime": 62,
+        "overview": "After service.",
+        "released": "2026-06-25",
+        "number_abs": 46,
+        "updated_at": "2026-12-22T19:14:51.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "season_finale",
+        "after_credits": false,
+        "comment_count": 90,
+        "during_credits": false,
+        "original_title": "The Original Beef of Chicagoland",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      },
+      "last_episode": {
         "ids": {
           "imdb": "tt42098766",
           "plex": {
@@ -58,59 +111,6 @@
         "comment_count": 80,
         "during_credits": false,
         "original_title": "Caramel",
-        "available_translations": [
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fi",
-          "fr",
-          "he",
-          "it",
-          "ko",
-          "nl",
-          "pl",
-          "pt",
-          "ru",
-          "sv",
-          "tr",
-          "zh"
-        ],
-        "effective_release_date": "2026-06-25T16:00:00.000Z"
-      },
-      "last_episode": {
-        "ids": {
-          "imdb": "tt42098764",
-          "plex": {
-            "guid": "69ee7b657c3bc81178b41b82"
-          },
-          "tmdb": 7239772,
-          "tvdb": 11787104,
-          "trakt": 14165599
-        },
-        "title": "Focaccia",
-        "votes": 1572,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14165599/medium/screenshot.webp"
-          ]
-        },
-        "number": 6,
-        "rating": 8.426178932189941,
-        "season": 5,
-        "runtime": 29,
-        "overview": "A seating chart.",
-        "released": "2026-06-25",
-        "number_abs": 44,
-        "updated_at": "2026-12-22T19:14:51.000Z",
-        "first_aired": "2026-06-26T00:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 25,
-        "during_credits": false,
-        "original_title": "Focaccia",
         "available_translations": [
           "cs",
           "da",
@@ -681,7 +681,7 @@
         "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed \u2013 London \u2013 the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building\u2026",
         "released": "2026-12-08",
         "number_abs": 51,
-        "updated_at": "2026-12-23T07:30:02.000Z",
+        "updated_at": "2026-12-24T07:49:03.000Z",
         "first_aired": "2026-12-08T05:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -834,14 +834,14 @@
           "trakt": 13424721
         },
         "title": "Schrodinger's Wife",
-        "votes": 714,
+        "votes": 715,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13424721/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.095219612121582,
+        "rating": 8.096484184265137,
         "season": 3,
         "runtime": 55,
         "overview": "Kate must use all her leverage and political instincts to avert a catastrophe at a high-stakes summit \u2014 with the fate of nations hanging in the balance.",
@@ -2444,14 +2444,14 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 2126,
+        "votes": 2127,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.822208881378174,
+        "rating": 7.821352005004883,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
