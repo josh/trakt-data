@@ -1,5 +1,41 @@
 [
   {
+    "id": 1903473614098556,
+    "watched_at": "2026-12-24T06:52:00.000Z",
+    "action": "scrobble",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt42098764",
+        "plex": {
+          "guid": "69ee7b657c3bc81178b41b82"
+        },
+        "tmdb": 7239772,
+        "tvdb": 11787104,
+        "trakt": 14165599
+      },
+      "title": "Focaccia",
+      "number": 6,
+      "season": 5
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt14452776",
+        "plex": {
+          "guid": "611f8407767ddf002cb05be2",
+          "slug": "the-bear"
+        },
+        "slug": "the-bear",
+        "tmdb": 136315,
+        "tvdb": 403294,
+        "trakt": 189717
+      },
+      "year": 2022,
+      "title": "The Bear",
+      "aired_episodes": 46
+    }
+  },
+  {
     "id": 1903473479879454,
     "watched_at": "2026-12-23T07:58:00.000Z",
     "action": "scrobble",

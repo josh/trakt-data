@@ -18,63 +18,10 @@
     },
     "progress": {
       "aired": 46,
-      "completed": 43,
-      "last_watched_at": "2026-12-23T07:58:00.000Z",
+      "completed": 44,
+      "last_watched_at": "2026-12-24T06:52:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt42098758",
-          "plex": {
-            "guid": "69ee7b657c3bc81178b41b81"
-          },
-          "tmdb": 7239768,
-          "tvdb": 11787103,
-          "trakt": 14165598
-        },
-        "title": "Raspberries",
-        "votes": 1513,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14165598/medium/screenshot.webp"
-          ]
-        },
-        "number": 5,
-        "rating": 8.032413482666016,
-        "season": 5,
-        "runtime": 29,
-        "overview": "A traffic jam.",
-        "released": "2026-06-25",
-        "number_abs": 43,
-        "updated_at": "2026-12-22T19:14:51.000Z",
-        "first_aired": "2026-06-26T00:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 23,
-        "during_credits": false,
-        "original_title": "Raspberries",
-        "available_translations": [
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fi",
-          "fr",
-          "he",
-          "it",
-          "ko",
-          "nl",
-          "pl",
-          "pt",
-          "ru",
-          "sv",
-          "tr",
-          "zh"
-        ],
-        "effective_release_date": "2026-06-25T16:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt42098764",
           "plex": {
@@ -127,10 +74,63 @@
         ],
         "effective_release_date": "2026-06-25T16:00:00.000Z"
       },
+      "next_episode": {
+        "ids": {
+          "imdb": "tt42098766",
+          "plex": {
+            "guid": "69ee7b657c3bc81178b41b84"
+          },
+          "tmdb": 7239774,
+          "tvdb": 11787105,
+          "trakt": 14165600
+        },
+        "title": "Caramel",
+        "votes": 1973,
+        "images": {
+          "screenshot": [
+            "media.trakt.tv/episodes/14165600/medium/screenshot.webp"
+          ]
+        },
+        "number": 7,
+        "rating": 9.28080940246582,
+        "season": 5,
+        "runtime": 53,
+        "overview": "A hard service.",
+        "released": "2026-06-25",
+        "number_abs": 45,
+        "updated_at": "2026-12-22T19:14:51.000Z",
+        "first_aired": "2026-06-26T00:00:00.000Z",
+        "episode_type": "standard",
+        "after_credits": false,
+        "comment_count": 80,
+        "during_credits": false,
+        "original_title": "Caramel",
+        "available_translations": [
+          "cs",
+          "da",
+          "de",
+          "el",
+          "en",
+          "es",
+          "fi",
+          "fr",
+          "he",
+          "it",
+          "ko",
+          "nl",
+          "pl",
+          "pt",
+          "ru",
+          "sv",
+          "tr",
+          "zh"
+        ],
+        "effective_release_date": "2026-06-25T16:00:00.000Z"
+      },
       "stats": {
-        "play_count": 43,
-        "minutes_watched": 1483,
-        "minutes_left": 144
+        "play_count": 44,
+        "minutes_watched": 1512,
+        "minutes_left": 115
       },
       "seasons": [
         {
@@ -531,11 +531,11 @@
           "number": 5,
           "title": "Season 5",
           "aired": 8,
-          "completed": 5,
+          "completed": 6,
           "stats": {
-            "play_count": 5,
-            "minutes_watched": 140,
-            "minutes_left": 144
+            "play_count": 6,
+            "minutes_watched": 169,
+            "minutes_left": 115
           },
           "episodes": [
             {
@@ -585,11 +585,11 @@
             },
             {
               "number": 6,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-24T06:52:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 29
               }
             },
             {
@@ -801,14 +801,14 @@
           "trakt": 14282618
         },
         "title": "Scared Straight",
-        "votes": 259,
+        "votes": 262,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14282618/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.606174468994141,
+        "rating": 7.603050708770752,
         "season": 2,
         "runtime": 55,
         "overview": "As a new murder investigation begins, Margo tries to locate her brother \u2014 but she's not the only one on the hunt. Sophie works to salvage her marriage.",
@@ -818,7 +818,7 @@
         "first_aired": "2026-11-26T09:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
-        "comment_count": 8,
+        "comment_count": 9,
         "during_credits": false,
         "original_title": null,
         "available_translations": [
@@ -1075,14 +1075,14 @@
           "trakt": 14572571
         },
         "title": "Coming Out",
-        "votes": 731,
+        "votes": 747,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14572571/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.415862083435059,
+        "rating": 8.419001579284668,
         "season": 1,
         "runtime": 58,
         "overview": "Sinful secrets threaten to tear Anya's world apart as Father Franklin chases answers, Elise demands the truth and Lisbeth makes a cunning Hail Mary move.",
@@ -1227,14 +1227,14 @@
           "trakt": 14275410
         },
         "title": "Rum 'n' Raisin",
-        "votes": 156,
+        "votes": 158,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14275410/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.608948707580566,
+        "rating": 8.607569694519043,
         "season": 3,
         "runtime": 36,
         "overview": "Ash grapples with Gordon's behaviour at Brett's party. Lynette and Lee face trouble with the law. Colin's misadventure with a bag of raisins brings Ash and Gordon back together where their relationship first began. Series finale.",
@@ -1556,14 +1556,14 @@
           "trakt": 14338810
         },
         "title": "Share the Fantasy",
-        "votes": 643,
+        "votes": 656,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14338810/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.891137599945068,
+        "rating": 7.873477935791016,
         "season": 1,
         "runtime": 62,
         "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged.",
@@ -1708,14 +1708,14 @@
           "trakt": 14303124
         },
         "title": "The Plunge",
-        "votes": 596,
+        "votes": 597,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14303124/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.642614364624023,
+        "rating": 8.643213272094727,
         "season": 3,
         "runtime": 27,
         "overview": "Emotions run high and shocking secrets are spilled as Joanne and Noah's families gather for a beachy conversion ceremony.",
@@ -9288,14 +9288,14 @@
           "trakt": 14268005
         },
         "title": "The NS Board",
-        "votes": 231,
+        "votes": 232,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14268005/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.9437456130981445,
+        "rating": 7.939677715301514,
         "season": 2,
         "runtime": 28,
         "overview": "Ned and Detrick try to put out a story, but it'll require sacrifices; Esmeralda exposes prejudice.",
@@ -9751,14 +9751,14 @@
           "trakt": 14348770
         },
         "title": "The Unfathering Deep",
-        "votes": 1027,
+        "votes": 1032,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14348770/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.09155797958374,
+        "rating": 7.093052387237549,
         "season": 1,
         "runtime": 37,
         "overview": "As the true motives behind the crisis become clear and an evacuation begins, Calvin, his family and Fonda devise a risky plan to save their town.",
@@ -9919,14 +9919,14 @@
           "trakt": 14364990
         },
         "title": "The Guys Have a Sleepover",
-        "votes": 329,
+        "votes": 331,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14364990/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.227962493896484,
+        "rating": 8.223564147949219,
         "season": 18,
         "runtime": 22,
         "overview": "Blinded from LASIK surgery, Dee pleads for the guys to spend the night to keep her safe from neighborhood crime, but they listen to the wolves inside themselves and opt for a dudes-only sleepover of their own.",
@@ -12517,14 +12517,14 @@
           "trakt": 14235604
         },
         "title": "Hart Island",
-        "votes": 1139,
+        "votes": 1144,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14235604/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.517115592956543,
+        "rating": 8.51485538482666,
         "season": 1,
         "runtime": 46,
         "overview": "Alice and Catherine converge.",
@@ -12686,14 +12686,14 @@
           "trakt": 14132655
         },
         "title": "Dirt and Stars",
-        "votes": 3554,
+        "votes": 3557,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14132655/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.057974815368652,
+        "rating": 8.058488845825195,
         "season": 1,
         "runtime": 57,
         "overview": "As John and Hal draw closer to the truth, John comes to an unexpected understanding with Sheriff Kane... just as a chilling new discovery emerges.",
@@ -12863,14 +12863,14 @@
           "trakt": 14349218
         },
         "title": "12th Quarter",
-        "votes": 394,
+        "votes": 395,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14349218/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.49494457244873,
+        "rating": 8.498754501342773,
         "season": 2,
         "runtime": 37,
         "overview": "Chad and the Catfish must beat Texas to make the Playoff, but Gerry has other plans.",
@@ -13074,14 +13074,14 @@
           "trakt": 14143105
         },
         "title": "Greyhounds' Day Off",
-        "votes": 2259,
+        "votes": 2263,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14143105/medium/screenshot.webp"
           ]
         },
         "number": 4,
-        "rating": 8.10672378540039,
+        "rating": 8.109186172485352,
         "season": 4,
         "runtime": 44,
         "overview": "The coaches must figure out how to break up team cliques. Ted adjusts to life outside the locker room.",
@@ -13140,14 +13140,14 @@
           "trakt": 14143106
         },
         "title": "Riches of Embarrassment",
-        "votes": 2141,
+        "votes": 2148,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14143106/medium/screenshot.webp"
           ]
         },
         "number": 5,
-        "rating": 7.947696685791016,
+        "rating": 7.94507360458374,
         "season": 4,
         "runtime": 48,
         "overview": "The ladies face off against Chelsea. Alice feels the pressure. Rebecca navigates a complicated dynamic.",
@@ -13686,14 +13686,14 @@
           "trakt": 14057288
         },
         "title": "Lawrence",
-        "votes": 147,
+        "votes": 148,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14057288/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.6122026443481445,
+        "rating": 7.574282169342041,
         "season": 1,
         "runtime": 32,
         "overview": "Larry gets caught up in the moment on VJ Day. After delivering a lengthy speech, President William Henry Harrison falls ill. Rescuers question the surviving members of the Donner Party. In 2014, President Obama makes waves for his apparel decisions.",
@@ -14026,14 +14026,14 @@
           "trakt": 13974260
         },
         "title": "All Good Things",
-        "votes": 1227,
+        "votes": 1230,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13974260/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.756305694580078,
+        "rating": 7.753648281097412,
         "season": 1,
         "runtime": 45,
         "overview": "Everything is on the line as Lucky navigates an explosive confrontation.",
@@ -14200,14 +14200,14 @@
           "trakt": 14196007
         },
         "title": "King Sacrifice",
-        "votes": 630,
+        "votes": 632,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14196007/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.596790313720703,
+        "rating": 8.594901084899902,
         "season": 2,
         "runtime": 55,
         "overview": "Nils gets a case of the yips, forcing Martian to pivot.",
@@ -14489,14 +14489,14 @@
           "trakt": 13904820
         },
         "title": "The Treasons at Tumbleton",
-        "votes": 5506,
+        "votes": 5516,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13904820/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.63222885131836,
+        "rating": 8.632896423339844,
         "season": 3,
         "runtime": 71,
         "overview": "Shifting alliances irrevocably reshape the war as Rhaenyra's forces converge around Tumbleton and both sides vie to gain the upper hand.",
@@ -15109,14 +15109,14 @@
           "trakt": 14172984
         },
         "title": "Episode 10",
-        "votes": 394,
+        "votes": 393,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14172984/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.335000991821289,
+        "rating": 8.330764770507812,
         "season": 1,
         "runtime": 73,
         "overview": "Pushed to the brink by Gang-chan, Manager Kim must now make a crucial choice with Han-soo and Jin-cheol. Will Manager Kim be able to keep Min-ji safe?",
@@ -15616,14 +15616,14 @@
           "trakt": 13527591
         },
         "title": "The Man in the Mask",
-        "votes": 1490,
+        "votes": 1491,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13527591/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.1718168258667,
+        "rating": 8.173043251037598,
         "season": 1,
         "runtime": 46,
         "overview": "Gee whiz, what's a down-on-his-luck private investigator to do?",
@@ -16925,14 +16925,14 @@
           "trakt": 13821065
         },
         "title": "We Hope You Enjoyed Your Time!",
-        "votes": 2558,
+        "votes": 2563,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13821065/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.256447792053223,
+        "rating": 8.258679389953613,
         "season": 1,
         "runtime": 49,
         "overview": "We understand that hard choices had to be made and we may never be the same, but we hope you'll visit again!",
@@ -17139,14 +17139,14 @@
           "trakt": 13784643
         },
         "title": "The Night of the Hunter",
-        "votes": 754,
+        "votes": 756,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13784643/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.798407554626465,
+        "rating": 7.7949724197387695,
         "season": 2,
         "runtime": 56,
         "overview": "In the wake of another shocking scandal, the neighborhood gathers for Father's Day at the country club.",
@@ -17620,14 +17620,14 @@
           "trakt": 13820616
         },
         "title": "Songs for Raisa",
-        "votes": 523,
+        "votes": 524,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13820616/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.216094017028809,
+        "rating": 8.213772773742676,
         "season": 1,
         "runtime": 31,
         "overview": "After Katie sets the record straight, Greg grapples with their changing relationship and prepares to say goodbye to Ludlow.",
@@ -18229,14 +18229,14 @@
           "trakt": 13955311
         },
         "title": "No One's Normal. It Just Looks That Way from Across the Street",
-        "votes": 515,
+        "votes": 518,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13955311/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.81748628616333,
+        "rating": 7.801168441772461,
         "season": 1,
         "runtime": 56,
         "overview": "With Tiger Tiger out of the picture, Clark proposes a new plan. After a series of revelations, Plumb and Homer are forced to question everything they thought they knew about the case.",
@@ -18387,14 +18387,14 @@
           "trakt": 13934706
         },
         "title": "THE SUBTLE ONE",
-        "votes": 117,
+        "votes": 119,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13934706/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.299190044403076,
+        "rating": 7.277354717254639,
         "season": 1,
         "runtime": 25,
         "overview": "What's in a name? The clock is ticking as the big audition draws near, and Shah scrambles to find his family, and himself.",
@@ -18807,14 +18807,14 @@
           "trakt": 13949537
         },
         "title": "Search and Recovery",
-        "votes": 168,
+        "votes": 169,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13949537/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.166668891906738,
+        "rating": 8.17751693725586,
         "season": 1,
         "runtime": 57,
         "overview": "John and Carolyn fight to keep their relationship intact; the world watches as tragedy strikes.",
@@ -19496,14 +19496,14 @@
           "trakt": 13670421
         },
         "title": "DEER AND LOATHING IN DRUM KINGDOM",
-        "votes": 991,
+        "votes": 992,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13670421/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.429911613464355,
+        "rating": 8.429478645324707,
         "season": 2,
         "runtime": 64,
         "overview": "The Straw Hats lend themselves to Drum Island's cause when King Wapol and his army of monsters return to reclaim the throne.",
@@ -19813,14 +19813,14 @@
           "trakt": 13642191
         },
         "title": "Terminal",
-        "votes": 839,
+        "votes": 840,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13642191/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.113266468048096,
+        "rating": 7.116703033447266,
         "season": 2,
         "runtime": 50,
         "overview": "With the handover imminent, Sam is prepared to put his life on the line to save Marsha\u2014and expose the truth.",
@@ -20265,14 +20265,14 @@
           "trakt": 12726414
         },
         "title": "The Morrow",
-        "votes": 3509,
+        "votes": 3510,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12726414/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.137978553771973,
+        "rating": 8.137084007263184,
         "season": 1,
         "runtime": 31,
         "overview": "As Ashford mourns a great loss, Dunk considers his next move...and whether to keep Egg as his squire.",
@@ -21039,14 +21039,14 @@
           "trakt": 13426614
         },
         "title": "The Strip",
-        "votes": 2956,
+        "votes": 2958,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13426614/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.922151565551758,
+        "rating": 7.922542095184326,
         "season": 2,
         "runtime": 57,
         "overview": "Winning might be overrated...",
@@ -21356,14 +21356,14 @@
           "trakt": 13700792
         },
         "title": "Episode 6",
-        "votes": 881,
+        "votes": 883,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13700792/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.809289932250977,
+        "rating": 7.808588981628418,
         "season": 2,
         "runtime": 61,
         "overview": "Pine works with Teddy to bring down Gilberto Hanson\u2019s Colombia coup from the inside. But Hanson has found a new ally of his own. It is winner-takes-all.",
@@ -21688,7 +21688,7 @@
           ]
         },
         "number": 6,
-        "rating": 8.044136047363281,
+        "rating": 8.040925979614258,
         "season": 1,
         "runtime": 40,
         "overview": "As the case comes to a close, Jack and Anna must reckon with the sins of the past \u2014 and the brutal consequences in the present.",
@@ -21857,7 +21857,7 @@
           ]
         },
         "number": 8,
-        "rating": 7.860791206359863,
+        "rating": 7.859649658203125,
         "season": 5,
         "runtime": 129,
         "overview": "As Vecna prepares to destroy the world as we know it, the party must put everything on the line to defeat him once and for all.",
@@ -22599,7 +22599,7 @@
           ]
         },
         "number": 9,
-        "rating": 7.8590497970581055,
+        "rating": 7.85797119140625,
         "season": 1,
         "runtime": 58,
         "overview": "Manousos arrives in Albuquerque and complications ensue. Carol visits the last best place on Earth.",
@@ -24373,14 +24373,14 @@
           "trakt": 14239242
         },
         "title": "Circle of Life",
-        "votes": 1624,
+        "votes": 1627,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14239242/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.190873146057129,
+        "rating": 8.187447547912598,
         "season": 6,
         "runtime": 48,
         "overview": "River braces for his grandfather's funeral. Lamb looks into the death of an ex\u2013Slow Horse.",
@@ -24874,14 +24874,14 @@
           "trakt": 13119059
         },
         "title": "The Sensitive Kind",
-        "votes": 331,
+        "votes": 332,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13119059/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.830847263336182,
+        "rating": 7.834368705749512,
         "season": 1,
         "runtime": 55,
         "overview": "The truth comes to light\u2026but at what cost?",
@@ -24921,14 +24921,14 @@
           "trakt": 14375368
         },
         "title": "The Rupidoop",
-        "votes": 194,
+        "votes": 195,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14375368/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.551546096801758,
+        "rating": 7.5538458824157715,
         "season": 2,
         "runtime": 55,
         "overview": "Lee's acceptance speech for Citizen Journalist of the Year leaves quite an impression.",
@@ -25575,14 +25575,14 @@
           "trakt": 14406492
         },
         "title": "The Changing of the Guard",
-        "votes": 754,
+        "votes": 771,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14406492/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.103440284729004,
+        "rating": 8.101158142089844,
         "season": 6,
         "runtime": 40,
         "overview": "Our trio is forced to reckon with the fact that Cinda Canning called upon them to solve her murder. Returning to where she so hastily departed \u2013 London \u2013 the trio look for evidence whilst meeting an eccentric cast of residents in a whole new building\u2026",
@@ -25592,7 +25592,7 @@
         "first_aired": "2026-12-08T05:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
-        "comment_count": 16,
+        "comment_count": 17,
         "during_credits": false,
         "original_title": null,
         "available_translations": [],
@@ -26612,14 +26612,14 @@
           "trakt": 13424721
         },
         "title": "Schrodinger's Wife",
-        "votes": 713,
+        "votes": 714,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13424721/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.095353126525879,
+        "rating": 8.095219612121582,
         "season": 3,
         "runtime": 55,
         "overview": "Kate must use all her leverage and political instincts to avert a catastrophe at a high-stakes summit \u2014 with the fate of nations hanging in the balance.",
@@ -26680,14 +26680,14 @@
           "trakt": 14384093
         },
         "title": "Windsor",
-        "votes": 830,
+        "votes": 835,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14384093/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.249403953552246,
+        "rating": 8.243119239807129,
         "season": 4,
         "runtime": 49,
         "overview": "On an unplanned stopover at Windsor Castle, Kate grows wary of Hal and Grace's dynamic as she tries to contain the fallout from their covert actions.",
@@ -27289,14 +27289,14 @@
           "trakt": 12565768
         },
         "title": "Full Nelson",
-        "votes": 1815,
+        "votes": 1816,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12565768/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.244606971740723,
+        "rating": 7.245022773742676,
         "season": 2,
         "runtime": 58,
         "overview": "As Flag puts everyone around him in increasing danger, the 11th Street Kids must convince Peacemaker that he's one of them.",
@@ -28640,14 +28640,14 @@
           "trakt": 13119040
         },
         "title": "The Real Monsters",
-        "votes": 2699,
+        "votes": 2698,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13119040/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.303814888000488,
+        "rating": 7.30578088760376,
         "season": 1,
         "runtime": 48,
         "overview": "A new power dynamic emerges.",
@@ -28945,14 +28945,14 @@
           "trakt": 12853600
         },
         "title": "And Justice for All...",
-        "votes": 1845,
+        "votes": 1848,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12853600/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.512730598449707,
+        "rating": 8.514063835144043,
         "season": 1,
         "runtime": 47,
         "overview": "Dexter and Harrison face the consequences of their darkness.",
@@ -29001,14 +29001,14 @@
           "trakt": 13610797
         },
         "title": "Risky Business",
-        "votes": 1480,
+        "votes": 1492,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13610797/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.245264053344727,
+        "rating": 8.24865436553955,
         "season": 2,
         "runtime": 50,
         "overview": "Dexter struggles to find purpose beyond the hunt as Harrison begins his NYPD career. A brazen new murderer puts the city on edge.",
@@ -29842,14 +29842,14 @@
           "trakt": 12993653
         },
         "title": "Hot Rick",
-        "votes": 1450,
+        "votes": 1451,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12993653/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.18273639678955,
+        "rating": 8.182610511779785,
         "season": 8,
         "runtime": 24,
         "overview": "Brohhhhh. Broh. Sometimes we try weird stuff to let go of the past, broh.",
@@ -29902,14 +29902,14 @@
           "trakt": 14050061
         },
         "title": "There's Something About Morty",
-        "votes": 1396,
+        "votes": 1397,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14050061/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.179780006408691,
+        "rating": 8.178935050964355,
         "season": 9,
         "runtime": 23,
         "overview": "Rick's been lonely, broh. Morty's worried bout side pieces.",
@@ -31129,14 +31129,14 @@
           "trakt": 12899742
         },
         "title": "The End of the Road",
-        "votes": 652,
+        "votes": 651,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12899742/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 7.536807537078857,
+        "rating": 7.533023834228516,
         "season": 2,
         "runtime": 43,
         "overview": "Charlie questions everything she believes in as she races to warn the target of a notorious killer before it's too late.",
@@ -31613,7 +31613,7 @@
           ]
         },
         "number": 6,
-        "rating": 7.158475875854492,
+        "rating": 7.157713890075684,
         "season": 3,
         "runtime": 56,
         "overview": "As Jun-ho races to reach the island, tensions peak in the final round. The last players face an impossible situation in the closing minutes of the game.",
@@ -32183,14 +32183,14 @@
           "trakt": 12855315
         },
         "title": "The Beast in Me",
-        "votes": 2824,
+        "votes": 2828,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12855315/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.250679969787598,
+        "rating": 8.253153800964355,
         "season": 1,
         "runtime": 55,
         "overview": "Kevin takes care of a problem. Maeve spills the tea.",
@@ -32246,14 +32246,14 @@
           "trakt": 14297667
         },
         "title": "I Wanna Be Your Dog",
-        "votes": 2025,
+        "votes": 2029,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14297667/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.296281814575195,
+        "rating": 8.29865550994873,
         "season": 2,
         "runtime": 48,
         "overview": "Maeve and Conrad go to the dogs, leaving Harry to deal with the messy fallout; Jan makes a startling confession; Kevin and Seraphina both look to the future; Tattersall puts his cards on the table.",
@@ -33893,14 +33893,14 @@
           "trakt": 12566359
         },
         "title": "Convergence",
-        "votes": 4244,
+        "votes": 4245,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12566359/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.213710784912109,
+        "rating": 7.213895797729492,
         "season": 2,
         "runtime": 50,
         "overview": "As the Wolves and the Scars prepare for a battle that could potentially end their longstanding feud, Ellie's search draws her away from her friends and toward a devastating confrontation.",
@@ -34159,14 +34159,14 @@
           "trakt": 12565649
         },
         "title": "My Controls",
-        "votes": 479,
+        "votes": 481,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12565649/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 9.144057273864746,
+        "rating": 9.143458366394043,
         "season": 2,
         "runtime": 59,
         "overview": "Nathan makes a big bet.",
@@ -34756,14 +34756,14 @@
           "trakt": 12723636
         },
         "title": "Finale",
-        "votes": 949,
+        "votes": 948,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12723636/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 6.742908477783203,
+        "rating": 6.74791145324707,
         "season": 5,
         "runtime": 54,
         "overview": "Hoping to decisively close the book on the past, Joe embarks on a risky new chapter. But as with every great story, one last twist awaits.",
@@ -35814,14 +35814,14 @@
           "trakt": 11632335
         },
         "title": "USS Callister: Into Infinity",
-        "votes": 3011,
+        "votes": 3013,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11632335/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.767156600952148,
+        "rating": 7.767974853515625,
         "season": 7,
         "runtime": 91,
         "overview": "Nanette Cole and the crew of the USS Callister are stranded in an infinite virtual universe, fighting for survival against 30 million players.",
@@ -36484,14 +36484,14 @@
           "trakt": 12391606
         },
         "title": "Straight to Hell",
-        "votes": 2439,
+        "votes": 2440,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12391606/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.053266525268555,
+        "rating": 8.054064750671387,
         "season": 1,
         "runtime": 60,
         "overview": "Mayor Fisk becomes Mayor Kingpin, and Daredevil is unleashed as chaos takes over the city.",
@@ -36797,14 +36797,14 @@
           "trakt": 13145333
         },
         "title": "Hivemind",
-        "votes": 529,
+        "votes": 531,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13145333/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.003779411315918,
+        "rating": 7.999999046325684,
         "season": 4,
         "runtime": 61,
         "overview": "Everyone comes home. Not everyone comes back. That's what the therapists are gonna tell you, anyway. Tonight, the team faces an inquisition sooner than they ever imagined.",
@@ -36814,7 +36814,7 @@
         "first_aired": "2026-11-23T02:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
-        "comment_count": 18,
+        "comment_count": 19,
         "during_credits": false,
         "original_title": "Hivemind",
         "available_translations": [
@@ -37339,14 +37339,14 @@
           "trakt": 12484743
         },
         "title": "Amor Fati",
-        "votes": 2127,
+        "votes": 2128,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12484743/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.5933074951171875,
+        "rating": 7.593968391418457,
         "season": 3,
         "runtime": 87,
         "overview": "Laurie, Jaclyn, and Kate reckon with their friendship. Timothy comes up with a shocking plan for his family. Belinda considers a deal.",
@@ -38389,14 +38389,14 @@
           "trakt": 14272169
         },
         "title": "City of Brotherly Love",
-        "votes": 2540,
+        "votes": 2546,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14272169/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.215394973754883,
+        "rating": 8.215672492980957,
         "season": 4,
         "runtime": 47,
         "overview": "A chance encounter with a distraught stranger on a Philadelphia subway car draws Jack Reacher into a deadly mystery involving a missing flash drive that contains secrets worth killing for.",
@@ -39341,14 +39341,14 @@
           "trakt": 12103036
         },
         "title": "Cold Harbor",
-        "votes": 3901,
+        "votes": 3903,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12103036/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.462196350097656,
+        "rating": 8.462471961975098,
         "season": 2,
         "runtime": 80,
         "overview": "Mark forms a shaky alliance in an all-or-nothing play, while the team makes a dangerous last stand.",
@@ -39358,7 +39358,7 @@
         "first_aired": "2025-03-21T01:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
-        "comment_count": 135,
+        "comment_count": 136,
         "during_credits": false,
         "original_title": "Cold Harbor",
         "available_translations": [
@@ -40499,14 +40499,14 @@
           "trakt": 12213549
         },
         "title": "In the Bleak Midwinter",
-        "votes": 1228,
+        "votes": 1231,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12213549/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.611598968505859,
+        "rating": 7.6109209060668945,
         "season": 1,
         "runtime": 54,
         "overview": "Armed with evidence and bent on vengeance, Helen goes searching for the Clarks. As the conspiracy starts to unravel, she has a deadly decision to make.",
@@ -40533,14 +40533,14 @@
           "trakt": 14414912
         },
         "title": "Black Door",
-        "votes": 798,
+        "votes": 803,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14414912/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.976191520690918,
+        "rating": 7.977585315704346,
         "season": 2,
         "runtime": 50,
         "overview": "As her husband steps up as prime minister, Helen helps Reed steal files codenamed Wildflower and a shadowy organization coerces Sam into a contract.",
@@ -40767,14 +40767,14 @@
           "trakt": 12346485
         },
         "title": "The Compass Points Home",
-        "votes": 2023,
+        "votes": 2024,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12346485/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.126036643981934,
+        "rating": 8.126962661743164,
         "season": 2,
         "runtime": 52,
         "overview": "Operation Sky Hawk is a go as Kaitlyn and Westfield pressure Pablo to side with them.",
@@ -41167,14 +41167,14 @@
           "trakt": 12146122
         },
         "title": "Into the Fire",
-        "votes": 4040,
+        "votes": 4042,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12146122/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.23618221282959,
+        "rating": 8.236807823181152,
         "season": 2,
         "runtime": 59,
         "overview": "The rebels make their move\u2014and so does Juliette.",
@@ -41235,14 +41235,14 @@
           "trakt": 12958334
         },
         "title": "Who Are You?",
-        "votes": 3959,
+        "votes": 3961,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12958334/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.733521938323975,
+        "rating": 7.733151435852051,
         "season": 3,
         "runtime": 52,
         "overview": "New mayor Juliette can't remember anything from her time outside\u2014or her past.",
@@ -42185,14 +42185,14 @@
           "trakt": 12172373
         },
         "title": "The Last Thanksgiving",
-        "votes": 1167,
+        "votes": 1169,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12172373/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 8.478100776672363,
+        "rating": 8.47899341583252,
         "season": 2,
         "runtime": 45,
         "overview": "Jimmy takes Paul's advice about Alice. Liz finally finds her purpose. Gaby hosts Thanksgiving dinner.",
@@ -42202,7 +42202,7 @@
         "first_aired": "2024-12-24T02:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
-        "comment_count": 34,
+        "comment_count": 35,
         "during_credits": false,
         "original_title": "The Last Thanksgiving",
         "available_translations": [
@@ -42250,14 +42250,14 @@
           "trakt": 13642174
         },
         "title": "My Bad",
-        "votes": 997,
+        "votes": 999,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13642174/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.116311073303223,
+        "rating": 8.11707878112793,
         "season": 3,
         "runtime": 64,
         "overview": "Jimmy grapples with being an empty nester and feeling torn about Alice's major life choice. Paul faces fresh challenges with his Parkinson's.",
@@ -42267,7 +42267,7 @@
         "first_aired": "2026-01-28T02:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
-        "comment_count": 22,
+        "comment_count": 23,
         "during_credits": false,
         "original_title": "My Bad",
         "available_translations": [
@@ -44894,14 +44894,14 @@
           "trakt": 12155659
         },
         "title": "A Great or Little Thing",
-        "votes": 3042,
+        "votes": 3043,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12155659/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.481298446655273,
+        "rating": 8.481797218322754,
         "season": 1,
         "runtime": 70,
         "overview": "Truths are laid bare as Oz Cobb nears the end of his journey and his power struggle with Sofia comes to a head.",
@@ -45236,14 +45236,14 @@
           "trakt": 11870722
         },
         "title": "Maiden Mother Crone",
-        "votes": 2059,
+        "votes": 2062,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11870722/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.631850719451904,
+        "rating": 7.631416320800781,
         "season": 1,
         "runtime": 42,
         "overview": "The truth of Agatha Harkness and The Witches' Road.",
@@ -45693,14 +45693,14 @@
           "trakt": 12272784
         },
         "title": "Life 2.0",
-        "votes": 746,
+        "votes": 747,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12272784/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.652770042419434,
+        "rating": 7.653234958648682,
         "season": 1,
         "runtime": 49,
         "overview": "Rhiannon might just get away with it - but what does she stand to lose in the process?",
@@ -45746,14 +45746,14 @@
           "trakt": 14411085
         },
         "title": "Why Did You Have to Ruin Everything?",
-        "votes": 292,
+        "votes": 295,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14411085/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.893833160400391,
+        "rating": 7.8949127197265625,
         "season": 2,
         "runtime": 52,
         "overview": "Rhiannon's plan to get over AJ and assert herself as a vigilante killer is thwarted in an unexpected way.",
@@ -46175,14 +46175,14 @@
           "trakt": 11899178
         },
         "title": "We're in the Memory-Making Business",
-        "votes": 850,
+        "votes": 854,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11899178/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.430558204650879,
+        "rating": 7.434395790100098,
         "season": 1,
         "runtime": 40,
         "overview": "The aftermath of the reckoning has shocking repercussions.",
@@ -46240,14 +46240,14 @@
           "trakt": 14387023
         },
         "title": "You Can't Save All the Turtles",
-        "votes": 363,
+        "votes": 369,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14387023/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.768594264984131,
+        "rating": 7.761516571044922,
         "season": 2,
         "runtime": 53,
         "overview": "Yancy's inspection of a suspicious restaurant takes a turn when an employee is murdered.",
@@ -46530,20 +46530,20 @@
           "trakt": 13858160
         },
         "title": "Marn\u00fbkh",
-        "votes": 2110,
+        "votes": 2126,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13858160/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.828917503356934,
+        "rating": 7.822208881378174,
         "season": 3,
         "runtime": 74,
         "overview": "War rages between the Elves and Sauron. Galadriel remembers a long-lost love. Durin welcomes home his brother... and another unexpected guest.",
         "released": "2026-11-11",
         "number_abs": 17,
-        "updated_at": "2026-12-19T08:15:05.000Z",
+        "updated_at": "2026-12-23T11:14:11.000Z",
         "first_aired": "2026-11-11T08:00:00.000Z",
         "episode_type": "season_premiere",
         "after_credits": false,
@@ -49217,14 +49217,14 @@
           "trakt": 7339876
         },
         "title": "Season Four Finale",
-        "votes": 3547,
+        "votes": 3549,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7339876/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.137579917907715,
+        "rating": 8.138065338134766,
         "season": 4,
         "runtime": 69,
         "overview": "Calling all patriots! We will not allow this stolen election to be certified tomorrow! We must stop Bob Singer's woke anti-Supe agenda! PREPARE FOR WAR! #WhereWeGoOneWeGoVought",
@@ -49822,14 +49822,14 @@
           "trakt": 7507240
         },
         "title": "The Acolyte",
-        "votes": 2105,
+        "votes": 2106,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7507240/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 6.723005294799805,
+        "rating": 6.7245612144470215,
         "season": 1,
         "runtime": 49,
         "overview": "Confrontation and revelation await.",
@@ -50272,14 +50272,14 @@
           "trakt": 11455847
         },
         "title": "Entanglement",
-        "votes": 1975,
+        "votes": 1976,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11455847/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.8855695724487305,
+        "rating": 7.886133670806885,
         "season": 1,
         "runtime": 62,
         "overview": "The Dessens' world comes crashing down.",
@@ -50338,14 +50338,14 @@
           "trakt": 14100885
         },
         "title": "A Quiet Life",
-        "votes": 1403,
+        "votes": 1406,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14100885/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.7426981925964355,
+        "rating": 7.7425360679626465,
         "season": 2,
         "runtime": 54,
         "overview": "The Dessens receive an unwelcome visitor. Ryan finds Amanda. Leighton finds himself.",
@@ -50796,14 +50796,14 @@
           "trakt": 11874454
         },
         "title": "Down to the Wire",
-        "votes": 308,
+        "votes": 309,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11874454/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.977261543273926,
+        "rating": 7.983807563781738,
         "season": 3,
         "runtime": 43,
         "overview": "Wrexham AFC's poor away form casts doubt on their chances for promotion, and as the end of the season nears, Rob McElhenney and Ryan Reynolds face some very tough decisions.",
@@ -50840,14 +50840,14 @@
           "trakt": 12777769
         },
         "title": "All In?",
-        "votes": 304,
+        "votes": 305,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12777769/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.776307582855225,
+        "rating": 7.78359842300415,
         "season": 4,
         "runtime": 43,
         "overview": "Wrexham AFC enters the ultra-competitive EFL League One while owners Ryan Reynolds and Rob McElhenney confront the financial costs of remaining competitive. Humphrey Ker makes a big commitment.",
@@ -95130,14 +95130,14 @@
           "trakt": 11220121
         },
         "title": "Don't Yet Rejoice",
-        "votes": 307,
+        "votes": 306,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11220121/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 6.723134517669678,
+        "rating": 6.712425708770752,
         "season": 1,
         "runtime": 56,
         "overview": "With the palace walls now breached, Elena must leverage her skills in diplomacy \u2013 and duplicity \u2013 in order to remain chancellor.",
@@ -95439,14 +95439,14 @@
           "trakt": 11055718
         },
         "title": "A Dream of a Dream",
-        "votes": 3215,
+        "votes": 3217,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11055718/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.21807861328125,
+        "rating": 8.217632293701172,
         "season": 1,
         "runtime": 63,
         "overview": "In the wake of a tragic death, Blackthorne finally considers the true nature of Toranaga's plan.",
@@ -96817,14 +96817,14 @@
           "trakt": 13408830
         },
         "title": "The Road to Kingdom",
-        "votes": 1657,
+        "votes": 1658,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13408830/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.15871810913086,
+        "rating": 8.158622741699219,
         "season": 2,
         "runtime": 63,
         "overview": "An Italian gangster, a royal sheikh and a cash-hungry lord join Eddie for a shooting party. With his eyes on a peerage, he needs it to go off with a bang.",
@@ -97107,7 +97107,7 @@
           ]
         },
         "number": 10,
-        "rating": 7.850826263427734,
+        "rating": 7.850289344787598,
         "season": 1,
         "runtime": 49,
         "overview": "The team struggles to find a way out of Axis Mundi. Kentaro and Tim make an unexpected alliance.",
@@ -97166,14 +97166,14 @@
           "trakt": 13718341
         },
         "title": "Cause and Effect",
-        "votes": 1187,
+        "votes": 1188,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13718341/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.596441268920898,
+        "rating": 7.595097541809082,
         "season": 2,
         "runtime": 54,
         "overview": "Decades after being presumed dead, Keiko's return shocks Monarch. Cate defies orders to save Shaw\u2014and unleashes a terrifying new Titan.",
@@ -99608,14 +99608,14 @@
           "trakt": 7832608
         },
         "title": "In Seldon's Shadow",
-        "votes": 2489,
+        "votes": 2490,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832608/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.40498161315918,
+        "rating": 7.4052205085754395,
         "season": 2,
         "runtime": 50,
         "overview": "Hari finds himself trapped in a mysterious prison. An assassination attempt leaves Day shaken. Gaal and Salvor devise an escape plan.",
@@ -99674,14 +99674,14 @@
           "trakt": 7832742
         },
         "title": "A Glimpse of Darkness",
-        "votes": 2336,
+        "votes": 2337,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7832742/medium/screenshot.webp"
           ]
         },
         "number": 2,
-        "rating": 7.316782474517822,
+        "rating": 7.317074775695801,
         "season": 2,
         "runtime": 53,
         "overview": "Gaal has a disturbing vision. Day's bond with Queen Sareth grows stronger. The Vault opens and reveals a cryptic message.",
@@ -101249,14 +101249,14 @@
           "trakt": 10919382
         },
         "title": "Night Country: Part 6",
-        "votes": 2351,
+        "votes": 2353,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/10919382/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.024212837219238,
+        "rating": 7.0250420570373535,
         "season": 4,
         "runtime": 76,
         "overview": "In the midst of a brutal storm, Danvers and Navarro find themselves stuck at Tsalal with no electricity or means of contact. As the truth about what happened to Annie and the Tsalal men unfolds, Navarro and Danvers each confront the demons from their past.",
@@ -103053,14 +103053,14 @@
           "trakt": 10719449
         },
         "title": "Chapter 7",
-        "votes": 706,
+        "votes": 707,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/10719449/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.800266265869141,
+        "rating": 7.803377628326416,
         "season": 2,
         "runtime": 52,
         "overview": "A family reunion years in the making comes to pass. With Mariama's help, Assane makes a final play to stop Keller, right his wrongs and go out in style.",
@@ -103120,14 +103120,14 @@
           "trakt": 14235544
         },
         "title": "Chapter 1",
-        "votes": 997,
+        "votes": 1000,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14235544/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.8605637550354,
+        "rating": 7.863982200622559,
         "season": 3,
         "runtime": 40,
         "overview": "After four years in prison, Assane is days away from early release and a new life with Raoul \u2013 until a mysterious cyberattack threatens it all.",
@@ -103486,14 +103486,14 @@
           "trakt": 10949956
         },
         "title": "Sleep, Dearie Sleep",
-        "votes": 948,
+        "votes": 949,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/10949956/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.35759449005127,
+        "rating": 8.359325408935547,
         "season": 6,
         "runtime": 73,
         "overview": "The Queen gives Charles the green light to wed Camilla. Tasked with planning her own funeral ahead of her 80th birthday, she faces an existential crisis.",
@@ -104638,14 +104638,14 @@
           "trakt": 11016800
         },
         "title": "One Lucky Day",
-        "votes": 383,
+        "votes": 384,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11016800/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.039158821105957,
+        "rating": 7.033848285675049,
         "season": 1,
         "runtime": 44,
         "overview": "As the end draws near, the finalists suit up for a lavish feast \u2014 and a surprising test. One last game stands between a player and the ultimate prize.",
@@ -104704,14 +104704,14 @@
           "trakt": 11176842
         },
         "title": "Six Legs",
-        "votes": 190,
+        "votes": 192,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11176842/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.536845684051514,
+        "rating": 7.541670322418213,
         "season": 2,
         "runtime": 59,
         "overview": "When 456 new players enter the competition, they quickly learn why every second will count. A nerve-wracking pentathlon whittles down the field.",
@@ -105949,20 +105949,20 @@
           "trakt": 9548552
         },
         "title": "Glorious Purpose",
-        "votes": 4021,
+        "votes": 4029,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/9548552/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.567508697509766,
+        "rating": 8.56861400604248,
         "season": 2,
         "runtime": 59,
         "overview": "Loki learns the true nature of 'glorious purpose' as he rectifies the past.",
         "released": "2023-11-10",
         "number_abs": 12,
-        "updated_at": "2026-12-22T08:14:28.000Z",
+        "updated_at": "2026-12-23T11:23:53.000Z",
         "first_aired": "2023-11-10T02:00:00.000Z",
         "episode_type": "series_finale",
         "after_credits": false,
@@ -106167,7 +106167,7 @@
         "first_aired": "2023-10-19T02:00:00.000Z",
         "episode_type": "series_finale",
         "after_credits": false,
-        "comment_count": 12,
+        "comment_count": 13,
         "during_credits": false,
         "original_title": "'Know You Are Loved'",
         "available_translations": [
@@ -107248,14 +107248,14 @@
           "trakt": 10727722
         },
         "title": "Woman of the hour",
-        "votes": 115,
+        "votes": 116,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/10727722/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.53911018371582,
+        "rating": 7.5344624519348145,
         "season": 2,
         "runtime": 32,
         "overview": "At the Minx International launch party, Doug confronts Constance, while Joyce starts to lose control of her magazine. Shelly and Lenny look towards an uncertain future.",
@@ -114573,14 +114573,14 @@
           "trakt": 7519467
         },
         "title": "Looking for Love",
-        "votes": 217,
+        "votes": 218,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7519467/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.234999656677246,
+        "rating": 8.229334831237793,
         "season": 3,
         "runtime": 49,
         "overview": "Dave\u2019s quest for love reaches its epic conclusion.",
@@ -116383,14 +116383,14 @@
           "trakt": 13018336
         },
         "title": "Baked Alaskas",
-        "votes": 464,
+        "votes": 465,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13018336/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.340489864349365,
+        "rating": 7.339757442474365,
         "season": 2,
         "runtime": 49,
         "overview": "Mason, Nadia, and Bernard hide across Europe after Season 1's events. While Mason battles identity issues and Nadia flees with her daughter from operative Aparna, Bernard allies with ex-CIA Agent Hutch to stop Paulo Braga. A secret emerges when Nadia faces Frank Sharpe.",
@@ -116592,14 +116592,14 @@
           "trakt": 6952059
         },
         "title": "The Final Intercut: So I'm Your Horse",
-        "votes": 455,
+        "votes": 456,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6952059/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.745055675506592,
+        "rating": 7.7390360832214355,
         "season": 1,
         "runtime": 60,
         "overview": "After learning what she must sacrifice in order to destroy the Holy Grail, Simone\u2019s love for Jay is put to the test. At the Pyramid Facility, Wiley faces his own demise and attempts to earn his boots.",
@@ -122461,14 +122461,14 @@
           "trakt": 6973553
         },
         "title": "Happy Trails",
-        "votes": 2730,
+        "votes": 2732,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6973553/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.011736869812012,
+        "rating": 8.012093544006348,
         "season": 1,
         "runtime": 43,
         "overview": "It's all hands on deck as tensions between Dwight's crew and Waltrip escalate past the point of no return. Elsewhere, a flashback reveals what sent Dwight to prison 25 years ago.",
@@ -122520,14 +122520,14 @@
           "trakt": 12018424
         },
         "title": "Back in the Saddle",
-        "votes": 2389,
+        "votes": 2391,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12018424/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.6341729164123535,
+        "rating": 7.635315895080566,
         "season": 2,
         "runtime": 43,
         "overview": "As Dwight and his crew prepare for the opening of their casino and new weed shop, the law comes knocking.",
@@ -123290,14 +123290,14 @@
           "trakt": 7053483
         },
         "title": "White",
-        "votes": 441,
+        "votes": 440,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7053483/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.294783115386963,
+        "rating": 7.288634777069092,
         "season": 1,
         "runtime": 47,
         "overview": "A master criminal and his crew hatch an elaborate scheme to break into a secure vault, but are forced to pivot when things don't go according to plan.",
@@ -126782,14 +126782,14 @@
           "trakt": 6584948
         },
         "title": "The Cantor's Husband",
-        "votes": 521,
+        "votes": 520,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6584948/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.433784008026123,
+        "rating": 7.44038724899292,
         "season": 1,
         "runtime": 47,
         "overview": "For Sam, an unexpected decision shows progress towards his goals, but Dr. Strauss demands even more.",
@@ -127095,14 +127095,14 @@
           "trakt": 6373999
         },
         "title": "Whose Show Is This?",
-        "votes": 2560,
+        "votes": 2561,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6373999/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 6.759720325469971,
+        "rating": 6.759033203125,
         "season": 1,
         "runtime": 35,
         "overview": "Jen finds herself in trouble with the law and struggles to pick up the pieces of her life.",
@@ -127464,14 +127464,14 @@
           "trakt": 13287369
         },
         "title": "Last Chance for a Slow Dance",
-        "votes": 851,
+        "votes": 853,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13287369/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.705041885375977,
+        "rating": 7.705733299255371,
         "season": 2,
         "runtime": 29,
         "overview": "A former edgerunner slipping into cyberpsychosis and a lonely survivor with a fractured past start their stories at opposite ends of Night City.",
@@ -129006,14 +129006,14 @@
           "trakt": 6040594
         },
         "title": "Stranger in a Strange Land",
-        "votes": 1686,
+        "votes": 1687,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6040594/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.125770568847656,
+        "rating": 8.126288414001465,
         "season": 3,
         "runtime": 85,
         "overview": "The Martian crew debates how to save the life of one of their own.",
@@ -130872,14 +130872,14 @@
           "trakt": 6017605
         },
         "title": "Saul Gone",
-        "votes": 3258,
+        "votes": 3259,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6017605/medium/screenshot.webp"
           ]
         },
         "number": 13,
-        "rating": 8.746757507324219,
+        "rating": 8.74714183807373,
         "season": 6,
         "runtime": 70,
         "overview": "Revelations. Regrets. RICO violations. Jimmy's worlds \u2014 and identities \u2014 converge in one final showdown.",
@@ -131617,14 +131617,14 @@
           "trakt": 6405973
         },
         "title": "Que Ser\u00e1, Ser\u00e1",
-        "votes": 2108,
+        "votes": 2107,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6405973/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.256124496459961,
+        "rating": 7.259093761444092,
         "season": 4,
         "runtime": 59,
         "overview": "Like what I've done with the place? (I just cranked it to expert level.).",
@@ -132230,14 +132230,14 @@
           "trakt": 6010245
         },
         "title": "You Promised",
-        "votes": 1860,
+        "votes": 1861,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6010245/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.197850227355957,
+        "rating": 8.19881820678711,
         "season": 1,
         "runtime": 64,
         "overview": "Jimmy reaches his breaking point. Larry becomes suspicious. McCauley and Miller talk to an important person in Larry's life.",
@@ -133119,14 +133119,14 @@
           "trakt": 14047204
         },
         "title": "ROMULUS S.V.",
-        "votes": 1011,
+        "votes": 1014,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14047204/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.692383766174316,
+        "rating": 7.694279670715332,
         "season": 2,
         "runtime": 52,
         "overview": "Six months after finishing his list, James Reece - the world's most wanted man - is still at sea reckoning with his remaining life after exacting revenge without constraint. Halfway across the world, Kate Buranek's notoriety from publishing Reece's story hinders her more than it helps as she navigates a bleak media landscape and shocking geopolitical events in the wake of Al-Qaeda's resurgence.",
@@ -133739,7 +133739,7 @@
         "overview": "Obi-Wan is drawn into a confrontation with Vader, as Luke's fate hangs in the balance.",
         "released": "2022-06-22",
         "number_abs": 6,
-        "updated_at": "2026-12-22T22:34:44.000Z",
+        "updated_at": "2026-12-23T11:13:56.000Z",
         "first_aired": "2022-06-22T07:00:00.000Z",
         "episode_type": "season_finale",
         "after_credits": false,
@@ -134696,14 +134696,14 @@
           "trakt": 6041414
         },
         "title": "Part Six",
-        "votes": 662,
+        "votes": 663,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6041414/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.9501824378967285,
+        "rating": 7.953274250030518,
         "season": 1,
         "runtime": 64,
         "overview": "After the arrest of several GTTF officers, Suiter grows concerned about his grand jury subpoena. Jenkins learns his fellow officers are cooperating with the investigation as the full extent of his crimes comes to light. Davis and the mayor\u2019s office go head-to-head on funding for the consent decree, while Steele questions whether the U.S. justice system can ever be changed.",
@@ -134830,14 +134830,14 @@
           "trakt": 5973059
         },
         "title": "Backwards and Forwards",
-        "votes": 689,
+        "votes": 688,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5973059/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.155294895172119,
+        "rating": 7.15116024017334,
         "season": 2,
         "runtime": 46,
         "overview": "Cassie manages to connect the dots in a far-reaching conspiracy, while Megan tries to make amends with Shane.",
@@ -135419,14 +135419,14 @@
           "trakt": 6044107
         },
         "title": "Let the People Decide",
-        "votes": 129,
+        "votes": 130,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6044107/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 7.813997745513916,
+        "rating": 7.830812931060791,
         "season": 2,
         "runtime": 22,
         "overview": "In 2032, Candidate Dwayne Johnson rides the ups and downs of election day. In 1984, Rocky and Ata are at a crossroads with their futures in wrestling. In 1987, teenage Dwayne learns that the family is leaving Nashville. In 1996, Dwayne's rise through the WWF doesn't go as planned.",
@@ -135460,14 +135460,14 @@
           "trakt": 6507697
         },
         "title": "The People Need You",
-        "votes": 134,
+        "votes": 135,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6507697/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.529860019683838,
+        "rating": 7.548157215118408,
         "season": 3,
         "runtime": 22,
         "overview": "After losing the 2032 election, Dwayne Johnson is ready to withdraw from political life for good when he gets an unexpected call. In 1985, Rocky learns there are consequences to crossing Vince. In 1997, Dwayne finds fans hate him even when he\u2019s a winner.",
@@ -135928,14 +135928,14 @@
           "trakt": 11907579
         },
         "title": "Miley Cyrus",
-        "votes": 52,
+        "votes": 53,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11907579/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 6.692309856414795,
+        "rating": 6.754719257354736,
         "season": 5,
         "runtime": 48,
         "overview": "Miley Cyrus performs an intimate show at the Chateau Marmont and opens up to Dave about songwriting, sobriety and separating herself from Hannah Montana.",
@@ -136382,14 +136382,14 @@
           "trakt": 342694
         },
         "title": "Points",
-        "votes": 1882,
+        "votes": 1883,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/342694/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.880487442016602,
+        "rating": 8.881081581115723,
         "season": 1,
         "runtime": 63,
         "overview": "As the Germans surrender, it appears that that the hard days for Easy Company are over as they are stationed in Austria. But they soon learn that those solders without enough service points will be sent to fight in Japan.",
@@ -136804,14 +136804,14 @@
           "trakt": 11626858
         },
         "title": "One Night in Wabang",
-        "votes": 616,
+        "votes": 617,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/11626858/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.300294399261475,
+        "rating": 7.298186779022217,
         "season": 2,
         "runtime": 59,
         "overview": "In the aftermath of the bison stampede, the Abbott family is more fractured than ever. Royal and Cecilia confront some difficult truths as they fight to keep their family together.",
@@ -137049,14 +137049,14 @@
           "trakt": 5838766
         },
         "title": "Gods and Monsters",
-        "votes": 3550,
+        "votes": 3551,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5838766/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.598034858703613,
+        "rating": 7.598147869110107,
         "season": 1,
         "runtime": 44,
         "overview": "With Layla tracking down Harrow, Marc, Steven, and Khonshu must return to Cairo to stop Ammit as she looks to threaten humanity once more.",
@@ -139922,14 +139922,14 @@
           "trakt": 5947046
         },
         "title": "Lizzy",
-        "votes": 718,
+        "votes": 719,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5947046/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.736770153045654,
+        "rating": 7.735745429992676,
         "season": 1,
         "runtime": 53,
         "overview": "In the wake of the Wall Street Journal article, Elizabeth and Sunny face a reckoning.",
@@ -142218,14 +142218,14 @@
           "trakt": 5171343
         },
         "title": "Snaps",
-        "votes": 567,
+        "votes": 568,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5171343/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.213404655456543,
+        "rating": 8.211268424987793,
         "season": 1,
         "runtime": 54,
         "overview": "Gaining strength and support from a creative writing therapy group, Alex fights for her future by facing off with Sean over custody of Maddy.",
@@ -142558,14 +142558,14 @@
           "trakt": 5729945
         },
         "title": "Sins of the Father",
-        "votes": 2696,
+        "votes": 2697,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5729945/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.120545864105225,
+        "rating": 7.12013053894043,
         "season": 1,
         "runtime": 58,
         "overview": "Dexter and Harrison try to live a normal life in a place that they have discovered is not as normal as they thought it was. Will the two of them be able to live happily ever after, despite all the threats coming their way?",
@@ -143463,14 +143463,14 @@
           "trakt": 5646312
         },
         "title": "So This Is Christmas?",
-        "votes": 3133,
+        "votes": 3135,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5646312/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.970920562744141,
+        "rating": 7.971258163452148,
         "season": 1,
         "runtime": 62,
         "overview": "Clint and Kate\u2019s partnership is tested as they face the consequences of exposing the conspiracy.",
@@ -145552,7 +145552,7 @@
           ]
         },
         "number": 9,
-        "rating": 8.861538887023926,
+        "rating": 8.860748291015625,
         "season": 1,
         "runtime": 42,
         "overview": "Perilously close to war, the leaders of Piltover and Zaun reach an ultimatum. But a fateful standoff changes both cities forever.",
@@ -147119,14 +147119,14 @@
           "trakt": 5364446
         },
         "title": "Book VII: Revelation",
-        "votes": 1231,
+        "votes": 1232,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5364446/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.8123321533203125,
+        "rating": 7.814107894897461,
         "season": 1,
         "runtime": 65,
         "overview": "Night falls on Crockett Island as a tight-knit group of rebels take refuge where they can and forge a plan to control the chaos.",
@@ -149125,14 +149125,14 @@
           "trakt": 73629
         },
         "title": "Made in America",
-        "votes": 1328,
+        "votes": 1329,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/73629/medium/screenshot.webp"
           ]
         },
         "number": 21,
-        "rating": 8.329842567443848,
+        "rating": 8.331099510192871,
         "season": 6,
         "runtime": 61,
         "overview": "Tony seeks to find a peace with the Leotardo crew while dealing with rumors a member of his own crew may have flipped. A.J. makes a decision regarding his future and Junior's slide into dementia continues.",
@@ -149142,7 +149142,7 @@
         "first_aired": "2007-06-11T01:00:00.000Z",
         "episode_type": "series_finale",
         "after_credits": false,
-        "comment_count": 28,
+        "comment_count": 29,
         "during_credits": false,
         "original_title": "Made in America",
         "available_translations": [
@@ -155099,14 +155099,14 @@
           "trakt": 5128791
         },
         "title": "Stuart",
-        "votes": 179,
+        "votes": 178,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5128791/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.167598724365234,
+        "rating": 7.191012382507324,
         "season": 1,
         "runtime": 33,
         "overview": "A young man, Otto, searches for an old man, Stuart, who is believed to be suffering from dementia. Otto provides Stuart a means to regain his memory: memory implants that Otto procured on the black market. As Stuart's memory regenerates, we begin to question Otto's motives and uncover a shocking truth about Stuart's identity \u2014 a truth that reverberates throughout all seven stories of the series.",
@@ -172804,14 +172804,14 @@
           "trakt": 4697985
         },
         "title": "The Series Finale",
-        "votes": 4425,
+        "votes": 4426,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4697985/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.199551582336426,
+        "rating": 8.199506759643555,
         "season": 1,
         "runtime": 51,
         "overview": "The events of WandaVision come to a head, and the destinies of all who took part are determined.",
@@ -174124,14 +174124,14 @@
           "trakt": 3708027
         },
         "title": "One Last Con",
-        "votes": 1366,
+        "votes": 1367,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3708027/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.422382354736328,
+        "rating": 8.42353630065918,
         "season": 9,
         "runtime": 47,
         "overview": "Facing its potential destruction, the partners must go all in to save the firm.",
@@ -178173,14 +178173,14 @@
           "trakt": 4372537
         },
         "title": "The Bloody Truth",
-        "votes": 1511,
+        "votes": 1512,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4372537/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.6346940994262695,
+        "rating": 7.6349358558654785,
         "season": 1,
         "runtime": 64,
         "overview": "Haley challenges her own ethics in her defense strategy. As the courtroom theater mounts, Grace takes measures to protect herself and her family.",
@@ -185415,14 +185415,14 @@
           "trakt": 2226237
         },
         "title": "The Book of Nora",
-        "votes": 1716,
+        "votes": 1717,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2226237/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.322869300842285,
+        "rating": 8.323845863342285,
         "season": 3,
         "runtime": 73,
         "overview": "Nothing is answered. Everything is answered. And then it ends.",
@@ -200325,14 +200325,14 @@
           "trakt": 3391219
         },
         "title": "Episode 6",
-        "votes": 1547,
+        "votes": 1548,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3391219/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.56625747680664,
+        "rating": 8.56589126586914,
         "season": 2,
         "runtime": 27,
         "overview": "As the day of the wedding arrives, Jake wants to know where Claire is, and the priest upstages the bride. As secrets are revealed and decisions are made, will Fleabag find the ending she\u2019s looking for?",
@@ -201290,14 +201290,14 @@
           "trakt": 3531839
         },
         "title": "Episode 6",
-        "votes": 554,
+        "votes": 555,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3531839/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.7689528465271,
+        "rating": 7.772972583770752,
         "season": 1,
         "runtime": 45,
         "overview": "Alive and intact, Yossarian is thwarted by an old adversary. Confronted by a devastating loss, he undergoes a transformation.",
@@ -206811,14 +206811,14 @@
           "trakt": 3185723
         },
         "title": "A New Napkin",
-        "votes": 2121,
+        "votes": 2122,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/3185723/medium/screenshot.webp"
           ]
         },
         "number": 13,
-        "rating": 8.52291202545166,
+        "rating": 8.523608207702637,
         "season": 3,
         "runtime": 54,
         "overview": "In the season finale, Matt prepares to cross the line, as Dex becomes more dangerous than ever and Fisk enacts his endgame.",
@@ -219557,14 +219557,14 @@
           "trakt": 2213049
         },
         "title": "Part Five - The Verdict",
-        "votes": 257,
+        "votes": 259,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2213049/medium/screenshot.webp"
           ]
         },
         "number": 5,
-        "rating": 8.389108657836914,
+        "rating": 8.374521255493164,
         "season": 1,
         "runtime": 99,
         "overview": "In the years following his murder acquittal, O.J. Simpson\u2019s life takes strange turns, culminating in a new arrest and, this time, a conviction.",
@@ -220128,14 +220128,14 @@
           "trakt": 6542024
         },
         "title": "Part 8: The Call of the Wild",
-        "votes": 2519,
+        "votes": 2521,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6542024/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.295753479003906,
+        "rating": 8.295122146606445,
         "season": 1,
         "runtime": 96,
         "overview": "A controversy surrounding the defense puts Stone in the spotlight as Naz\u2019s trial reaches its climax.",
@@ -222623,14 +222623,14 @@
           "trakt": 2042789
         },
         "title": "The Day in Question",
-        "votes": 2548,
+        "votes": 2547,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2042789/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 8.22797966003418,
+        "rating": 8.227283477783203,
         "season": 1,
         "runtime": 60,
         "overview": "The past pulls out every weapon it has to keep Jake from reaching Dealey Plaza in time to save Kennedy. If he fails, it could mean death for Jake or others close to him - and if he succeeds, it could create a world in which he loses everything he's ever known. What is the cost of doing the right thing?",
@@ -222775,14 +222775,14 @@
           "trakt": 1956214
         },
         "title": "A Way Out",
-        "votes": 2025,
+        "votes": 2026,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/1956214/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.962916851043701,
+        "rating": 7.963922500610352,
         "season": 1,
         "runtime": 60,
         "overview": "As revelations abound, Juliana is forced to make the hardest decision of her life. Wegener returns to Germany to carry out his mission. Smith risks becoming the prey as he goes hunting with his assassin, and Kido desperately tries to close his investigation before his time runs out.",
@@ -224698,14 +224698,14 @@
           "trakt": 2261024
         },
         "title": "Free at Last",
-        "votes": 2769,
+        "votes": 2768,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/2261024/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.946184158325195,
+        "rating": 7.945803642272949,
         "season": 2,
         "runtime": 53,
         "overview": "In the aftermath of a massive military effort to take Pablo into custody, the family reunites while enemies worry. Steve and Connie fight about safety.",
@@ -225260,14 +225260,14 @@
           "trakt": 1841341
         },
         "title": "The Road (2)",
-        "votes": 298,
+        "votes": 299,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/1841341/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 7.5436224937438965,
+        "rating": 7.538459777832031,
         "season": 5,
         "runtime": 22,
         "overview": "Louie continues his work on the road.",
@@ -241767,14 +241767,14 @@
           "trakt": 67751
         },
         "title": "Last Forever (2)",
-        "votes": 1692,
+        "votes": 1693,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/67751/medium/screenshot.webp"
           ]
         },
         "number": 24,
-        "rating": 7.181406021118164,
+        "rating": 7.181889533996582,
         "season": 9,
         "runtime": 22,
         "overview": "Ted finally finishes telling his kids the story of how he met their mother.",
@@ -248664,14 +248664,14 @@
           "trakt": 73543
         },
         "title": "Felina",
-        "votes": 4997,
+        "votes": 5000,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/73543/medium/screenshot.webp"
           ]
         },
         "number": 16,
-        "rating": 9.331039428710938,
+        "rating": 9.3312406539917,
         "season": 5,
         "runtime": 56,
         "overview": "All bad things must come to an end.",
@@ -249387,14 +249387,14 @@
           "trakt": 74256
         },
         "title": "Remember the Monsters?",
-        "votes": 2232,
+        "votes": 2231,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/74256/medium/screenshot.webp"
           ]
         },
         "number": 12,
-        "rating": 6.643404483795166,
+        "rating": 6.641900062561035,
         "season": 8,
         "runtime": 56,
         "overview": "As a deadly hurricane closes in, Dexter must make a life-altering decision to protect those he loves.",
@@ -250449,14 +250449,14 @@
           "trakt": 182211
         },
         "title": "Finale",
-        "votes": 1725,
+        "votes": 1728,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/182211/medium/screenshot.webp"
           ]
         },
         "number": 23,
-        "rating": 9.17967414855957,
+        "rating": 9.179362297058105,
         "season": 9,
         "runtime": 45,
         "overview": "One year later, Dunder Mifflin employees past and present reunite for a panel discussion about the documentary and to attend Dwight and Angela's wedding.",
@@ -260927,14 +260927,14 @@
           "trakt": 77494
         },
         "title": "-30-",
-        "votes": 1163,
+        "votes": 1162,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/77494/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 8.766101837158203,
+        "rating": 8.765040397644043,
         "season": 5,
         "runtime": 94,
         "overview": "\"...the life of kings.\" - H.L. Mencken\n\nA damaging report by Pearlman and Daniels gets a reaction from Carcetti, while Haynes finds little support for his concerns about a reporters work from the bosses. Meanwhile, McNulty wants to put a homeless case to an end, Dukie searches for an old mentor and a fallen officer is given a wake.",
