@@ -18,63 +18,10 @@
     },
     "progress": {
       "aired": 46,
-      "completed": 45,
-      "last_watched_at": "2026-12-24T07:42:00.000Z",
+      "completed": 46,
+      "last_watched_at": "2026-12-24T08:42:00.000Z",
       "reset_at": null,
       "last_episode": {
-        "ids": {
-          "imdb": "tt42098766",
-          "plex": {
-            "guid": "69ee7b657c3bc81178b41b84"
-          },
-          "tmdb": 7239774,
-          "tvdb": 11787105,
-          "trakt": 14165600
-        },
-        "title": "Caramel",
-        "votes": 1973,
-        "images": {
-          "screenshot": [
-            "media.trakt.tv/episodes/14165600/medium/screenshot.webp"
-          ]
-        },
-        "number": 7,
-        "rating": 9.28080940246582,
-        "season": 5,
-        "runtime": 53,
-        "overview": "A hard service.",
-        "released": "2026-06-25",
-        "number_abs": 45,
-        "updated_at": "2026-12-22T19:14:51.000Z",
-        "first_aired": "2026-06-26T00:00:00.000Z",
-        "episode_type": "standard",
-        "after_credits": false,
-        "comment_count": 80,
-        "during_credits": false,
-        "original_title": "Caramel",
-        "available_translations": [
-          "cs",
-          "da",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fi",
-          "fr",
-          "he",
-          "it",
-          "ko",
-          "nl",
-          "pl",
-          "pt",
-          "ru",
-          "sv",
-          "tr",
-          "zh"
-        ],
-        "effective_release_date": "2026-06-25T16:00:00.000Z"
-      },
-      "next_episode": {
         "ids": {
           "imdb": "tt42098768",
           "plex": {
@@ -127,10 +74,11 @@
         ],
         "effective_release_date": "2026-06-25T16:00:00.000Z"
       },
+      "next_episode": null,
       "stats": {
-        "play_count": 45,
-        "minutes_watched": 1565,
-        "minutes_left": 62
+        "play_count": 46,
+        "minutes_watched": 1627,
+        "minutes_left": 0
       },
       "seasons": [
         {
@@ -531,11 +479,11 @@
           "number": 5,
           "title": "Season 5",
           "aired": 8,
-          "completed": 7,
+          "completed": 8,
           "stats": {
-            "play_count": 7,
-            "minutes_watched": 222,
-            "minutes_left": 62
+            "play_count": 8,
+            "minutes_watched": 284,
+            "minutes_left": 0
           },
           "episodes": [
             {
@@ -603,11 +551,11 @@
             },
             {
               "number": 8,
-              "completed": false,
-              "last_watched_at": null,
+              "completed": true,
+              "last_watched_at": "2026-12-24T08:42:00.000Z",
               "stats": {
-                "play_count": 0,
-                "minutes_watched": 0
+                "play_count": 1,
+                "minutes_watched": 62
               }
             }
           ]
@@ -22592,14 +22540,14 @@
           "trakt": 12800278
         },
         "title": "La Chica o El Mundo",
-        "votes": 3711,
+        "votes": 3712,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/12800278/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 7.8577399253845215,
+        "rating": 7.857778072357178,
         "season": 1,
         "runtime": 58,
         "overview": "Manousos arrives in Albuquerque and complications ensue. Carol visits the last best place on Earth.",
@@ -38389,14 +38337,14 @@
           "trakt": 14272169
         },
         "title": "City of Brotherly Love",
-        "votes": 2546,
+        "votes": 2545,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14272169/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.215672492980957,
+        "rating": 8.214971542358398,
         "season": 4,
         "runtime": 47,
         "overview": "A chance encounter with a distraught stranger on a Philadelphia subway car draws Jack Reacher into a deadly mystery involving a missing flash drive that contains secrets worth killing for.",
@@ -39870,14 +39818,14 @@
           "trakt": 13788254
         },
         "title": "Call Waiting",
-        "votes": 898,
+        "votes": 899,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13788254/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.574607849121094,
+        "rating": 7.573968887329102,
         "season": 3,
         "runtime": 57,
         "overview": "A deadly attack ignites a crisis within the White House. In Istanbul, Peter pursues a fugitive who's stolen classified files.",
@@ -40826,14 +40774,14 @@
           "trakt": 14228481
         },
         "title": "The Spider and the Fly",
-        "votes": 1808,
+        "votes": 1807,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/14228481/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 8.470149040222168,
+        "rating": 8.4693021774292,
         "season": 3,
         "runtime": 49,
         "overview": "A covert strike draws Joe into a chain of events.",
@@ -49822,14 +49770,14 @@
           "trakt": 7507240
         },
         "title": "The Acolyte",
-        "votes": 2106,
+        "votes": 2105,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7507240/medium/screenshot.webp"
           ]
         },
         "number": 8,
-        "rating": 6.7245612144470215,
+        "rating": 6.723005294799805,
         "season": 1,
         "runtime": 49,
         "overview": "Confrontation and revelation await.",
@@ -97166,14 +97114,14 @@
           "trakt": 13718341
         },
         "title": "Cause and Effect",
-        "votes": 1188,
+        "votes": 1187,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/13718341/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.595097541809082,
+        "rating": 7.593071460723877,
         "season": 2,
         "runtime": 54,
         "overview": "Decades after being presumed dead, Keiko's return shocks Monarch. Cate defies orders to save Shaw\u2014and unleashes a terrifying new Titan.",
@@ -112989,14 +112937,14 @@
           "trakt": 7364344
         },
         "title": "Once Upon a Time",
-        "votes": 359,
+        "votes": 358,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/7364344/medium/screenshot.webp"
           ]
         },
         "number": 10,
-        "rating": 7.72423791885376,
+        "rating": 7.717881202697754,
         "season": 3,
         "runtime": 55,
         "overview": "Catherine meets court scientist Nikolai, who announces a comet is about to pass through Russia. She uses this phenomenon to her advantage and in the face of some huge challenges, unearths a new side of her leadership.",
@@ -126952,14 +126900,14 @@
           "trakt": 6734547
         },
         "title": "Haunting",
-        "votes": 698,
+        "votes": 697,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6734547/medium/screenshot.webp"
           ]
         },
         "number": 7,
-        "rating": 7.042998313903809,
+        "rating": 7.038755893707275,
         "season": 1,
         "runtime": 52,
         "overview": "Nora urges Dean to move on, but the past continues to haunt him. A shocking confession doesn't add up. Back at the house, keen eyes continue to watch.",
@@ -132230,14 +132178,14 @@
           "trakt": 6010245
         },
         "title": "You Promised",
-        "votes": 1861,
+        "votes": 1860,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/6010245/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 8.19881820678711,
+        "rating": 8.197850227355957,
         "season": 1,
         "runtime": 64,
         "overview": "Jimmy reaches his breaking point. Larry becomes suspicious. McCauley and Miller talk to an important person in Larry's life.",
@@ -132886,14 +132834,14 @@
           "trakt": 5974915
         },
         "title": "No Normal",
-        "votes": 1933,
+        "votes": 1932,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5974915/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.281947135925293,
+        "rating": 7.280540466308594,
         "season": 1,
         "runtime": 50,
         "overview": "Back in Jersey, Kamala finds Kamran and protects him from Damage Control who will stop at nothing to take him in.",
@@ -137049,14 +136997,14 @@
           "trakt": 5838766
         },
         "title": "Gods and Monsters",
-        "votes": 3551,
+        "votes": 3550,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5838766/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.598147869110107,
+        "rating": 7.597471237182617,
         "season": 1,
         "runtime": 44,
         "overview": "With Layla tracking down Harrow, Marc, Steven, and Khonshu must return to Cairo to stop Ammit as she looks to threaten humanity once more.",
@@ -143463,14 +143411,14 @@
           "trakt": 5646312
         },
         "title": "So This Is Christmas?",
-        "votes": 3135,
+        "votes": 3134,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5646312/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.971258163452148,
+        "rating": 7.970610618591309,
         "season": 1,
         "runtime": 62,
         "overview": "Clint and Kate\u2019s partnership is tested as they face the consequences of exposing the conspiracy.",
@@ -154175,14 +154123,14 @@
           "trakt": 4884088
         },
         "title": "True",
-        "votes": 902,
+        "votes": 901,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4884088/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.812648296356201,
+        "rating": 7.810220718383789,
         "season": 1,
         "runtime": 65,
         "overview": "After Amalia's origin story is revealed, a long-awaited reunion crystallizes the Orphans' mission.",
@@ -172649,14 +172597,14 @@
           "trakt": 4644289
         },
         "title": "One World, One People",
-        "votes": 3464,
+        "votes": 3463,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4644289/medium/screenshot.webp"
           ]
         },
         "number": 6,
-        "rating": 7.718828201293945,
+        "rating": 7.718169689178467,
         "season": 1,
         "runtime": 54,
         "overview": "As The Flag Smashers escalate their efforts, Sam and Bucky take action.",
@@ -172804,14 +172752,14 @@
           "trakt": 4697985
         },
         "title": "The Series Finale",
-        "votes": 4426,
+        "votes": 4425,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/4697985/medium/screenshot.webp"
           ]
         },
         "number": 9,
-        "rating": 8.199506759643555,
+        "rating": 8.19909954071045,
         "season": 1,
         "runtime": 51,
         "overview": "The events of WandaVision come to a head, and the destinies of all who took part are determined.",
@@ -180878,14 +180826,14 @@
           "trakt": 5738180
         },
         "title": "The Collective",
-        "votes": 1548,
+        "votes": 1547,
         "images": {
           "screenshot": [
             "media.trakt.tv/episodes/5738180/medium/screenshot.webp"
           ]
         },
         "number": 1,
-        "rating": 7.17890739440918,
+        "rating": 7.177083969116211,
         "season": 2,
         "runtime": 49,
         "overview": "While Mother, Father, and the children face hostility from their new atheist collective, Marcus sets out to fill the walls of an ancient church with Sol\u2019s worshippers.",
