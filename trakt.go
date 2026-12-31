@@ -41,11 +41,6 @@ func (e *statusError) retryable() bool {
 	return e.status >= 500
 }
 
-func isNotFound(err error) bool {
-	se, ok := errors.AsType[*statusError](err)
-	return ok && se.status == http.StatusNotFound
-}
-
 func fetch(req *http.Request) ([]byte, http.Header, error) {
 	for attempt := 1; ; attempt++ {
 		start := time.Now()
@@ -182,15 +177,4 @@ func (t trakt) pages(ctx context.Context, path string, query url.Values) ([]json
 	}
 	slog.Info("fetched Trakt items", "path", path, "items", len(items), "pages", pageCount, "duration", since(start))
 	return items, nil
-}
-
-// decodeItems parses the fields of T out of raw items.
-func decodeItems[T any](items []json.RawMessage) ([]T, error) {
-	out := make([]T, len(items))
-	for i, item := range items {
-		if err := json.Unmarshal(item, &out[i]); err != nil {
-			return nil, err
-		}
-	}
-	return out, nil
 }

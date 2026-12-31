@@ -12,6 +12,7 @@ import (
 	"log/slog"
 	"os"
 	"os/signal"
+	"path"
 	"path/filepath"
 	"slices"
 	"strings"
@@ -80,10 +81,7 @@ func writeChanged(path string, data []byte) error {
 const usage = `Usage: trakt-data [flags] <command> [flags]
 
 Commands:
-  export       export Trakt data as JSON to the output directory
-  metrics      write metrics.prom from the exported data
-  cache-stats  log the age of the media cache
-  prune-cache  delete some old files from the media cache
+  export  export Trakt data as JSON to the output directory
 
 Flags:
 `
@@ -94,11 +92,7 @@ type config struct {
 	traktClientID    string
 	traktAccessToken string
 	outputDir        string
-	exclude          pathList
-	cacheDir         string
-	minAge           string
-	limit            string
-	dryRun           bool
+	exclude          patternList
 	verbose          bool
 	showVersion      bool
 }
@@ -109,32 +103,34 @@ func (c config) trakt() trakt {
 
 func (c config) validate() error {
 	switch c.command {
-	case "export", "metrics":
-		if strings.TrimRight(c.traktURL, "/") == defaultTraktURL && (c.traktClientID == "" || c.traktAccessToken == "") {
-			return errors.New("TRAKT_CLIENT_ID and TRAKT_ACCESS_TOKEN (-trakt-client-id, -trakt-access-token) are required unless TRAKT_API_URL (-trakt-api-url) points at an authenticating proxy")
-		}
-		if c.outputDir == "" {
-			return errors.New("OUTPUT_DIR (-output-dir) is required")
-		}
-	case "cache-stats", "prune-cache":
+	case "export":
 	case "":
-		return errors.New("missing command, want export, metrics, cache-stats or prune-cache")
+		return errors.New("missing command, want export")
 	default:
-		return fmt.Errorf("unknown command %q, want export, metrics, cache-stats or prune-cache", c.command)
+		return fmt.Errorf("unknown command %q, want export", c.command)
 	}
-	if c.dryRun && c.command != "prune-cache" {
-		return errors.New("-dry-run only applies to prune-cache")
+	if strings.TrimRight(c.traktURL, "/") == defaultTraktURL && (c.traktClientID == "" || c.traktAccessToken == "") {
+		return errors.New("TRAKT_CLIENT_ID and TRAKT_ACCESS_TOKEN (-trakt-client-id, -trakt-access-token) are required unless TRAKT_API_URL (-trakt-api-url) points at an authenticating proxy")
+	}
+	if c.outputDir == "" {
+		return errors.New("OUTPUT_DIR (-output-dir) is required")
 	}
 	return nil
 }
 
-// pathList is a flag that can be repeated or hold several paths separated by colons.
-type pathList []string
+// patternList is a flag that can be repeated or hold several file name patterns
+// separated by colons.
+type patternList []string
 
-func (l *pathList) String() string { return strings.Join(*l, string(os.PathListSeparator)) }
+func (l *patternList) String() string { return strings.Join(*l, ":") }
 
-func (l *pathList) Set(s string) error {
-	*l = append(*l, filepath.SplitList(s)...)
+func (l *patternList) Set(s string) error {
+	for pattern := range strings.SplitSeq(s, ":") {
+		if _, err := path.Match(pattern, ""); err != nil {
+			return fmt.Errorf("%q: %w", pattern, err)
+		}
+		*l = append(*l, pattern)
+	}
 	return nil
 }
 
@@ -203,12 +199,8 @@ func parseConfig(args []string, getenv func(string) string, output io.Writer) (c
 	f.string(&cfg.traktClientID, "trakt-client-id", "TRAKT_CLIENT_ID", "", "Trakt OAuth client ID")
 	f.string(&cfg.traktAccessToken, "trakt-access-token", "TRAKT_ACCESS_TOKEN", "", "Trakt API access token")
 	f.string(&cfg.outputDir, "output-dir", "OUTPUT_DIR", "", "directory of the exported data")
-	f.Var(&cfg.exclude, "exclude", "paths to leave out of the export, separated by colons (env TRAKT_DATA_EXCLUDE)")
+	f.Var(&cfg.exclude, "exclude", "files to leave out of the export, as patterns separated by colons (env TRAKT_DATA_EXCLUDE)")
 	f.env = append(f.env, envFlag{names: []string{"exclude"}, env: "TRAKT_DATA_EXCLUDE"})
-	f.StringVar(&cfg.cacheDir, "cache-dir", defaultCacheDir(getenv), "media cache directory")
-	f.string(&cfg.minAge, "min-age", "TRAKT_DATA_CACHE_MIN_AGE", "1d", "only prune cache files older than this")
-	f.string(&cfg.limit, "limit", "TRAKT_DATA_CACHE_LIMIT", "1%", "number or percentage of cache files to prune")
-	f.bool(&cfg.dryRun, "dry-run", "n", "", "show what prune-cache would delete without deleting it")
 	f.bool(&cfg.verbose, "verbose", "v", "VERBOSE", "enable verbose logging")
 	f.bool(&cfg.showVersion, "version", "V", "", "print version information")
 	positional, err := f.parse(args, getenv)
@@ -245,20 +237,8 @@ func run(ctx context.Context, level *slog.LevelVar) error {
 	}
 
 	slog.Info("starting "+cfg.command, "version", Version)
-	switch cfg.command {
-	case "export":
-		err = newExporter(cfg.trakt(), cfg.outputDir, cfg.exclude).run(ctx)
-	case "metrics":
-		err = writeMetrics(ctx, cfg.trakt(), cfg.outputDir, cfg.cacheDir)
-	case "cache-stats":
-		err = cacheStats(cfg.cacheDir)
-	case "prune-cache":
-		var minAge time.Duration
-		if minAge, err = parseAge(cfg.minAge); err == nil {
-			err = pruneCache(cfg.cacheDir, minAge, cfg.limit, cfg.dryRun)
-		}
-	}
-	if err != nil {
+	e := exporter{trakt: cfg.trakt(), dir: cfg.outputDir, exclude: cfg.exclude}
+	if err := e.run(ctx); err != nil {
 		return fmt.Errorf("%s: %w", cfg.command, err)
 	}
 	slog.Info("finished "+cfg.command, "duration", since(start))
