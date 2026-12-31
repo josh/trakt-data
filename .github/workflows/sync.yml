@@ -31,14 +31,16 @@ jobs:
           ref: "data"
           path: "data"
 
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
 
-      - name: Install dependencies
-        run: uv sync
+      - name: Build
+        run: go build
 
       - name: Export data
         run: |
-          uv run trakt-data export --output-dir data/
+          ./trakt-data export --output-dir data/
         env:
           TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
           TRAKT_ACCESS_TOKEN: ${{ secrets.TRAKT_ACCESS_TOKEN }}
@@ -80,10 +82,12 @@ jobs:
           ref: "data"
           path: "data"
 
-      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
 
-      - name: Install dependencies
-        run: uv sync
+      - name: Build
+        run: go build
 
       - name: Load cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -95,13 +99,13 @@ jobs:
 
       - name: Print cache stats
         run: |
-          uv run trakt-data cache-stats
+          ./trakt-data cache-stats
         env:
           XDG_CACHE_HOME: .cache/
 
       - name: Prune cache
         run: |
-          uv run trakt-data prune-cache
+          ./trakt-data prune-cache
         env:
           TRAKT_DATA_CACHE_LIMIT: ${{ vars.TRAKT_DATA_CACHE_LIMIT }}
           TRAKT_DATA_CACHE_MIN_AGE: ${{ vars.TRAKT_DATA_CACHE_MIN_AGE }}
@@ -109,7 +113,7 @@ jobs:
 
       - name: Export metrics
         run: |
-          uv run trakt-data metrics --output-dir data/
+          ./trakt-data metrics --output-dir data/
         env:
           TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
           TRAKT_ACCESS_TOKEN: ${{ secrets.TRAKT_ACCESS_TOKEN }}
