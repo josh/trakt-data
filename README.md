@@ -1,21 +1,21 @@
-# trakt-data
+# trakt-export
 
 Export **your** Trakt history, ratings, collection and lists as JSON, like the export that Trakt offers for download
 
 ## Usage
 
 ```sh
-go install github.com/josh/trakt-data@latest
+go install github.com/josh/trakt-export@latest
 export TRAKT_CLIENT_ID=...
 export TRAKT_ACCESS_TOKEN=...
-trakt-data export -output-dir data
+trakt-export -output-dir data
 ```
 
 Files that didn't change are left alone.
 
 ## Configuration
 
-Flags go before or after the command and take precedence over the environment.
+Flags take precedence over the environment.
 
 | Environment variable | Flag | Description |
 | --- | --- | --- |
@@ -43,5 +43,5 @@ The export holds personal data, such as your profile, settings and followers. Le
 `TRAKT_API_URL` can point at an authenticating proxy that adds `trakt-api-key: <client id>` and `Authorization: Bearer <access token>` to each request, so the job itself never holds them. `TRAKT_CLIENT_ID` and `TRAKT_ACCESS_TOKEN` are then optional, and refreshing the access token is the proxy's job. Any credential that is set is still sent.
 
 ```sh
-TRAKT_API_URL=http://trakt-proxy.example trakt-data export -output-dir data
+TRAKT_API_URL=http://trakt-proxy.example trakt-export -output-dir data
 ```

@@ -142,18 +142,18 @@ func TestParseConfig(t *testing.T) {
 		"TRAKT_ACCESS_TOKEN": "env-token",
 		"TRAKT_DATA_EXCLUDE": "comments-*:likes-*",
 	}
-	cfg, err := parseConfig([]string{"export", "--output-dir", "data/"}, mapEnv(env), io.Discard)
+	cfg, err := parseConfig([]string{"--output-dir", "data/"}, mapEnv(env), io.Discard)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if cfg.command != "export" || cfg.outputDir != "data/" || cfg.traktURL != defaultTraktURL {
+	if cfg.outputDir != "data/" || cfg.traktURL != defaultTraktURL {
 		t.Errorf("got %+v", cfg)
 	}
 	if want := []string{"comments-*", "likes-*"}; !slices.Equal(cfg.exclude, want) {
 		t.Errorf("exclude: got %v, want %v", cfg.exclude, want)
 	}
 
-	cfg, err = parseConfig([]string{"-v", "export", "-output-dir=data", "-exclude", "a", "-exclude", "b", "-trakt-client-id", "flag-id"}, mapEnv(env), io.Discard)
+	cfg, err = parseConfig([]string{"-v", "-output-dir=data", "-exclude", "a", "-exclude", "b", "-trakt-client-id", "flag-id"}, mapEnv(env), io.Discard)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -161,7 +161,7 @@ func TestParseConfig(t *testing.T) {
 		t.Errorf("flags should override env: got %+v", cfg)
 	}
 
-	for _, args := range [][]string{nil, {"unknown"}, {"export"}, {"export", "extra", "-output-dir", "data"}, {"export", "-output-dir", "data", "-exclude", "["}} {
+	for _, args := range [][]string{nil, {"-output-dir", "data", "extra"}, {"-output-dir", "data", "-exclude", "["}} {
 		if _, err := parseConfig(args, mapEnv(env), io.Discard); err == nil {
 			t.Errorf("%v: expected an error", args)
 		}
@@ -177,10 +177,10 @@ func TestConfigCredentials(t *testing.T) {
 		cfg  config
 		ok   bool
 	}{
-		{"tokens", config{command: "export", outputDir: "d", traktURL: defaultTraktURL, traktClientID: "id", traktAccessToken: "tok"}, true},
-		{"proxy", config{command: "export", outputDir: "d", traktURL: "http://trakt-proxy.example"}, true},
-		{"missing token", config{command: "export", outputDir: "d", traktURL: defaultTraktURL, traktClientID: "id"}, false},
-		{"default url with slash", config{command: "export", outputDir: "d", traktURL: defaultTraktURL + "/"}, false},
+		{"tokens", config{outputDir: "d", traktURL: defaultTraktURL, traktClientID: "id", traktAccessToken: "tok"}, true},
+		{"proxy", config{outputDir: "d", traktURL: "http://trakt-proxy.example"}, true},
+		{"missing token", config{outputDir: "d", traktURL: defaultTraktURL, traktClientID: "id"}, false},
+		{"default url with slash", config{outputDir: "d", traktURL: defaultTraktURL + "/"}, false},
 	}
 	for _, tt := range tests {
 		if err := tt.cfg.validate(); (err == nil) != tt.ok {

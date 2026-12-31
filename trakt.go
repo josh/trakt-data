@@ -117,7 +117,7 @@ func (t trakt) request(ctx context.Context, path string, query url.Values) ([]by
 		return nil, nil, err
 	}
 	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("User-Agent", "trakt-data/"+Version)
+	req.Header.Set("User-Agent", "trakt-export/"+Version)
 	req.Header.Set("trakt-api-version", "2")
 	if t.clientID != "" {
 		req.Header.Set("trakt-api-key", t.clientID)
