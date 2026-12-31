@@ -23,7 +23,6 @@ Flags take precedence over the environment.
 | `TRAKT_ACCESS_TOKEN` | `-trakt-access-token` | Trakt API access token. Trakt access tokens expire, so keep it refreshed. |
 | `TRAKT_API_URL` | `-trakt-api-url` | Trakt API base URL. Defaults to `https://api.trakt.tv`. |
 | `OUTPUT_DIR` | `-output-dir` | Directory of the exported data. Required. |
-| `TRAKT_DATA_EXCLUDE` | `-exclude` | Files to leave out of the export, as patterns separated by colons, such as `comments-*:user-settings.json`. |
 | `VERBOSE` | `-verbose`, `-v` | Enable verbose logging. |
 | | `-version`, `-V` | Print the version. |
 
@@ -34,7 +33,7 @@ The files have the names and contents of [Trakt's own export](https://trakt.tv/s
 - A list that Trakt splits into numbered files, such as `watched-history-1.json`, is one file here: `watched-history.json`.
 - `user-settings.json` has an empty `account.token`, so the export holds no credentials. It has no `user.email` or `user.dob` unless the API returns them.
 
-The export holds personal data, such as your profile, settings and followers. Leave files out with `-exclude` before you publish it.
+The export holds personal data, such as your profile, settings and followers. Keep it private.
 
 `watched-history.json` is only fetched again after plays were added or removed. Everything else is fetched on every run.
 

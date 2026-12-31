@@ -10,9 +10,7 @@ import (
 	"log/slog"
 	"net/url"
 	"os"
-	"path"
 	"path/filepath"
-	"slices"
 )
 
 // export is a file that holds a Trakt list as is.
@@ -76,16 +74,8 @@ const (
 )
 
 type exporter struct {
-	trakt   trakt
-	dir     string
-	exclude []string
-}
-
-func (e exporter) excluded(name string) bool {
-	return slices.ContainsFunc(e.exclude, func(pattern string) bool {
-		ok, _ := path.Match(pattern, name)
-		return ok
-	})
+	trakt trakt
+	dir   string
 }
 
 func (e exporter) read(name string, v any) error {
@@ -101,9 +91,6 @@ func (e exporter) write(name string, v any) error {
 }
 
 func (e exporter) save(ctx context.Context, x export) error {
-	if e.excluded(x.name) {
-		return nil
-	}
 	items, err := e.trakt.pages(ctx, x.endpoint, x.query)
 	if err != nil {
 		return err
@@ -189,17 +176,11 @@ func (e exporter) saveHistory(ctx context.Context, previous, current lastActivit
 			return err
 		}
 	}
-	if e.excluded(statsName) {
-		return nil
-	}
 	// Written after the history, so a failed run is retried.
 	return e.write(statsName, body)
 }
 
 func (e exporter) saveProfile(ctx context.Context) error {
-	if e.excluded(profileName) {
-		return nil
-	}
 	body, err := e.trakt.get(ctx, "/users/me", url.Values{"extended": {"full,vip"}})
 	if err != nil {
 		return err
@@ -208,9 +189,6 @@ func (e exporter) saveProfile(ctx context.Context) error {
 }
 
 func (e exporter) saveSettings(ctx context.Context) error {
-	if e.excluded(settingsName) {
-		return nil
-	}
 	body, err := e.trakt.get(ctx, "/users/settings", url.Values{"extended": {"browsing,sharing"}})
 	if err != nil {
 		return err
@@ -254,9 +232,6 @@ func (l traktList) name() string {
 }
 
 func (e exporter) saveLists(ctx context.Context) error {
-	if e.excluded(lists.name) {
-		return nil
-	}
 	items, err := e.trakt.pages(ctx, lists.endpoint, lists.query)
 	if err != nil {
 		return err
@@ -282,7 +257,7 @@ func (e exporter) saveLists(ctx context.Context) error {
 		return err
 	}
 	for _, file := range files {
-		if name := filepath.Base(file); current[name] || e.excluded(name) {
+		if current[filepath.Base(file)] {
 			continue
 		}
 		slog.Info("deleting old list", "path", file)

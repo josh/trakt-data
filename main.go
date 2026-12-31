@@ -12,7 +12,6 @@ import (
 	"log/slog"
 	"os"
 	"os/signal"
-	"path"
 	"path/filepath"
 	"slices"
 	"strings"
@@ -90,7 +89,6 @@ type config struct {
 	traktClientID    string
 	traktAccessToken string
 	outputDir        string
-	exclude          patternList
 	verbose          bool
 	showVersion      bool
 }
@@ -105,22 +103,6 @@ func (c config) validate() error {
 	}
 	if c.outputDir == "" {
 		return errors.New("OUTPUT_DIR (-output-dir) is required")
-	}
-	return nil
-}
-
-// patternList is a flag that can be repeated or hold several file name patterns
-// separated by colons.
-type patternList []string
-
-func (l *patternList) String() string { return strings.Join(*l, ":") }
-
-func (l *patternList) Set(s string) error {
-	for pattern := range strings.SplitSeq(s, ":") {
-		if _, err := path.Match(pattern, ""); err != nil {
-			return fmt.Errorf("%q: %w", pattern, err)
-		}
-		*l = append(*l, pattern)
 	}
 	return nil
 }
@@ -185,8 +167,6 @@ func parseConfig(args []string, getenv func(string) string, output io.Writer) (c
 	f.string(&cfg.traktClientID, "trakt-client-id", "TRAKT_CLIENT_ID", "", "Trakt OAuth client ID")
 	f.string(&cfg.traktAccessToken, "trakt-access-token", "TRAKT_ACCESS_TOKEN", "", "Trakt API access token")
 	f.string(&cfg.outputDir, "output-dir", "OUTPUT_DIR", "", "directory of the exported data")
-	f.Var(&cfg.exclude, "exclude", "files to leave out of the export, as patterns separated by colons (env TRAKT_DATA_EXCLUDE)")
-	f.env = append(f.env, envFlag{names: []string{"exclude"}, env: "TRAKT_DATA_EXCLUDE"})
 	f.bool(&cfg.verbose, "verbose", "v", "VERBOSE", "enable verbose logging")
 	f.bool(&cfg.showVersion, "version", "V", "", "print version information")
 	if err := f.parse(args, getenv); err != nil {
@@ -216,7 +196,7 @@ func run(ctx context.Context, level *slog.LevelVar) error {
 	}
 
 	slog.Info("starting export", "version", Version)
-	e := exporter{trakt: cfg.trakt(), dir: cfg.outputDir, exclude: cfg.exclude}
+	e := exporter{trakt: cfg.trakt(), dir: cfg.outputDir}
 	if err := e.run(ctx); err != nil {
 		return err
 	}
