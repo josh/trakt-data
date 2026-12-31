@@ -20,7 +20,7 @@ import (
 	"time"
 )
 
-const Version = "0.2.0"
+const Version = "0.3.0"
 
 func since(start time.Time) time.Duration {
 	return time.Since(start).Round(time.Millisecond)
